@@ -607,12 +607,16 @@ import ColorCardsModel from '../lib/ColorCardsModel.jsx'
 import PenModel from '../lib/PenModel.jsx'
 import LorryModel from '../lib/LorryModel.jsx'
 import AirlinerModel from '../lib/AirlinerModel.jsx'
-import CameraDroneModel from '../lib/CameraDroneModel.jsx'
+import SmartSpeakerModel from '../lib/SmartSpeakerModel.jsx'
+import MicrophoneModel from '../lib/MicrophoneModel.jsx'
+import SkateboardModel from '../lib/SkateboardModel.jsx'
 import SuvModel from '../lib/SuvModel.jsx'
 import HelicopterModel from '../lib/HelicopterModel.jsx'
 import FighterModel from '../lib/FighterModel.jsx'
 import ETrikeModel from '../lib/ETrikeModel.jsx'
 import StadiumSeatModel from '../lib/StadiumSeatModel.jsx'
+import FoldingChairModel from '../lib/FoldingChairModel.jsx'
+import CameraDroneModel from '../lib/CameraDroneModel.jsx'
 import DrinksCanModel from '../lib/DrinksCanModel.jsx'
 import ClockModel from '../lib/ClockModel.jsx'
 import LampModel from '../lib/LampModel.jsx'
@@ -15532,6 +15536,111 @@ const ALL_COMPONENTS = [
     deps: ['three', '@react-three/fiber', '@react-three/drei'],
   },
   {
+    slug: 'smart-speaker',
+    name: 'Smart Speaker',
+    category: '3D & Materials',
+    style: 'Music & audio',
+    isNew: true,
+    description: 'A fabric-wrapped smart speaker at real size: woven cloth with its own normal map, a rubber plinth, working buttons and a ring of light. Click + and - for volume, the dot to listen, the mic to mute, and pull it apart.',
+    controls: [
+      {
+        name: 'fabric',
+        type: 'presets',
+        options: [
+          { name: 'Charcoal', values: { bodyColor: '#3b3d42' } },
+          { name: 'Sandstone', values: { bodyColor: '#a8a092' } },
+          { name: 'Heather', values: { bodyColor: '#6a6f78' } },
+          { name: 'Sage', values: { bodyColor: '#6f7d6c' } },
+          { name: 'Plum', values: { bodyColor: '#5d4553' } },
+        ],
+      },
+      { name: 'view', type: 'select', options: ['three-quarter', 'front', 'back', 'side', 'side-left', 'top', 'underside', 'rear-quarter', 'buttons', 'ports', 'exploded'], default: 'three-quarter' },
+      { name: 'explode', type: 'range', min: 0, max: 1, step: 0.05, default: 0 },
+      { name: 'volume', type: 'range', min: 0, max: 1, step: 0.1, default: 0.5 },
+      { name: 'listening', type: 'toggle', default: false },
+      { name: 'muted', type: 'toggle', default: false },
+      { name: 'bodyColor', type: 'color', default: '#3b3d42' },
+      { name: 'ringColor', type: 'color', default: '#2f7bff' },
+      { name: 'autoRotate', type: 'toggle', default: false },
+    ],
+    // `set` lets the scene update the controls (the buttons on the plate move volume, listening and mute).
+    preview: (p, set) => <SmartSpeakerModel {...p} onChange={set} height="100%" />,
+    fill: true,
+    files: ['SmartSpeakerModel.jsx', 'speaker/SpeakerScene.jsx', 'speaker/Speaker.jsx', 'speaker/geometry.js', 'speaker/textures.js', 'airliner/stage.jsx', 'airliner/textures.js', 'airliner/geometry.js'],
+    deps: ['three', '@react-three/fiber', '@react-three/drei'],
+  },
+  {
+    slug: 'studio-microphone',
+    name: 'Studio Microphone',
+    category: '3D & Materials',
+    style: 'Music & audio',
+    isNew: true,
+    description: 'A studio condenser microphone at real size: anodised metal under a woven-wire grille, in a flat-strap yoke on a weighted base. Drag the knobs for gain and volume, click to mute, change the polar pattern, flip it to see the ports underneath, and pull it apart.',
+    controls: [
+      {
+        name: 'finish',
+        type: 'presets',
+        options: [
+          { name: 'Gunmetal', values: { bodyColor: '#4a4d53', grilleColor: '#a3a7ad' } },
+          { name: 'Midnight', values: { bodyColor: '#1c1d20', grilleColor: '#3a3c40' } },
+          { name: 'Silver', values: { bodyColor: '#b8bcc2', grilleColor: '#d4d7db' } },
+          { name: 'Champagne', values: { bodyColor: '#b9a68a', grilleColor: '#d6cbb8' } },
+          { name: 'Navy', values: { bodyColor: '#27324a', grilleColor: '#8c939e' } },
+        ],
+      },
+      { name: 'view', type: 'select', options: ['three-quarter', 'front', 'back', 'left side', 'right side', 'top', 'bottom', 'rear-quarter', 'detail', 'exploded'], default: 'three-quarter' },
+      { name: 'explode', type: 'range', min: 0, max: 1, step: 0.05, default: 0 },
+      { name: 'tilt', type: 'range', min: -40, max: 40, step: 1, default: 0 },
+      { name: 'gain', type: 'range', min: 0, max: 1, step: 0.05, default: 0.6 },
+      { name: 'volume', type: 'range', min: 0, max: 1, step: 0.05, default: 0.5 },
+      { name: 'muted', type: 'toggle', default: false },
+      { name: 'pattern', type: 'select', options: ['cardioid', 'omni', 'figure-8', 'stereo'], default: 'cardioid' },
+      { name: 'bodyColor', type: 'color', default: '#4a4d53' },
+      { name: 'grilleColor', type: 'color', default: '#a3a7ad' },
+      { name: 'brand', type: 'text', default: 'AURA', maxLength: 10 },
+      { name: 'autoRotate', type: 'toggle', default: false },
+    ],
+    // `set` lets the scene update the controls (the knobs move gain, volume, mute and pattern).
+    preview: (p, set) => <MicrophoneModel {...p} onChange={set} height="100%" />,
+    fill: true,
+    files: ['MicrophoneModel.jsx', 'microphone/MicrophoneScene.jsx', 'microphone/Microphone.jsx', 'microphone/geometry.js', 'microphone/textures.js', 'speaker/geometry.js', 'pickup/textures.js', 'airliner/stage.jsx', 'airliner/textures.js', 'airliner/geometry.js'],
+    deps: ['three', '@react-three/fiber', '@react-three/drei'],
+  },
+  {
+    slug: 'skateboard',
+    name: 'Skateboard',
+    category: '3D & Materials',
+    style: 'Sports & fitness',
+    isNew: true,
+    description: 'A complete skateboard at real size: a seven-ply maple deck with concave and kicktails, grip tape, a printed graphic under a clear coat, cast trucks and urethane wheels. Lean it and the trucks steer, click the deck to ollie, and pull the hardware apart.',
+    controls: [
+      {
+        name: 'graphic',
+        type: 'presets',
+        options: [
+          { name: 'Orange and blue', values: { artA: '#ff7a1a', artB: '#2a7bff' } },
+          { name: 'Red and white', values: { artA: '#e8242c', artB: '#f2f0ea' } },
+          { name: 'Lime and violet', values: { artA: '#a6e22e', artB: '#7b3fe4' } },
+          { name: 'Pink and teal', values: { artA: '#ff4f9a', artB: '#13b5b1' } },
+          { name: 'Mono', values: { artA: '#e9e9e9', artB: '#7d7d7d' } },
+        ],
+      },
+      { name: 'view', type: 'select', options: ['three-quarter', 'top', 'bottom', 'side', 'front', 'rear-quarter', 'truck', 'wheel', 'exploded'], default: 'three-quarter' },
+      { name: 'lean', type: 'range', min: -1, max: 1, step: 0.05, default: 0 },
+      { name: 'rolling', type: 'toggle', default: false },
+      { name: 'explode', type: 'range', min: 0, max: 1, step: 0.05, default: 0 },
+      { name: 'artA', type: 'color', default: '#ff7a1a' },
+      { name: 'artB', type: 'color', default: '#2a7bff' },
+      { name: 'wheelColor', type: 'color', default: '#ecebe6' },
+      { name: 'truckColor', type: 'color', default: '#c3c7cd' },
+      { name: 'autoRotate', type: 'toggle', default: false },
+    ],
+    preview: (p, set) => <SkateboardModel {...p} onChange={set} height="100%" />,
+    fill: true,
+    files: ['SkateboardModel.jsx', 'skateboard/SkateboardScene.jsx', 'skateboard/Skateboard.jsx', 'skateboard/geometry.js', 'skateboard/textures.js', 'airliner/stage.jsx', 'airliner/textures.js', 'airliner/geometry.js'],
+    deps: ['three', '@react-three/fiber', '@react-three/drei'],
+  },
+  {
     slug: 'electric-suv',
     name: 'Electric SUV',
     category: '3D & Materials',
@@ -15751,6 +15860,41 @@ const ALL_COMPONENTS = [
     preview: (p, set) => <CameraDroneModel {...p} onChange={set} height="100%" />,
     fill: true,
     files: ['CameraDroneModel.jsx', 'drone/DroneScene.jsx', 'drone/Drone.jsx', 'drone/geometry.js', 'drone/textures.js', 'airliner/stage.jsx', 'airliner/geometry.js', 'airliner/textures.js', 'helicopter/geometry.js', 'helicopter/textures.js', 'gameboard/stage.jsx'],
+    deps: ['three', '@react-three/fiber', '@react-three/drei', '@react-three/postprocessing', 'postprocessing'],
+  },
+  {
+    slug: 'folding-chair',
+    name: 'Folding Chair',
+    category: '3D & Materials',
+    style: 'Everyday objects',
+    isNew: true,
+    description: 'A steel-frame folding chair at real size: crossed powder-coated tubes, a moulded seat and a curved, perforated backrest. Click it to fold it flat, or pull it apart in the exploded view.',
+    controls: [
+      {
+        name: 'palette',
+        type: 'presets',
+        options: [
+          { name: 'Charcoal', values: { color: '#55585d', frameColor: '#1c1d1f' } },
+          { name: 'Black', values: { color: '#2a2b2e', frameColor: '#161718' } },
+          { name: 'White', values: { color: '#e4e4e1', frameColor: '#d9dadc' } },
+          { name: 'Sand', values: { color: '#cbb995', frameColor: '#3a3631' } },
+          { name: 'Red', values: { color: '#b3262b', frameColor: '#1c1d1f' } },
+          { name: 'Navy', values: { color: '#26365a', frameColor: '#8c9197' } },
+        ],
+      },
+      { name: 'view', type: 'select', options: ['three-quarter', 'front', 'back', 'side', 'side-right', 'top', 'bottom', 'rear-quarter', 'backrest', 'hinge', 'exploded'], default: 'three-quarter' },
+      { name: 'fold', type: 'range', min: 0, max: 1, step: 0.05, default: 0 },
+      { name: 'explode', type: 'range', min: 0, max: 1, step: 0.05, default: 0 },
+      { name: 'finish', type: 'select', options: ['matte', 'satin', 'gloss'], default: 'satin' },
+      { name: 'color', type: 'color', default: '#55585d' },
+      { name: 'frameColor', type: 'color', default: '#1c1d1f' },
+      { name: 'ambientOcclusion', type: 'toggle', default: true },
+      { name: 'autoRotate', type: 'toggle', default: false },
+    ],
+    // `set` lets the scene update the controls (clicking the chair works `fold`).
+    preview: (p, set) => <FoldingChairModel {...p} onChange={set} height="100%" />,
+    fill: true,
+    files: ['FoldingChairModel.jsx', 'foldingchair/FoldingChairScene.jsx', 'foldingchair/FoldingChair.jsx', 'foldingchair/geometry.js', 'airliner/geometry.js', 'airliner/textures.js', 'airliner/stage.jsx', 'gameboard/stage.jsx'],
     deps: ['three', '@react-three/fiber', '@react-three/drei', '@react-three/postprocessing', 'postprocessing'],
   },
   {
