@@ -607,6 +607,7 @@ import ColorCardsModel from '../lib/ColorCardsModel.jsx'
 import PenModel from '../lib/PenModel.jsx'
 import LorryModel from '../lib/LorryModel.jsx'
 import AirlinerModel from '../lib/AirlinerModel.jsx'
+import CameraDroneModel from '../lib/CameraDroneModel.jsx'
 import SuvModel from '../lib/SuvModel.jsx'
 import HelicopterModel from '../lib/HelicopterModel.jsx'
 import FighterModel from '../lib/FighterModel.jsx'
@@ -15713,6 +15714,43 @@ const ALL_COMPONENTS = [
     preview: (p, set) => <StadiumSeatModel {...p} onChange={set} height="100%" />,
     fill: true,
     files: ['StadiumSeatModel.jsx', 'stadiumseat/StadiumSeatScene.jsx', 'stadiumseat/StadiumSeat.jsx', 'stadiumseat/geometry.js', 'airliner/geometry.js', 'airliner/textures.js', 'airliner/stage.jsx', 'gameboard/stage.jsx'],
+    deps: ['three', '@react-three/fiber', '@react-three/drei', '@react-three/postprocessing', 'postprocessing'],
+  },
+  {
+    slug: 'camera-drone',
+    name: 'Camera Drone',
+    category: '3D & Materials',
+    style: 'Tech & gadgets',
+    isNew: true,
+    description: 'A folding camera drone at real size: a lofted body with a lift-off battery cover, carbon-weave arms, motors showing their copper windings, hinged props and a camera in a three-axis gimbal. Click it to start the motors, take off into the hover, tilt the camera and pull it apart.',
+    controls: [
+      {
+        name: 'finish',
+        type: 'presets',
+        options: [
+          { name: 'Graphite', values: { bodyColor: '#494b50', accentColor: '#ea8a2c', propColor: '#3a3c40' } },
+          { name: 'Arctic', values: { bodyColor: '#d9dbdd', accentColor: '#ea8a2c', propColor: '#2f3134' } },
+          { name: 'Stealth', values: { bodyColor: '#232427', accentColor: '#c8342c', propColor: '#1e1f22' } },
+          { name: 'Sand', values: { bodyColor: '#a89c84', accentColor: '#2f7bff', propColor: '#34363a' } },
+          { name: 'Rescue', values: { bodyColor: '#d9541e', accentColor: '#f2c230', propColor: '#2a2c30' } },
+        ],
+      },
+      { name: 'view', type: 'select', options: ['three-quarter', 'front', 'back', 'left', 'right', 'top', 'bottom', 'rear-quarter', 'gimbal', 'motor', 'exploded'], default: 'three-quarter' },
+      { name: 'motors', type: 'toggle', default: false },
+      { name: 'hover', type: 'toggle', default: false },
+      { name: 'tilt', type: 'range', min: -90, max: 30, step: 5, default: 0 },
+      { name: 'explode', type: 'range', min: 0, max: 1, step: 0.05, default: 0 },
+      { name: 'lights', type: 'toggle', default: true },
+      { name: 'bodyColor', type: 'color', default: '#494b50' },
+      { name: 'accentColor', type: 'color', default: '#ea8a2c' },
+      { name: 'propColor', type: 'color', default: '#3a3c40' },
+      { name: 'ambientOcclusion', type: 'toggle', default: true },
+      { name: 'autoRotate', type: 'toggle', default: false },
+    ],
+    // `set` lets the scene update the controls (clicking the drone works `motors` and `hover`).
+    preview: (p, set) => <CameraDroneModel {...p} onChange={set} height="100%" />,
+    fill: true,
+    files: ['CameraDroneModel.jsx', 'drone/DroneScene.jsx', 'drone/Drone.jsx', 'drone/geometry.js', 'drone/textures.js', 'airliner/stage.jsx', 'airliner/geometry.js', 'airliner/textures.js', 'helicopter/geometry.js', 'helicopter/textures.js', 'gameboard/stage.jsx'],
     deps: ['three', '@react-three/fiber', '@react-three/drei', '@react-three/postprocessing', 'postprocessing'],
   },
   {
