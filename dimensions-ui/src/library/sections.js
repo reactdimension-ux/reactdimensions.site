@@ -18,8 +18,14 @@ const ANIMATION = [
 const AGENTS = [
   group('Status & thinking', ['thinking-indicator', 'streaming-text', 'reasoning-panel', 'step-timeline', 'progress-checklist', 'token-counter', 'elapsed-timer', 'status-pill', 'context-meter']),
   group('Conversation', ['chat-bubbles', 'typing-indicator', 'prompt-box', 'suggestion-chips', 'message-actions', 'citation-pills', 'voice-orb', 'attachment-chips', 'model-picker', 'conversation-list', 'feedback-bar']),
-  group('Agent at work', ['agent-console', 'tool-call-card', 'terminal-log', 'code-diff', 'file-tree-activity', 'browser-agent', 'approval-prompt', 'sub-agent-graph', 'memory-recall', 'search-results-stream', 'plan-editor', 'run-history', 'agent-figure', 'stick-agent', 'doodle-kid', 'doodle-girl', 'neon-runner', 'blueprint-bot', 'paper-pal', 'pixel-hero', 'clay-buddy', 'chalk-teacher', 'ink-ninja', 'origami-fox', 'astro-cat', 'stained-glass-knight']),
+  group('Agent at work', ['agent-console', 'tool-call-card', 'terminal-log', 'code-diff', 'file-tree-activity', 'browser-agent', 'approval-prompt', 'sub-agent-graph', 'memory-recall', 'search-results-stream', 'plan-editor', 'run-history']),
   group('Playful & 3D', [], true),
+]
+
+// illustrated characters, drawn and animated as flat 2D artwork
+const VECTOR = [
+  group('People', ['agent-figure', 'stick-agent', 'doodle-kid', 'doodle-girl', 'chalk-teacher', 'neon-runner', 'paper-pal', 'pixel-hero', 'clay-buddy', 'ink-ninja', 'stained-glass-knight', 'ink-portrait'], true),
+  group('Animals & robots', ['origami-fox', 'astro-cat', 'blueprint-bot']),
 ]
 
 const CHARTS = [
@@ -70,6 +76,7 @@ const LOWPOLY = [
 export const SECTION_GROUPS = {
   Animation: ANIMATION,
   'AI Agents': AGENTS,
+  '2D Vector': VECTOR,
   Charts: CHARTS,
   Animals: ANIMALS,
   'Low Poly 3D': LOWPOLY,
