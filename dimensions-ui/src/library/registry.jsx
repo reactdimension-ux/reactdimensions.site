@@ -623,6 +623,7 @@ import LorryModel from '../lib/LorryModel.jsx'
 import AirlinerModel from '../lib/AirlinerModel.jsx'
 import SmartSpeakerModel from '../lib/SmartSpeakerModel.jsx'
 import MicrophoneModel from '../lib/MicrophoneModel.jsx'
+import BanknoteModel from '../lib/BanknoteModel.jsx'
 import SkateboardModel from '../lib/SkateboardModel.jsx'
 import SuvModel from '../lib/SuvModel.jsx'
 import HelicopterModel from '../lib/HelicopterModel.jsx'
@@ -16264,6 +16265,47 @@ const ALL_COMPONENTS = [
     preview: (p, set) => <MicrophoneModel {...p} onChange={set} height="100%" />,
     fill: true,
     files: ['MicrophoneModel.jsx', 'microphone/MicrophoneScene.jsx', 'microphone/Microphone.jsx', 'microphone/geometry.js', 'microphone/textures.js', 'speaker/geometry.js', 'pickup/textures.js', 'airliner/stage.jsx', 'airliner/textures.js', 'airliner/geometry.js'],
+    deps: ['three', '@react-three/fiber', '@react-three/drei'],
+  },
+  {
+    slug: 'banknote',
+    name: 'Banknote',
+    category: '3D & Materials',
+    style: 'Everyday objects',
+    isNew: true,
+    description: 'A banknote of a made-up country at real size: cotton paper with security fibres, raised intaglio engraving, guilloche borders, serial numbers and a numeral that shifts colour as it tilts. Hold it to the light for the watermark and thread, fold and crumple it, or fan out a stack.',
+    controls: [
+      {
+        name: 'inks',
+        type: 'presets',
+        options: [
+          { name: 'Greenback', values: { inkColor: '#1d2420', sealColor: '#1f7a4f', backColor: '#2d5e3c', serialColor: '#1f7a4f', paperColor: '#eef0e2' } },
+          { name: 'Sterling', values: { inkColor: '#3b1f3f', sealColor: '#9a2a3a', backColor: '#5a2f5f', serialColor: '#a12634', paperColor: '#f1ece2' } },
+          { name: 'Azure', values: { inkColor: '#16304f', sealColor: '#1f5fa8', backColor: '#24527f', serialColor: '#b2262c', paperColor: '#eef0ee' } },
+          { name: 'Amber', values: { inkColor: '#4a2d12', sealColor: '#b0641a', backColor: '#6b4a1e', serialColor: '#2a4f8a', paperColor: '#f3ecdc' } },
+        ],
+      },
+      { name: 'view', type: 'select', options: ['three-quarter', 'front', 'back', 'edge', 'macro', 'held up'], default: 'three-quarter' },
+      { name: 'layout', type: 'select', options: ['single', 'fan', 'stack'], default: 'single' },
+      { name: 'count', type: 'range', min: 2, max: 10, step: 1, default: 5 },
+      { name: 'side', type: 'select', options: ['front', 'back'], default: 'front' },
+      { name: 'fold', type: 'range', min: 0, max: 1, step: 0.05, default: 0 },
+      { name: 'curl', type: 'range', min: 0, max: 1, step: 0.05, default: 0.15 },
+      { name: 'wear', type: 'range', min: 0, max: 1, step: 0.05, default: 0.25 },
+      { name: 'breeze', type: 'toggle', default: false },
+      { name: 'backlight', type: 'toggle', default: false },
+      { name: 'serial', type: 'text', default: 'DM 04281937 A', maxLength: 14 },
+      { name: 'inkColor', type: 'color', default: '#1d2420' },
+      { name: 'sealColor', type: 'color', default: '#1f7a4f' },
+      { name: 'backColor', type: 'color', default: '#2d5e3c' },
+      { name: 'serialColor', type: 'color', default: '#1f7a4f' },
+      { name: 'paperColor', type: 'color', default: '#eef0e2' },
+      { name: 'autoRotate', type: 'toggle', default: false },
+    ],
+    // `set` lets the scene update the controls (clicking a note turns it over).
+    preview: (p, set) => <BanknoteModel {...p} onChange={set} height="100%" />,
+    fill: true,
+    files: ['BanknoteModel.jsx', 'banknote/BanknoteScene.jsx', 'banknote/Banknote.jsx', 'banknote/textures.js', 'airliner/stage.jsx', 'airliner/textures.js', 'airliner/geometry.js'],
     deps: ['three', '@react-three/fiber', '@react-three/drei'],
   },
   {
