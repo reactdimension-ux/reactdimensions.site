@@ -186,6 +186,7 @@ import InkNinja from '../lib/InkNinja.jsx'
 import OrigamiFox from '../lib/OrigamiFox.jsx'
 import AstroCat from '../lib/AstroCat.jsx'
 import GlassKnight from '../lib/GlassKnight.jsx'
+import InkPortrait, { PORTRAIT_BACKDROPS, PORTRAIT_BODIES, PORTRAIT_BOTTOMS, PORTRAIT_HAIR, PORTRAIT_MOODS, PORTRAIT_TOPS } from '../lib/InkPortrait.jsx'
 import NeuralPulse from '../lib/NeuralPulse.jsx'
 import TypingIndicator, { TYPING_KINDS } from '../lib/TypingIndicator.jsx'
 import MagneticButton from '../lib/MagneticButton.jsx'
@@ -726,7 +727,7 @@ export const HIDDEN_CATEGORIES = ['Icons & Emojis', 'Animals']
 // sidebar, the section pages, search and the generated registry files).
 export const HIDDEN_COMPONENTS = ['shirt', 'earbuds', 'gamepad', 'low-poly-runner', 'low-poly-tiger']
 
-const ALL_CATEGORIES = ['Text', 'Animation', 'Interfaces', 'AI Agents', 'Charts', '3D & Materials', 'Low Poly 3D', 'Animals', 'Scenes & Assets', 'Icons & Emojis']
+const ALL_CATEGORIES = ['Text', 'Animation', 'Interfaces', 'AI Agents', 'Charts', '3D & Materials', 'Low Poly 3D', 'Animals', 'Scenes & Assets', '2D Vector', 'Icons & Emojis']
 export const CATEGORIES = ALL_CATEGORIES.filter((c) => !HIDDEN_CATEGORIES.includes(c))
 
 // The UI and Backgrounds section is grouped by style, in this order.
@@ -1099,7 +1100,7 @@ const ALL_COMPONENTS = [
   {
     slug: 'agent-figure',
     name: 'Agent Figure',
-    category: 'AI Agents',
+    category: '2D Vector',
     isNew: true,
     description: 'A pictogram person that acts out what an agent is doing: it walks and runs in side profile, sits down and crosses its legs, types, thinks, waves, dances and more, blending smoothly between sixteen activities under a gradient of your own colours.',
     controls: [
@@ -1142,7 +1143,7 @@ const ALL_COMPONENTS = [
   {
     slug: 'stick-agent',
     name: 'Stick Agent',
-    category: 'AI Agents',
+    category: '2D Vector',
     isNew: true,
     description: 'A hand-drawn stick character with a big round head and a face that changes with what it is doing. It shares the Agent Figure moves: walking and running in side profile, sitting down with crossed legs, typing, thinking, dancing and more.',
     controls: [
@@ -1185,7 +1186,7 @@ const ALL_COMPONENTS = [
   {
     slug: 'doodle-kid',
     name: 'Doodle Kid',
-    category: 'AI Agents',
+    category: '2D Vector',
     isNew: true,
     description: 'A hand-inked school kid with curly hair, round glasses, a hoodie and high-tops who acts out what an agent is doing. Sixteen shared activities, a face that changes with each, and a gradient hoodie in your own colours.',
     controls: [
@@ -1237,7 +1238,7 @@ const ALL_COMPONENTS = [
   {
     slug: 'doodle-girl',
     name: 'Doodle Girl',
-    category: 'AI Agents',
+    category: '2D Vector',
     isNew: true,
     description: 'The Doodle Kid\'s classmate: long curls under a headband, round glasses, a hoodie, and a skirt over leggings. The same sixteen activities and changing face, with hair that sways and streams back at a run, and a choice of hair and outfit.',
     controls: [
@@ -1289,7 +1290,7 @@ const ALL_COMPONENTS = [
   {
     slug: 'neon-runner',
     name: 'Neon Runner',
-    category: 'AI Agents',
+    category: '2D Vector',
     isNew: true,
     description: 'A figure bent out of neon tube that acts out what an agent is doing. It stutters as it lights, glows in your own gradient, and leaves trails of light that stream back when it walks or runs. Sixteen shared activities.',
     controls: [
@@ -1332,7 +1333,7 @@ const ALL_COMPONENTS = [
   {
     slug: 'blueprint-bot',
     name: 'Blueprint Bot',
-    category: 'AI Agents',
+    category: '2D Vector',
     isNew: true,
     description: 'A robot drawn as a moving blueprint that acts out what an agent is doing, annotated live: the angle of its elbow and knee, its overall height and the path its hand has taken. Sixteen shared activities.',
     controls: [
@@ -1374,7 +1375,7 @@ const ALL_COMPONENTS = [
   {
     slug: 'paper-pal',
     name: 'Paper Pal',
-    category: 'AI Agents',
+    category: '2D Vector',
     isNew: true,
     description: 'A puppet cut out of coloured paper that acts out what an agent is doing: torn white edges, paper fibre, soft shadows between the layers, brass pins at the joints and stop-motion timing. Sixteen shared activities.',
     controls: [
@@ -1425,7 +1426,7 @@ const ALL_COMPONENTS = [
   {
     slug: 'pixel-hero',
     name: 'Pixel Hero',
-    category: 'AI Agents',
+    category: '2D Vector',
     isNew: true,
     description: 'A little plumed knight in real pixels that acts out what an agent is doing: plotted cell by cell with a one-cell outline, a dithered tunic in your colours, a streaming cape and stepped sprite timing. Sixteen shared activities.',
     controls: [
@@ -1470,7 +1471,7 @@ const ALL_COMPONENTS = [
   {
     slug: 'clay-buddy',
     name: 'Clay Buddy',
-    category: 'AI Agents',
+    category: '2D Vector',
     isNew: true,
     description: 'A lump of modelling clay with eyes that acts out what an agent is doing: rounded shading, pressed thumbprints and a surface that shifts each frame, like stop-motion. Sixteen shared activities.',
     controls: [
@@ -1511,7 +1512,7 @@ const ALL_COMPONENTS = [
   {
     slug: 'chalk-teacher',
     name: 'Chalk Teacher',
-    category: 'AI Agents',
+    category: '2D Vector',
     isNew: true,
     description: 'A teacher sketched in chalk who acts out what an agent is doing: wobbling lines broken up by the board, smudges left behind, dust when feet land and a note on the board for each activity. Sixteen shared activities.',
     controls: [
@@ -1557,7 +1558,7 @@ const ALL_COMPONENTS = [
   {
     slug: 'ink-ninja',
     name: 'Ink Ninja',
-    category: 'AI Agents',
+    category: '2D Vector',
     isNew: true,
     description: 'A ninja painted in brush and ink who acts out what an agent is doing: strokes that swell with speed and run dry, sweeps of pale wash, spatter on landing and a scarf blown about behind. Sixteen shared activities.',
     controls: [
@@ -1602,7 +1603,7 @@ const ALL_COMPONENTS = [
   {
     slug: 'origami-fox',
     name: 'Origami Fox',
-    category: 'AI Agents',
+    category: '2D Vector',
     isNew: true,
     description: 'A fox folded from paper that acts out what an agent is doing: a real little 3D model of flat facets that catch the light as it turns, with a swishing tail, that opens up from a flat sheet. Sixteen shared activities.',
     controls: [
@@ -1646,7 +1647,7 @@ const ALL_COMPONENTS = [
   {
     slug: 'astro-cat',
     name: 'Astro Cat',
-    category: 'AI Agents',
+    category: '2D Vector',
     isNew: true,
     description: 'A cat in a spacesuit, in the flat colours and grain of an old space poster, that acts out what an agent is doing: sliding reflections on a bubble helmet, low-gravity steps, a curling tail, a moon and a ringed planet. Sixteen shared activities.',
     controls: [
@@ -1696,7 +1697,7 @@ const ALL_COMPONENTS = [
   {
     slug: 'stained-glass-knight',
     name: 'Stained Glass Knight',
-    category: 'AI Agents',
+    category: '2D Vector',
     isNew: true,
     description: 'A knight of stained glass who acts out what an agent is doing: coloured panes held in lead, a crowned helm, a turning halo, and a sun that moves behind a pointed window, brightening each pane and throwing colour on the floor. Sixteen shared activities.',
     controls: [
@@ -1740,6 +1741,58 @@ const ALL_COMPONENTS = [
     // `set` lets a click in the grid pick that activity
     preview: (p, set) => <GlassKnight {...p} onChange={set} />,
     files: ['GlassKnight.jsx', 'AgentFigure.jsx'],
+    deps: [],
+  },
+  {
+    slug: 'ink-portrait',
+    name: 'Ink Portrait',
+    category: '2D Vector',
+    isNew: true,
+    description: 'A flat ink portrait that gives an agent a face: choppy fringe, wavy hair and a spotted top. It blinks, breathes, turns towards the pointer and moves between twelve moods, with hair that swings after the head. Show the bust or the full body, with a gesture for every mood. Six hairstyles, four tops, glasses, earrings and full colours.',
+    controls: [
+      { name: 'mood', type: 'select', options: ['auto', ...PORTRAIT_MOODS], default: 'auto' },
+      { name: 'layout', type: 'select', options: ['single', 'grid'], default: 'single' },
+      { name: 'body', type: 'select', options: PORTRAIT_BODIES, default: 'bust' },
+      { name: 'hair', type: 'select', options: PORTRAIT_HAIR, default: 'wavy' },
+      { name: 'top', type: 'select', options: PORTRAIT_TOPS, default: 'dots' },
+      { name: 'bottoms', type: 'select', options: PORTRAIT_BOTTOMS, default: 'trousers' },
+      { name: 'glasses', type: 'toggle', default: false },
+      { name: 'earrings', type: 'toggle', default: false },
+      { name: 'blush', type: 'toggle', default: false },
+      { name: 'follow', type: 'toggle', default: true },
+      {
+        name: 'palette',
+        type: 'presets',
+        options: [
+          { name: 'Ink', values: { bottomColor: '#ffffff', shoeColor: '#1d2730', hairColor: '#1d2730', skinColor: '#ffffff', topColor: '#1d2730', patternColor: '#ffffff', lineColor: '#1d2730', accentColor: '#1d2730', blushColor: '#ffb3a7', glassesColor: '#1d2730', mouthColor: '#1d2730', tongueColor: '#ff8f8a', backdropColor: '#ffe3d3', backdrop: 'none', blush: false } },
+          { name: 'Coral', values: { bottomColor: '#3f5a8a', shoeColor: '#fff1e2', hairColor: '#5a2a27', skinColor: '#f7cfb4', topColor: '#ff6f5e', patternColor: '#fff1e2', lineColor: '#2b1a1d', accentColor: '#ff6f5e', blushColor: '#ff9f8c', glassesColor: '#2b1a1d', mouthColor: '#7a2230', tongueColor: '#ff8f8a', backdropColor: '#ffe0b8', backdrop: 'circle', blush: true } },
+          { name: 'Ocean', values: { bottomColor: '#f2e3c6', shoeColor: '#ffd35c', hairColor: '#16202e', skinColor: '#8d5a3e', topColor: '#2f8fd8', patternColor: '#d9f1ff', lineColor: '#10151f', accentColor: '#1f7fd0', blushColor: '#c4684f', glassesColor: '#ffd35c', mouthColor: '#4a1a22', tongueColor: '#f0807c', backdropColor: '#bfe6f5', backdrop: 'circle', blush: true } },
+          { name: 'Forest', values: { bottomColor: '#e9c46a', shoeColor: '#7a4526', hairColor: '#c8622e', skinColor: '#fbdcc4', topColor: '#2f7a55', patternColor: '#f4e6b0', lineColor: '#23241f', accentColor: '#2f7a55', blushColor: '#f5a58a', glassesColor: '#2f7a55', mouthColor: '#7a2a2a', tongueColor: '#ff9a8c', backdropColor: '#dcebc2', backdrop: 'circle', blush: true } },
+          { name: 'Candy', values: { bottomColor: '#ffd84a', shoeColor: '#f27ab0', hairColor: '#f27ab0', skinColor: '#ffe4d6', topColor: '#7b5cf0', patternColor: '#ffd84a', lineColor: '#2c1c4a', accentColor: '#7b5cf0', blushColor: '#ff9ec0', glassesColor: '#7b5cf0', mouthColor: '#8a2350', tongueColor: '#ff9ab4', backdropColor: '#e3dbff', backdrop: 'square', blush: true } },
+        ],
+      },
+      { name: 'backdrop', type: 'select', options: PORTRAIT_BACKDROPS, default: 'none' },
+      { name: 'hairColor', type: 'color', default: '#1d2730' },
+      { name: 'skinColor', type: 'color', default: '#ffffff' },
+      { name: 'topColor', type: 'color', default: '#1d2730' },
+      { name: 'patternColor', type: 'color', default: '#ffffff' },
+      { name: 'bottomColor', type: 'color', default: '#ffffff' },
+      { name: 'shoeColor', type: 'color', default: '#1d2730' },
+      { name: 'lineColor', type: 'color', default: '#1d2730' },
+      { name: 'accentColor', type: 'color', default: '#1d2730' },
+      { name: 'blushColor', type: 'color', default: '#ffb3a7' },
+      { name: 'glassesColor', type: 'color', default: '#1d2730' },
+      { name: 'earringColor', type: 'color', default: '#f2a93b' },
+      { name: 'mouthColor', type: 'color', default: '#1d2730' },
+      { name: 'tongueColor', type: 'color', default: '#ff8f8a' },
+      { name: 'backdropColor', type: 'color', default: '#ffe3d3' },
+      { name: 'line', type: 'range', min: 1.2, max: 5, step: 0.1, default: 2.6 },
+      { name: 'speed', type: 'range', min: 0.3, max: 2.5, step: 0.1, default: 1 },
+      { name: 'size', type: 'range', min: 60, max: 480, step: 10, default: 340, unit: 'px' },
+      { name: 'label', type: 'toggle', default: true },
+    ],
+    preview: (p) => <InkPortrait {...p} />,
+    files: ['InkPortrait.jsx'],
     deps: [],
   },
   {

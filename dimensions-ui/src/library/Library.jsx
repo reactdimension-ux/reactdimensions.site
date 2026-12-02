@@ -25,6 +25,8 @@ const CAT_ICON = {
   Animals: <path d="M3.7 9a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0-2.6 0zM6.7 5.6a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0-2.6 0zM10.7 5.6a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0-2.6 0zM13.7 9a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0-2.6 0zM10 11c-2.200 0-4 1.900-4 3.500 0 1.200 1.100 1.700 2.300 1.700.600 0 1.100-.300 1.700-.300s1.100.300 1.700.300c1.200 0 2.300-.500 2.300-1.700 0-1.600-1.800-3.500-4-3.500z" />,
   // a landscape: sun over two hills
   'Scenes & Assets': <path d="M2.5 16h15M2.5 16l5-7 3.5 4.5 2-2.5 4.5 5M13 5.5a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0-3 0z" />,
+  // a pen-tool curve: an anchor with its two handles above an arc
+  '2D Vector': <path d="M8.5 3.5h3v3h-3zM2.5 14h3v3h-3zM14.5 14h3v3h-3zM8.5 5H3M11.5 5H17M4 14c0-4.500 1.800-7.500 4.500-8.500M16 14c0-4.500-1.800-7.500-4.500-8.500" />,
   'Icons & Emojis': <path d="M3.2 6.2a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0-5.6 0zM11.5 3.4h5v5h-5zM10 11l4.5 6h-9z" />,
 }
 
@@ -527,7 +529,7 @@ function Sidebar({ active, open, onClose, favs, category }) {
             Browse all components
           </Link>
           {/* "All" lives in the Browse all link above, so the picker holds only the categories. */}
-          <div className="cat-picker" role="tablist" aria-label="Category" style={{ '--col': Math.max(0, tabs.indexOf(cat)) % 4, '--row': Math.floor(Math.max(0, tabs.indexOf(cat)) / 4) }}>
+          <div className="cat-picker" role="tablist" aria-label="Category" style={{ '--col': Math.max(0, tabs.indexOf(cat)) % 5, '--row': Math.floor(Math.max(0, tabs.indexOf(cat)) / 5) }}>
             {tabs.includes(cat) && <span className="pill-bg" aria-hidden="true" />}
             {tabs.map((t) => (
               <button key={t} role="tab" aria-selected={cat === t} aria-label={t} title={t} onClick={() => { onClose(); navigate(`/library/c/${catSlug(t)}`) }}>
