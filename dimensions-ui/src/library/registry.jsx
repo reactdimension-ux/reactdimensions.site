@@ -29,6 +29,7 @@ import SearchResultsStream from '../lib/SearchResultsStream.jsx'
 import PlanEditor from '../lib/PlanEditor.jsx'
 import RunHistory from '../lib/RunHistory.jsx'
 import RobotHelperModel from '../lib/RobotHelperModel.jsx'
+import MedicBotModel from '../lib/MedicBotModel.jsx'
 import ThoughtBubbles from '../lib/ThoughtBubbles.jsx'
 import OrbitingTools from '../lib/OrbitingTools.jsx'
 import LoadingSkeleton from '../lib/LoadingSkeleton.jsx'
@@ -2150,6 +2151,47 @@ const ALL_COMPONENTS = [
     preview: (p) => <RunHistory {...p} />,
     files: ['RunHistory.jsx'],
     deps: [],
+  },
+  {
+    slug: 'medic-bot',
+    name: 'Medic Bot',
+    category: 'AI Agents',
+    isNew: true,
+    description: 'A glossy little medic robot in 3D: a capsule body on domed feet, flipper arms, a springy antenna and a black glass visor with an LED face that fades between moods. It breathes, blinks and turns to follow the pointer. Tap it for a hop, a wave and heart eyes. Paint the shell white or with the Agent Figure gradients.',
+    controls: [
+      { name: 'mood', type: 'select', options: ['auto', 'happy', 'idle', 'wink', 'love', 'surprised', 'thinking', 'loading', 'sleepy'], default: 'auto' },
+      {
+        name: 'palette',
+        type: 'presets',
+        options: [
+          { name: 'Medic', values: { colorMode: 'solid', colorA: '#f7f7f4', colorB: '#e6eaed', colorC: '#cfd6dc', crossColor: '#7cc3c7' } },
+          { name: 'Sunset', values: { colorMode: 'gradient', colorA: '#ff8a3d', colorB: '#f0447c', colorC: '#6a4df5', crossColor: '#ffffff' } },
+          { name: 'Ocean', values: { colorMode: 'gradient', colorA: '#3fe0c5', colorB: '#2b8cf0', colorC: '#3a36c9', crossColor: '#ffffff' } },
+          { name: 'Aurora', values: { colorMode: 'flow', colorA: '#37d98a', colorB: '#22b8e6', colorC: '#a352f2', crossColor: '#ffffff' } },
+          { name: 'Candy', values: { colorMode: 'flow', colorA: '#ff6fb1', colorB: '#ffa44f', colorC: '#b06bff', crossColor: '#ffffff' } },
+          { name: 'Ember', values: { colorMode: 'radial', colorA: '#ffc233', colorB: '#f5642d', colorC: '#c22348', crossColor: '#ffffff' } },
+          { name: 'Forest', values: { colorMode: 'diagonal', colorA: '#a8d84a', colorB: '#2fa866', colorC: '#12666b', crossColor: '#ffffff' } },
+          { name: 'Clay', values: { colorMode: 'gradient', colorA: '#f0a884', colorB: '#d77757', colorC: '#96442c', crossColor: '#ffffff' } },
+          { name: 'Black', values: { colorMode: 'solid', colorA: '#141416', colorB: '#141416', colorC: '#141416', crossColor: '#7cc3c7' } },
+        ],
+      },
+      { name: 'colorMode', type: 'select', options: ['solid', 'gradient', 'flow', 'diagonal', 'radial'], default: 'solid' },
+      { name: 'colorA', type: 'color', default: '#f7f7f4' },
+      { name: 'colorB', type: 'color', default: '#e6eaed' },
+      { name: 'colorC', type: 'color', default: '#cfd6dc' },
+      { name: 'crossColor', type: 'color', default: '#7cc3c7' },
+      { name: 'eyeColor', type: 'color', default: '#19f2f2' },
+      { name: 'visorColor', type: 'color', default: '#1a1b1e' },
+      { name: 'finish', type: 'select', options: ['gloss', 'satin', 'matte'], default: 'gloss' },
+      { name: 'follow', type: 'toggle', default: true },
+      { name: 'speed', type: 'range', min: 0.3, max: 2, step: 0.1, default: 1 },
+      { name: 'background', type: 'color', default: '#e4e4e4' },
+      { name: 'autoRotate', type: 'toggle', default: false },
+    ],
+    preview: (p) => <MedicBotModel {...p} height="100%" />,
+    fill: true,
+    files: ['MedicBotModel.jsx', 'medicbot/MedicBot.jsx'],
+    deps: ['three', '@react-three/fiber', '@react-three/drei', '@react-three/postprocessing', 'postprocessing'],
   },
   {
     slug: 'robot-helper',
