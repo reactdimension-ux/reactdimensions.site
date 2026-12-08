@@ -938,7 +938,7 @@ const ALL_COMPONENTS = [
     slug: 'typing-indicator',
     name: 'Typing Indicator',
     category: 'AI Agents',
-    description: 'The "agent is typing" mark in twenty-four styles, from dots and wave bars to a self-drawing scribble, a neural pulse and glancing eyes.',
+    description: 'The "agent is typing" mark in 24 styles, from dots and wave bars to a scribble, a neural pulse and glancing eyes.',
     controls: [
       { name: 'kind', type: 'select', dropdown: true, options: TYPING_KINDS, default: 'dots' },
       { name: 'bubble', type: 'toggle', default: true },
@@ -1103,7 +1103,7 @@ const ALL_COMPONENTS = [
     name: 'Agent Figure',
     category: '2D Vector',
     isNew: true,
-    description: 'A pictogram person that acts out what an agent is doing: it walks and runs in side profile, sits down and crosses its legs, types, thinks, waves, dances and more, blending smoothly between sixteen activities under a gradient of your own colours.',
+    description: 'A pictogram person that walks, sits, types, thinks and dances to show what an agent is doing, in your own gradient.',
     controls: [
       { name: 'activity', type: 'select', options: FIGURE_ACTIVITIES, default: 'auto' },
       { name: 'layout', type: 'select', options: ['single', 'grid'], default: 'single' },
@@ -1146,7 +1146,7 @@ const ALL_COMPONENTS = [
     name: 'Stick Agent',
     category: '2D Vector',
     isNew: true,
-    description: 'A hand-drawn stick character with a big round head and a face that changes with what it is doing. It shares the Agent Figure moves: walking and running in side profile, sitting down with crossed legs, typing, thinking, dancing and more.',
+    description: 'A hand-drawn stick character with a changing face that walks, sits, types, thinks and dances as your agent works.',
     controls: [
       { name: 'activity', type: 'select', options: FIGURE_ACTIVITIES, default: 'auto' },
       { name: 'layout', type: 'select', options: ['single', 'grid'], default: 'single' },
@@ -1189,7 +1189,7 @@ const ALL_COMPONENTS = [
     name: 'Doodle Kid',
     category: '2D Vector',
     isNew: true,
-    description: 'A hand-inked school kid with curly hair, round glasses, a hoodie and high-tops who acts out what an agent is doing. Sixteen shared activities, a face that changes with each, and a gradient hoodie in your own colours.',
+    description: 'A hand-inked school kid with curly hair, round glasses and a gradient hoodie, acting out sixteen agent activities.',
     controls: [
       { name: 'activity', type: 'select', options: FIGURE_ACTIVITIES, default: 'auto' },
       { name: 'layout', type: 'select', options: ['single', 'grid'], default: 'single' },
@@ -1241,7 +1241,7 @@ const ALL_COMPONENTS = [
     name: 'Doodle Girl',
     category: '2D Vector',
     isNew: true,
-    description: 'The Doodle Kid\'s classmate: long curls under a headband, round glasses, a hoodie, and a skirt over leggings. The same sixteen activities and changing face, with hair that sways and streams back at a run, and a choice of hair and outfit.',
+    description: 'The Doodle Kid\'s classmate, with long curls and a headband, sixteen activities and a choice of hair and outfit.',
     controls: [
       { name: 'activity', type: 'select', options: FIGURE_ACTIVITIES, default: 'auto' },
       { name: 'layout', type: 'select', options: ['single', 'grid'], default: 'single' },
@@ -1293,7 +1293,7 @@ const ALL_COMPONENTS = [
     name: 'Neon Runner',
     category: '2D Vector',
     isNew: true,
-    description: 'A figure bent out of neon tube that acts out what an agent is doing. It stutters as it lights, glows in your own gradient, and leaves trails of light that stream back when it walks or runs. Sixteen shared activities.',
+    description: 'A neon-tube figure that flickers alight, glows in your gradient and trails light as it acts out agent activities.',
     controls: [
       { name: 'activity', type: 'select', options: FIGURE_ACTIVITIES, default: 'auto' },
       { name: 'layout', type: 'select', options: ['single', 'grid'], default: 'single' },
@@ -1336,7 +1336,7 @@ const ALL_COMPONENTS = [
     name: 'Blueprint Bot',
     category: '2D Vector',
     isNew: true,
-    description: 'A robot drawn as a moving blueprint that acts out what an agent is doing, annotated live: the angle of its elbow and knee, its overall height and the path its hand has taken. Sixteen shared activities.',
+    description: 'A robot drawn as a live blueprint, annotating its joint angles, height and hand path through sixteen activities.',
     controls: [
       { name: 'activity', type: 'select', options: FIGURE_ACTIVITIES, default: 'auto' },
       { name: 'layout', type: 'select', options: ['single', 'grid'], default: 'single' },
@@ -1378,7 +1378,7 @@ const ALL_COMPONENTS = [
     name: 'Paper Pal',
     category: '2D Vector',
     isNew: true,
-    description: 'A puppet cut out of coloured paper that acts out what an agent is doing: torn white edges, paper fibre, soft shadows between the layers, brass pins at the joints and stop-motion timing. Sixteen shared activities.',
+    description: 'A cut-paper puppet with torn edges, brass joint pins and stop-motion timing, acting out sixteen agent activities.',
     controls: [
       { name: 'activity', type: 'select', options: FIGURE_ACTIVITIES, default: 'auto' },
       { name: 'layout', type: 'select', options: ['single', 'grid'], default: 'single' },
@@ -1429,7 +1429,7 @@ const ALL_COMPONENTS = [
     name: 'Pixel Hero',
     category: '2D Vector',
     isNew: true,
-    description: 'A little plumed knight in real pixels that acts out what an agent is doing: plotted cell by cell with a one-cell outline, a dithered tunic in your colours, a streaming cape and stepped sprite timing. Sixteen shared activities.',
+    description: 'A little plumed pixel knight with a dithered tunic and streaming cape, acting out sixteen agent activities.',
     controls: [
       { name: 'activity', type: 'select', options: FIGURE_ACTIVITIES, default: 'auto' },
       { name: 'layout', type: 'select', options: ['single', 'grid'], default: 'single' },
@@ -1474,7 +1474,7 @@ const ALL_COMPONENTS = [
     name: 'Clay Buddy',
     category: '2D Vector',
     isNew: true,
-    description: 'A lump of modelling clay with eyes that acts out what an agent is doing: rounded shading, pressed thumbprints and a surface that shifts each frame, like stop-motion. Sixteen shared activities.',
+    description: 'A lump of modelling clay with eyes, thumbprints and stop-motion wobble, acting out sixteen agent activities.',
     controls: [
       { name: 'activity', type: 'select', options: FIGURE_ACTIVITIES, default: 'auto' },
       { name: 'layout', type: 'select', options: ['single', 'grid'], default: 'single' },
@@ -1515,7 +1515,7 @@ const ALL_COMPONENTS = [
     name: 'Chalk Teacher',
     category: '2D Vector',
     isNew: true,
-    description: 'A teacher sketched in chalk who acts out what an agent is doing: wobbling lines broken up by the board, smudges left behind, dust when feet land and a note on the board for each activity. Sixteen shared activities.',
+    description: 'A chalk-sketched teacher with smudges, footfall dust and board notes, acting out sixteen agent activities.',
     controls: [
       { name: 'activity', type: 'select', options: FIGURE_ACTIVITIES, default: 'auto' },
       { name: 'layout', type: 'select', options: ['single', 'grid'], default: 'single' },
@@ -1561,7 +1561,7 @@ const ALL_COMPONENTS = [
     name: 'Ink Ninja',
     category: '2D Vector',
     isNew: true,
-    description: 'A ninja painted in brush and ink who acts out what an agent is doing: strokes that swell with speed and run dry, sweeps of pale wash, spatter on landing and a scarf blown about behind. Sixteen shared activities.',
+    description: 'A brush-and-ink ninja with swelling strokes, spatter and a blown scarf, acting out sixteen agent activities.',
     controls: [
       { name: 'activity', type: 'select', options: FIGURE_ACTIVITIES, default: 'auto' },
       { name: 'layout', type: 'select', options: ['single', 'grid'], default: 'single' },
@@ -1606,7 +1606,7 @@ const ALL_COMPONENTS = [
     name: 'Origami Fox',
     category: '2D Vector',
     isNew: true,
-    description: 'A fox folded from paper that acts out what an agent is doing: a real little 3D model of flat facets that catch the light as it turns, with a swishing tail, that opens up from a flat sheet. Sixteen shared activities.',
+    description: 'A folded-paper 3D fox with a swishing tail that opens from a flat sheet and acts out sixteen agent activities.',
     controls: [
       { name: 'activity', type: 'select', options: FIGURE_ACTIVITIES, default: 'auto' },
       { name: 'layout', type: 'select', options: ['single', 'grid'], default: 'single' },
@@ -1650,7 +1650,7 @@ const ALL_COMPONENTS = [
     name: 'Astro Cat',
     category: '2D Vector',
     isNew: true,
-    description: 'A cat in a spacesuit, in the flat colours and grain of an old space poster, that acts out what an agent is doing: sliding reflections on a bubble helmet, low-gravity steps, a curling tail, a moon and a ringed planet. Sixteen shared activities.',
+    description: 'A retro space-poster cat with a bubble helmet and low-gravity steps, acting out sixteen agent activities.',
     controls: [
       { name: 'activity', type: 'select', options: FIGURE_ACTIVITIES, default: 'auto' },
       { name: 'layout', type: 'select', options: ['single', 'grid'], default: 'single' },
@@ -1700,7 +1700,7 @@ const ALL_COMPONENTS = [
     name: 'Stained Glass Knight',
     category: '2D Vector',
     isNew: true,
-    description: 'A knight of stained glass who acts out what an agent is doing: coloured panes held in lead, a crowned helm, a turning halo, and a sun that moves behind a pointed window, brightening each pane and throwing colour on the floor. Sixteen shared activities.',
+    description: 'A stained-glass knight with a turning halo and a moving sun behind, acting out sixteen agent activities.',
     controls: [
       { name: 'activity', type: 'select', options: FIGURE_ACTIVITIES, default: 'auto' },
       { name: 'layout', type: 'select', options: ['single', 'grid'], default: 'single' },
@@ -1749,7 +1749,7 @@ const ALL_COMPONENTS = [
     name: 'Ink Portrait',
     category: '2D Vector',
     isNew: true,
-    description: 'A flat ink portrait that gives an agent a face: choppy fringe, wavy hair and a spotted top. It blinks, breathes, turns towards the pointer and moves between twelve moods, with hair that swings after the head. Show the bust or the full body, with a gesture for every mood. Six hairstyles, four tops, glasses, earrings and full colours.',
+    description: 'A flat ink portrait that gives an agent a face: it blinks, follows the pointer and shifts between twelve moods.',
     controls: [
       { name: 'mood', type: 'select', options: ['auto', ...PORTRAIT_MOODS], default: 'auto' },
       { name: 'layout', type: 'select', options: ['single', 'grid'], default: 'single' },
@@ -2157,7 +2157,7 @@ const ALL_COMPONENTS = [
     name: 'Medic Bot',
     category: 'AI Agents',
     isNew: true,
-    description: 'A glossy little medic robot in 3D: a capsule body on domed feet, flipper arms, a springy antenna and a black glass visor with an LED face that fades between moods. It breathes, blinks and turns to follow the pointer. Tap it for a hop, a wave and heart eyes. Paint the shell white or with the Agent Figure gradients.',
+    description: 'A glossy 3D medic robot with an LED face that blinks, follows the pointer and hops when tapped. White or gradient shell.',
     controls: [
       { name: 'mood', type: 'select', options: ['auto', 'happy', 'idle', 'wink', 'love', 'surprised', 'thinking', 'loading', 'sleepy'], default: 'auto' },
       {
@@ -2356,7 +2356,7 @@ const ALL_COMPONENTS = [
     slug: 'agent-console',
     name: 'Agent Console',
     category: 'AI Agents',
-    description: 'A whole agent session in one window: a task is typed, the agent thinks, plans, runs tools, asks permission and streams its reply.',
+    description: 'A whole agent session in one window: it thinks, plans, runs tools, asks permission and streams its reply.',
     controls: [
       { name: 'task', type: 'text', default: 'Fix the timer that keeps running after unmount' },
       { name: 'autoApprove', type: 'toggle', default: true },
@@ -2379,7 +2379,7 @@ const ALL_COMPONENTS = [
     slug: 'bar-chart',
     name: 'Bar Chart',
     category: 'Charts',
-    description: 'Grouped, stacked or 100% bars, vertical or horizontal, with gradient fills, count-up values, hover tooltips and a legend that highlights one series.',
+    description: 'Grouped, stacked or 100% bars with gradient fills, count-up values, tooltips and a highlighting legend.',
     controls: [
       { name: 'data', type: 'text', default: 'Q1:42|31|18, Q2:58|44|26, Q3:73|52|35, Q4:91|66|47, Q5:84|71|52' },
       { name: 'series', type: 'text', default: 'Mobile, Web, API' },
@@ -2426,7 +2426,7 @@ const ALL_COMPONENTS = [
     slug: 'lollipop-chart',
     name: 'Lollipop Chart',
     category: 'Charts',
-    description: 'A stem and a dot per category: lighter than bars, with a movable baseline, colour by value or above/below, ranking and top-N highlight.',
+    description: 'A stem and dot per category, with a movable baseline, colour by value, ranking and top-N highlight.',
     controls: [
       { name: 'data', type: 'text', default: 'Rust:84, TypeScript:78, Python:71, Go:66, Kotlin:58, Swift:52, Ruby:41, PHP:33, Perl:19' },
       { name: 'title', type: 'text', default: 'Developer satisfaction' },
@@ -2470,7 +2470,7 @@ const ALL_COMPONENTS = [
     slug: 'dot-plot',
     name: 'Dot Plot',
     category: 'Charts',
-    description: 'Cleveland dots on a shared axis; two values per row get a gradient connector and a green or red change chip. Zoom the axis or start at zero.',
+    description: 'Cleveland dots on a shared axis, with gradient connectors and green or red change chips between two values.',
     controls: [
       { name: 'data', type: 'text', default: 'Berlin:62|78, Lisbon:48|71, Toronto:71|74, Austin:55|69, Osaka:80|77, Nairobi:34|58, Lima:41|52' },
       { name: 'series', type: 'text', default: '2022, 2024' },
@@ -2516,7 +2516,7 @@ const ALL_COMPONENTS = [
     slug: 'bullet-chart',
     name: 'Bullet Chart',
     category: 'Charts',
-    description: 'Actual against target over shaded ranges, scaled so every target lines up. Bars take their colour from status; horizontal or vertical.',
+    description: 'Actual against target over shaded ranges, coloured by status, horizontal or vertical.',
     controls: [
       { name: 'data', type: 'text', default: 'Revenue:912|1000, New customers:340|300, Satisfaction:4.1|4.5, Uptime:99.2|99.9, Support tickets:86|60, Profit margin:21|25' },
       { name: 'title', type: 'text', default: 'Q4 scorecard' },
@@ -2562,7 +2562,7 @@ const ALL_COMPONENTS = [
     slug: 'radar-chart',
     name: 'Radar Chart',
     category: 'Charts',
-    description: 'Several series on spokes: polygon or circular web, smooth curves, filled gradients, vertex dots and values, and a tooltip per axis.',
+    description: 'Several series on a polygon or circular web, with smooth curves, gradient fills and a tooltip per axis.',
     controls: [
       { name: 'data', type: 'text', default: 'Speed:88|62|70, Power:72|90|58, Defense:64|55|86, Range:81|48|66, Stamina:59|77|91, Skill:92|70|60' },
       { name: 'series', type: 'text', default: 'Falcon, Bison, Tortoise' },
@@ -2658,7 +2658,7 @@ const ALL_COMPONENTS = [
     slug: 'box-plot',
     name: 'Box Plot',
     category: 'Charts',
-    description: 'Median, quartiles, whiskers and outliers per group. Choose the whisker rule, notch the boxes, and add raw points and the mean.',
+    description: 'Median, quartiles, whiskers and outliers per group, with notches, raw points and the mean as options.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'groups', type: 'range', min: 1, max: 6, step: 1, default: 4 },
@@ -2845,7 +2845,7 @@ const ALL_COMPONENTS = [
     slug: 'scatter-plot',
     name: 'Scatter Plot',
     category: 'Charts',
-    description: 'One dot per item with grouped colours, trend lines with correlation r, nearest-point hover and a drag-to-select box that summarises the selection.',
+    description: 'Grouped dots with trend lines, correlation r, nearest-point hover and a drag-to-select summary box.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'count', type: 'range', min: 10, max: 600, step: 10, default: 140 },
@@ -2892,7 +2892,7 @@ const ALL_COMPONENTS = [
     slug: 'bubble-chart',
     name: 'Bubble Chart',
     category: 'Charts',
-    description: 'A scatter with a third number as bubble area, or packed into a cluster with no axes. Group or value colours, inside labels, a size key and quadrant lines.',
+    description: 'A scatter with bubble area as a third value, or a packed cluster, with a size key and quadrant lines.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'count', type: 'range', min: 10, max: 600, step: 10, default: 18 },
@@ -2939,7 +2939,7 @@ const ALL_COMPONENTS = [
     slug: 'heatmap',
     name: 'Heatmap',
     category: 'Charts',
-    description: 'A grid of cells coloured by value, with sequential, diverging or spectrum scales, a hover crosshair, a gradient legend and a diagonal fade-in.',
+    description: 'A grid of cells coloured by value, with three scale types, a hover crosshair and a gradient legend.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'columns', type: 'text', default: '' },
@@ -2982,7 +2982,7 @@ const ALL_COMPONENTS = [
     slug: 'hexbin-plot',
     name: 'Hexbin Plot',
     category: 'Charts',
-    description: 'Thousands of points binned into hexagons, squares or circles and coloured by count, with linear, sqrt or log scales and a size-by-count option.',
+    description: 'Thousands of points binned into hexagons, squares or circles and coloured by count on linear or log scales.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'count', type: 'range', min: 200, max: 8000, step: 100, default: 3200 },
@@ -3061,7 +3061,7 @@ const ALL_COMPONENTS = [
     slug: 'sankey-diagram',
     name: 'Sankey Diagram',
     category: 'Charts',
-    description: 'Bands between nodes sized by flow. Gradient links, self-arranging columns, a sweep-in reveal and hover that traces a path end to end.',
+    description: 'Flow bands sized between nodes, with gradient links, a sweep-in reveal and hover that traces a path.',
     controls: [
       { name: 'data', type: 'text', default: 'Search>Landing:520, Ads>Landing:310, Social>Landing:180, Referral>Landing:90, Landing>Signup:430, Landing>Bounced:670, Signup>Trial:260, Signup>Free plan:170, Trial>Paid:150, Trial>Churned:110, Free plan>Paid:35' },
       { name: 'title', type: 'text', default: 'Where visitors go' },
@@ -3101,7 +3101,7 @@ const ALL_COMPONENTS = [
     slug: 'alluvial-diagram',
     name: 'Alluvial Diagram',
     category: 'Charts',
-    description: 'Follows groups across several stages, each band keeping the colour of where it started or ended. Hover traces a group through every stage.',
+    description: 'Follows groups across stages, each band keeping its start or end colour. Hover traces one group.',
     controls: [
       { name: 'data', type: 'text', default: 'Free>Free>Free:420, Free>Pro>Pro:180, Free>Pro>Team:60, Free>Free>Pro:110, Free>Free>Churned:240, Pro>Pro>Pro:260, Pro>Team>Team:90, Pro>Pro>Churned:70, Pro>Free>Free:40, Team>Team>Team:150, Team>Pro>Pro:20' },
       { name: 'stages', type: 'text', default: 'January, April, July' },
@@ -3139,7 +3139,7 @@ const ALL_COMPONENTS = [
     slug: 'chord-diagram',
     name: 'Chord Diagram',
     category: 'Charts',
-    description: 'Groups on a circle joined by ribbons sized by the flow between them. Directed or not, gradient or solid ribbons, and hover that isolates one group.',
+    description: 'Groups on a circle joined by ribbons sized by flow. Hover isolates one group.',
     controls: [
       { name: 'data', type: 'text', default: 'Design:0|42|18|9|6, Engineering:38|0|55|24|12, Product:22|48|0|30|20, Marketing:8|14|26|0|34, Sales:4|10|18|40|0' },
       { name: 'title', type: 'text', default: 'Who asks whom for help' },
@@ -3178,7 +3178,7 @@ const ALL_COMPONENTS = [
     slug: 'network-graph',
     name: 'Network Graph',
     category: 'Charts',
-    description: 'A live force layout you can drag, with nodes sized by connections, communities found and coloured automatically, and neighbours lit on hover.',
+    description: 'A draggable force layout with nodes sized by connections, auto-coloured communities and lit neighbours.',
     controls: [
       { name: 'data', type: 'text', default: 'Ada-Grace:3, Ada-Linus:2, Ada-Alan:4, Grace-Alan:2, Grace-Ken:1, Alan-Ken:2, Linus-Ken:1, Ken-Dennis:4, Dennis-Bjarne:2, Dennis-Brian:3, Brian-Bjarne:1, Bjarne-Guido:2, Guido-Larry:1, Guido-Yukihiro:2, Larry-Yukihiro:1, Larry-Rasmus:2, Rasmus-Brendan:2, Brendan-Anders:3, Anders-James:2, James-Bjarne:1, James-Brendan:1, Margaret-Ada:2, Margaret-Grace:3, Margaret-Barbara:2, Barbara-Edsger:3, Edsger-Tony:2, Tony-Barbara:1, Edsger-Alan:1, Yukihiro-Matz:3, Matz-Larry:1' },
       { name: 'title', type: 'text', default: 'Who works with whom' },
@@ -3216,7 +3216,7 @@ const ALL_COMPONENTS = [
     slug: 'funnel-chart',
     name: 'Funnel Chart',
     category: 'Charts',
-    description: 'Stages narrowing as people drop out, as a smooth funnel, stepped trapezoids or bars, with step conversion chips and share of the first stage.',
+    description: 'Drop-off by stage as a smooth funnel, trapezoids or bars, with step conversion chips.',
     controls: [
       { name: 'data', type: 'text', default: 'Visited site:12400, Viewed pricing:6800, Started signup:3900, Created account:2700, Started trial:1500, Became customer:610' },
       { name: 'title', type: 'text', default: 'Signup funnel' },
@@ -3256,7 +3256,7 @@ const ALL_COMPONENTS = [
     slug: 'tree-chart',
     name: 'Tree Chart',
     category: 'Charts',
-    description: 'A hierarchy top-down, left-to-right or radial, with cards or dots, curved, elbow or straight links, and branches that fold and unfold on click.',
+    description: 'A top-down, sideways or radial hierarchy with curved or elbow links and branches that fold on click.',
     controls: [
       { name: 'data', type: 'text', default: 'CEO/CTO/Platform/API, CEO/CTO/Platform/Infra, CEO/CTO/Mobile/iOS, CEO/CTO/Mobile/Android, CEO/CPO/Design, CEO/CPO/Research, CEO/CFO/Finance, CEO/CFO/Legal, CEO/COO/Sales/EMEA, CEO/COO/Sales/Americas, CEO/COO/Support' },
       { name: 'title', type: 'text', default: 'Company structure' },
@@ -3347,7 +3347,7 @@ const ALL_COMPONENTS = [
     slug: 'area-chart',
     name: 'Area Chart',
     category: 'Charts',
-    description: 'Filled series that overlap, stack into a total or stack to 100%, with gradient fills, a left-to-right sweep and a crosshair that lists every layer.',
+    description: 'Overlapping, stacked or 100% filled series with a sweep-in and a crosshair listing every layer.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'labels', type: 'text', default: '' },
@@ -3440,7 +3440,7 @@ const ALL_COMPONENTS = [
     slug: 'sparklines',
     name: 'Sparklines',
     category: 'Charts',
-    description: 'A list of metrics, each with a tiny line, area, bar or win/loss trend, its value and change, high/low marks, a normal band and hover scrubbing.',
+    description: 'A list of metrics, each with a tiny trend, value, change, high/low marks and hover scrubbing.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'names', type: 'text', default: 'Revenue, Active users, Conversion, Churn' },
@@ -3527,7 +3527,7 @@ const ALL_COMPONENTS = [
     slug: 'gantt-chart',
     name: 'Gantt Chart',
     category: 'Charts',
-    description: 'Tasks on a timeline with progress fills, milestone diamonds, dependency arrows, group colours, weekend shading and a today line.',
+    description: 'Tasks on a timeline with progress, milestones, dependency arrows, weekend shading and a today line.',
     controls: [
       { name: 'data', type: 'text', default: 'Research:0|9|100|1, Wireframes:6|15|100|1, Visual design:13|26|80|1, Design review:26|26|0|1, API:10|30|65|2, Frontend:20|42|40|2, Integration:38|48|10|2, QA:44|54|0|3, Beta:52|60|0|3, Launch:61|61|0|3' },
       { name: 'dependencies', type: 'text', default: 'Research>Wireframes, Wireframes>Visual design, Visual design>Design review, API>Integration, Frontend>Integration, Integration>QA, QA>Beta, Beta>Launch' },
@@ -3610,7 +3610,7 @@ const ALL_COMPONENTS = [
     slug: 'pie-chart',
     name: 'Pie & Donut Chart',
     category: 'Charts',
-    description: 'Shares of a whole as a pie, donut or half donut, with a live centre total, leader-line labels, hover lift and an "Other" slice.',
+    description: 'A pie, donut or half donut with a live centre total, leader-line labels and hover lift.',
     controls: [
       { name: 'data', type: 'text', default: 'Direct:38, Organic search:27, Social:14, Email:9, Referral:7, Paid:5' },
       { name: 'title', type: 'text', default: 'Where sign-ups come from' },
@@ -3655,7 +3655,7 @@ const ALL_COMPONENTS = [
     slug: 'treemap',
     name: 'Treemap',
     category: 'Charts',
-    description: 'Nested rectangles sized by value, with coloured groups, header strips, value shading, squarified or slice-and-dice tiling and click-to-zoom.',
+    description: 'Nested rectangles sized by value, with coloured groups, two tiling styles and click-to-zoom.',
     controls: [
       { name: 'data', type: 'text', default: 'Compute/Virtual machines:420, Compute/Containers:260, Compute/Functions:90, Storage/Object storage:310, Storage/Block storage:150, Storage/Backups:70, Database/Postgres:240, Database/Redis:80, Database/Search:60, Network/CDN:130, Network/Load balancers:55, Network/DNS:12, AI/GPU hours:360, AI/Inference API:140' },
       { name: 'rootName', type: 'text', default: 'All services' },
@@ -3698,7 +3698,7 @@ const ALL_COMPONENTS = [
     slug: 'sunburst',
     name: 'Sunburst',
     category: 'Charts',
-    description: 'A hierarchy as rings with click-to-zoom that re-spreads the rings, a live centre label, path highlighting and labels along each slice.',
+    description: 'A hierarchy as rings with click-to-zoom, a live centre label and path highlighting.',
     controls: [
       { name: 'data', type: 'text', default: 'Europe/Germany/Berlin:38, Europe/Germany/Munich:22, Europe/Germany/Hamburg:14, Europe/France/Paris:41, Europe/France/Lyon:12, Europe/UK/London:52, Europe/UK/Manchester:13, Americas/USA/New York:64, Americas/USA/San Francisco:47, Americas/USA/Austin:21, Americas/Canada/Toronto:26, Americas/Brazil/São Paulo:24, Asia/Japan/Tokyo:45, Asia/Japan/Osaka:14, Asia/India/Bangalore:33, Asia/Singapore/Singapore:28, Oceania/Australia/Sydney:19' },
       { name: 'rootName', type: 'text', default: 'All offices' },
@@ -3738,7 +3738,7 @@ const ALL_COMPONENTS = [
     slug: 'waffle-chart',
     name: 'Waffle Chart',
     category: 'Charts',
-    description: 'A 10 x 10 grid where each cell is 1%, filled by category as squares, circles or people, with a big headline number and a legend.',
+    description: 'A 10 x 10 grid where each cell is 1%, filled by category as squares, circles or people.',
     controls: [
       { name: 'data', type: 'text', default: 'Remote:46, Hybrid:31, In office:23' },
       { name: 'title', type: 'text', default: 'How the team works' },
@@ -3818,7 +3818,7 @@ const ALL_COMPONENTS = [
     slug: 'gauge-chart',
     name: 'Gauge',
     category: 'Charts',
-    description: 'One value on a half, three-quarter or full dial, with coloured zones, ticks, a target marker and a spring needle or a filling arc.',
+    description: 'One value on a dial with coloured zones, a target marker and a spring needle or filling arc.',
     controls: [
       { name: 'value', type: 'range', min: 0, max: 100, step: 1, default: 72 },
       { name: 'min', type: 'range', min: 0, max: 50, step: 1, default: 0 },
@@ -3861,7 +3861,7 @@ const ALL_COMPONENTS = [
     slug: 'progress-chart',
     name: 'Progress',
     category: 'Charts',
-    description: 'Progress for several jobs as linear bars, segmented bars, rings or concentric activity rings, with stripes, glow, an indeterminate mode and a done check.',
+    description: 'Several jobs as linear bars, segments or activity rings, with stripes, glow and a done check.',
     controls: [
       { name: 'data', type: 'text', default: 'Uploading assets:72, Processing video:38, Writing captions:12|20, Publishing:100' },
       { name: 'title', type: 'text', default: 'Release pipeline' },
@@ -3899,7 +3899,7 @@ const ALL_COMPONENTS = [
     slug: 'kpi-tiles',
     name: 'KPI Tiles',
     category: 'Charts',
-    description: 'Headline numbers that count up, with a change chip coloured by whether up is good, a from-value and a small trend line per tile.',
+    description: 'Headline numbers that count up, with a change chip and a small trend line per tile.',
     controls: [
       { name: 'data', type: 'text', default: 'Revenue:48200|41800, Active users:12840|13120, Conversion:3.8|3.1, Avg. response:182|240' },
       { name: 'prefixes', type: 'text', default: '$, , , ' },
@@ -4148,7 +4148,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-bar-chart',
     name: 'Flat Bar Chart',
     category: 'Charts',
-    description: 'An infographic bar chart: chunky rounded bars in flat colours with a striped top band, arrowhead axes, big value labels and a springy pop-up.',
+    description: 'Chunky rounded infographic bars with striped tops, big value labels and a springy pop-up.',
     controls: [
       { name: 'data', type: 'text', default: 'Jan:32, Feb:48, Mar:41, Apr:66, May:58, Jun:82' },
       { name: 'title', type: 'text', default: 'Monthly sales' },
@@ -4191,7 +4191,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-dot-matrix',
     name: 'Flat Dot Matrix',
     category: 'Charts',
-    description: 'A flat waffle grid of chunky dots filled in order by each category\'s share, with big percentage legend values and a diagonal pop-in wave.',
+    description: 'A flat waffle grid of chunky dots filled by each category\'s share, popping in as a diagonal wave.',
     controls: [
       { name: 'data', type: 'text', default: 'Mobile:46, Desktop:32, Tablet:12' },
       { name: 'title', type: 'text', default: 'Visits by device' },
@@ -4232,7 +4232,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-pictogram',
     name: 'Flat Pictogram',
     category: 'Charts',
-    description: 'A "7 in 10" style pictogram of flat person, heart, star or drop icons coloured by category share, with a big headline number and a striped accent.',
+    description: 'A "7 in 10" pictogram of person, heart, star or drop icons, with a big headline number.',
     controls: [
       { name: 'data', type: 'text', default: 'Use daily:7, Weekly:2, Rarely:1' },
       { name: 'title', type: 'text', default: 'How often people use it' },
@@ -4274,7 +4274,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-progress-bars',
     name: 'Flat Progress Bars',
     category: 'Charts',
-    description: 'A stack of chunky pill progress bars with striped (optionally sliding) fills, labels in coloured tabs, above or beside the bar, and the value at the end.',
+    description: 'Chunky striped pill progress bars with coloured label tabs and the value at the end.',
     controls: [
       { name: 'data', type: 'text', default: 'Research:50, Design:25, Build:60, Launch:75' },
       { name: 'title', type: 'text', default: 'Project progress' },
@@ -4445,7 +4445,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-percent-rings',
     name: 'Flat Percent Rings',
     category: 'Charts',
-    description: 'A row of chunky flat donut rings, each with a pale track, a thick striped arc that sweeps in and a big percentage in the middle.',
+    description: 'A row of chunky flat donut rings with striped arcs that sweep in around a big percentage.',
     controls: [
       { name: 'data', type: 'text', default: 'Design:95, Code:80, Content:65, SEO:50, Ads:30' },
       { name: 'title', type: 'text', default: 'Team skills' },
@@ -4488,7 +4488,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-donut-chart',
     name: 'Flat Donut Chart',
     category: 'Charts',
-    description: 'A segmented flat infographic donut with gapped, optionally exploded and staggered segments, percentage callouts on dotted leader lines and the total in the centre.',
+    description: 'A gapped or exploded flat donut with dotted percentage callouts and the total in the centre.',
     controls: [
       { name: 'data', type: 'text', default: 'Direct:38, Search:27, Social:16, Email:11, Other:8' },
       { name: 'title', type: 'text', default: 'Traffic sources' },
@@ -4531,7 +4531,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-pin-chart',
     name: 'Flat Pin Chart',
     category: 'Charts',
-    description: 'Flat infographic lollipop chart where each value is a stem topped by a teardrop map pin that drops in with a bounce, or a row of numbered pin badges.',
+    description: 'A lollipop chart topped with map pins that drop in with a bounce, or a row of numbered pin badges.',
     controls: [
       { name: 'data', type: 'text', default: 'Q1:10, Q2:20, Q3:35, Q4:50' },
       { name: 'title', type: 'text', default: 'Quarterly growth' },
@@ -4572,7 +4572,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-pyramid-chart',
     name: 'Flat Pyramid Chart',
     category: 'Charts',
-    description: 'Flat infographic layered pyramid (or funnel) of rounded colour bands with a striped light facet and dotted leader-line labels.',
+    description: 'A layered flat pyramid or funnel of rounded colour bands with dotted leader-line labels.',
     controls: [
       { name: 'data', type: 'text', default: 'Vision:10, Strategy:20, Tactics:30, Tasks:40' },
       { name: 'title', type: 'text', default: 'Planning pyramid' },
@@ -4615,7 +4615,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-step-timeline',
     name: 'Flat Step Timeline',
     category: 'Charts',
-    description: 'Flat infographic roadmap where a thick rounded road snakes through rows of numbered colour nodes, drawing on and popping each step in turn.',
+    description: 'A rounded road snaking through numbered colour nodes, drawing on one step at a time.',
     controls: [
       { name: 'data', type: 'text', default: 'Research:Q1, Design:Q2, Build:Q3, Test:Q4, Launch:Q5, Grow:Q6' },
       { name: 'title', type: 'text', default: 'Product roadmap' },
@@ -4655,7 +4655,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-lollipop-chart',
     name: 'Flat Lollipop Chart',
     category: 'Charts',
-    description: 'An infographic lollipop chart: chunky rounded stems on soft tracks with big flat dots, a movable baseline, rank badges, top-N highlight and a springy pop-out.',
+    description: 'Chunky stems with big flat dots, rank badges, top-N highlight and a springy pop-out.',
     controls: [
       { name: 'data', type: 'text', default: 'Rust:84, TypeScript:78, Python:71, Go:66, Kotlin:58, Swift:52, Ruby:41, PHP:33, Perl:19' },
       { name: 'title', type: 'text', default: 'Developer satisfaction' },
@@ -4704,7 +4704,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-dot-plot',
     name: 'Flat Dot Plot',
     category: 'Charts',
-    description: 'An infographic Cleveland dot plot: big flat dots joined by a striped pill tinted by direction, with solid up/down change chips and a zoomable axis.',
+    description: 'Big flat dots joined by striped pills, with up/down change chips and a zoomable axis.',
     controls: [
       { name: 'data', type: 'text', default: 'Berlin:62|78, Lisbon:48|71, Toronto:71|74, Austin:55|69, Osaka:80|77, Nairobi:34|58, Lima:41|52' },
       { name: 'series', type: 'text', default: '2022, 2024' },
@@ -4756,7 +4756,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-bullet-chart',
     name: 'Flat Bullet Chart',
     category: 'Charts',
-    description: 'An infographic bullet chart: chunky status-coloured bars with striped tips on rounded range tracks, a bold target marker and solid percent badges.',
+    description: 'Chunky status-coloured bars on rounded range tracks, with a bold target marker and percent badges.',
     controls: [
       { name: 'data', type: 'text', default: 'Revenue:912|1000, New customers:340|300, Satisfaction:4.1|4.5, Uptime:99.2|99.9, Support tickets:86|60, Profit margin:21|25' },
       { name: 'title', type: 'text', default: 'Q4 scorecard' },
@@ -4805,7 +4805,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-slope-chart',
     name: 'Flat Slope Chart',
     category: 'Charts',
-    description: 'An infographic slope chart: thick lines between two chunky posts, coloured by direction, with solid end-value badges, collision-free labels and highlighting.',
+    description: 'Thick lines between two posts, coloured by direction, with end-value badges and highlighting.',
     controls: [
       { name: 'data', type: 'text', default: 'Python:28|31, JavaScript:24|21, TypeScript:9|17, Java:14|10, C#:8|8, Go:4|7, Rust:2|6, PHP:7|4, Ruby:4|2' },
       { name: 'startLabel', type: 'text', default: '2021' },
@@ -4849,7 +4849,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-population-pyramid',
     name: 'Flat Population Pyramid',
     category: 'Charts',
-    description: 'An infographic population pyramid: chunky mirrored bars on soft tracks with striped outer tips, solid side badges and counts or percentages per side.',
+    description: 'Chunky mirrored bars with striped tips and side badges, in counts or percentages.',
     controls: [
       { name: 'data', type: 'text', default: '85+:1.1|2.0, 75-84:3.0|3.8, 65-74:5.2|5.8, 55-64:6.4|6.7, 45-54:6.6|6.6, 35-44:6.8|6.7, 25-34:7.0|6.8, 15-24:6.1|5.8, 5-14:5.6|5.3, 0-4:2.6|2.5' },
       { name: 'leftLabel', type: 'text', default: 'Male' },
@@ -4890,7 +4890,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-area-chart',
     name: 'Flat Area Chart',
     category: 'Charts',
-    description: 'Solid flat layers that overlap, stack into a total or stack to 100%, with dark top edges, a striped latest-period band and a springy left-to-right rise.',
+    description: 'Solid flat layers that overlap or stack, with dark top edges and a springy left-to-right rise.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'labels', type: 'text', default: '' },
@@ -4944,7 +4944,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-step-chart',
     name: 'Flat Step Chart',
     category: 'Charts',
-    description: 'Thick rounded step lines over a flat tint, with a hollow dot and a solid +/- chip at every change that pops as the line draws on.',
+    description: 'Thick rounded step lines with +/- chips that pop at every change as the line draws on.',
     controls: [
       { name: 'data', type: 'text', default: 'Basic:9|9|9|12|12|12|12|15|15|15|19|19, Pro:24|24|29|29|29|29|35|35|39|39|39|45' },
       { name: 'labels', type: 'text', default: 'Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec' },
@@ -5043,7 +5043,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-candlestick-chart',
     name: 'Flat Candlestick Chart',
     category: 'Charts',
-    description: 'Chunky rounded candles, OHLC bars or Heikin-Ashi with thick moving averages, a rounded volume pane, a solid last-price tag, scroll-to-zoom and drag-to-pan.',
+    description: 'Rounded candles, OHLC or Heikin-Ashi with moving averages, volume, scroll-zoom and drag-pan.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'candles', type: 'range', min: 20, max: 400, step: 5, default: 90 },
@@ -5090,7 +5090,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-gantt-chart',
     name: 'Flat Gantt Chart',
     category: 'Charts',
-    description: 'Flat infographic Gantt chart with chunky pill bars, striped remaining work, milestone diamonds, dependency arrows, weekend shading and a today pill.',
+    description: 'Chunky pill bars with milestones, dependency arrows, weekend shading and a today pill.',
     controls: [
       { name: 'data', type: 'text', default: 'Research:0|9|100|1, Wireframes:6|15|100|1, Visual design:13|26|80|1, Design review:26|26|0|1, API:10|30|65|2, Frontend:20|42|40|2, Integration:38|48|10|2, QA:44|54|0|3, Beta:52|60|0|3, Launch:61|61|0|3' },
       { name: 'dependencies', type: 'text', default: 'Research>Wireframes, Wireframes>Visual design, Visual design>Design review, API>Integration, Frontend>Integration, Integration>QA, QA>Beta, Beta>Launch' },
@@ -5134,7 +5134,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-streamgraph',
     name: 'Flat Streamgraph',
     category: 'Charts',
-    description: 'Flat infographic streamgraph: solid layers with white seams, chunky in-layer labels and a striped lead layer, with wiggle, silhouette, expand or zero baselines.',
+    description: 'Solid layers with white seams and in-layer labels, on four baseline styles.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'labels', type: 'text', default: '' },
@@ -5222,7 +5222,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-pareto-chart',
     name: 'Flat Pareto Chart',
     category: 'Charts',
-    description: 'Flat infographic Pareto chart: sorted chunky bars with the striped vital few, a thick cumulative-share line and an 80% threshold pill.',
+    description: 'Sorted chunky bars with the vital few striped, a cumulative line and an 80% threshold pill.',
     controls: [
       { name: 'data', type: 'text', default: 'Late delivery:142, Damaged item:96, Wrong size:71, Missing parts:38, Billing error:27, Rude support:18, Website bug:14, Other:9' },
       { name: 'title', type: 'text', default: 'Why customers complain' },
@@ -5264,7 +5264,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-treemap',
     name: 'Flat Treemap',
     category: 'Charts',
-    description: 'A flat infographic treemap with chunky rounded tiles on tinted group plates, coloured header chips, value shading, a striped lead tile per group and click-to-zoom.',
+    description: 'Chunky rounded tiles on tinted group plates, with header chips and click-to-zoom.',
     controls: [
       { name: 'data', type: 'text', default: 'Compute/Virtual machines:420, Compute/Containers:260, Compute/Functions:90, Storage/Object storage:310, Storage/Block storage:150, Storage/Backups:70, Database/Postgres:240, Database/Redis:80, Database/Search:60, Network/CDN:130, Network/Load balancers:55, Network/DNS:12, AI/GPU hours:360, AI/Inference API:140' },
       { name: 'rootName', type: 'text', default: 'All services' },
@@ -5309,7 +5309,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-sunburst',
     name: 'Flat Sunburst',
     category: 'Charts',
-    description: 'A flat infographic sunburst of chunky rounded rings split by clean gaps, lighter tints for deeper levels, a striped inner ring, a big centre total and click-to-zoom.',
+    description: 'Chunky rounded rings with clean gaps, a big centre total and click-to-zoom.',
     controls: [
       { name: 'data', type: 'text', default: 'Europe/Germany/Berlin:38, Europe/Germany/Munich:22, Europe/Germany/Hamburg:14, Europe/France/Paris:41, Europe/France/Lyon:12, Europe/UK/London:52, Europe/UK/Manchester:13, Americas/USA/New York:64, Americas/USA/San Francisco:47, Americas/USA/Austin:21, Americas/Canada/Toronto:26, Americas/Brazil/São Paulo:24, Asia/Japan/Tokyo:45, Asia/Japan/Osaka:14, Asia/India/Bangalore:33, Asia/Singapore/Singapore:28, Oceania/Australia/Sydney:19' },
       { name: 'rootName', type: 'text', default: 'All offices' },
@@ -5354,7 +5354,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-share-bar',
     name: 'Flat Share Bar',
     category: 'Charts',
-    description: 'Flat infographic share bars: chunky rounded rows split into their parts, diverging around a neutral middle (Likert) with the positive share called out, or stacked to 100%.',
+    description: 'Rounded rows split into parts, diverging around a neutral middle or stacked to 100%.',
     controls: [
       { name: 'data', type: 'text', default: 'Onboarding was easy:4|9|14|41|32, Docs answer my questions:8|17|22|36|17, Pricing is clear:15|24|20|29|12, I would recommend it:3|6|11|38|42, Support is fast:6|12|25|35|22' },
       { name: 'segments', type: 'text', default: 'Strongly disagree, Disagree, Neutral, Agree, Strongly agree' },
@@ -5401,7 +5401,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-word-cloud',
     name: 'Flat Word Cloud',
     category: 'Charts',
-    description: 'A flat infographic word cloud of chunky rounded word pills (or plain flat words) sized by weight, spiral-packed without overlap, with sideways words and a biggest-first pop-in.',
+    description: 'Rounded word pills sized by weight, spiral-packed and popping in biggest first.',
     controls: [
       { name: 'data', type: 'text', default: 'design:96, react:88, motion:74, components:70, 3D:66, typography:52, colour:49, layout:47, shaders:41, animation:40, accessibility:38, tokens:34, grid:31, spring:29, hover:27, gradient:26, glass:24, canvas:22, cursor:21, scroll:20, theme:19, icons:18, depth:17, light:16, texture:15, easing:15, sound:14, haptics:12, noise:12, blur:11, mesh:10, orbit:10, particles:9, keyframes:9, bezier:8, physics:8' },
       { name: 'title', type: 'text', default: 'What people search for' },
@@ -5445,7 +5445,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-gauge-chart',
     name: 'Flat Gauge',
     category: 'Charts',
-    description: 'A chunky flat dial split into coloured zones with clean gaps, a striped live zone, a bold spring needle or filling arc, ticks and a target pointer.',
+    description: 'A chunky zoned dial with a bold spring needle or filling arc and a target pointer.',
     controls: [
       { name: 'value', type: 'range', min: 0, max: 100, step: 1, default: 72 },
       { name: 'min', type: 'range', min: 0, max: 50, step: 1, default: 0 },
@@ -5495,7 +5495,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-kpi-tiles',
     name: 'Flat KPI Tiles',
     category: 'Charts',
-    description: 'Headline numbers on soft flat tiles that pop in and count up, with a solid up/down change chip, the from-value and a flat striped sparkline.',
+    description: 'Flat tiles that pop in and count up, with a change chip and a striped sparkline.',
     controls: [
       { name: 'data', type: 'text', default: 'Revenue:48200|41800, Active users:12840|13120, Conversion:3.8|3.1, Avg. response:182|240' },
       { name: 'prefixes', type: 'text', default: '$, , , ' },
@@ -5540,7 +5540,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-heatmap',
     name: 'Flat Heatmap',
     category: 'Charts',
-    description: 'A grid of chunky rounded cells in flat sequential, diverging or stepped tones, popping in as a diagonal wave, with a striped peak cell and a row/column crosshair.',
+    description: 'Chunky rounded cells in flat tones that wave in, with a striped peak and a crosshair.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'columns', type: 'text', default: '' },
@@ -5585,7 +5585,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-correlation-matrix',
     name: 'Flat Correlation Matrix',
     category: 'Charts',
-    description: 'Every variable against every other from -1 to +1 on soft flat tiles, as circles, squares, numbers with strength bars, filled cells or mixed, with clustering and a striped diagonal.',
+    description: 'Variable-by-variable correlation on flat tiles as circles, squares or numbers, with clustering.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'variables', type: 'range', min: 3, max: 10, step: 1, default: 8 },
@@ -5624,7 +5624,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-histogram',
     name: 'Flat Histogram',
     category: 'Charts',
-    description: 'Flat infographic histogram with chunky rounded bins, a striped tallest bin, a white-rimmed density curve and mean badges; groups overlay or stack.',
+    description: 'Chunky rounded bins with a density curve and mean badges; groups overlay or stack.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'groups', type: 'range', min: 1, max: 6, step: 1, default: 2 },
@@ -5678,7 +5678,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-box-plot',
     name: 'Flat Box Plot',
     category: 'Charts',
-    description: 'Flat infographic box plot with solid boxes, a striped upper quartile, a fat white median bar, round whiskers and hollow outlier rings.',
+    description: 'Solid boxes with a fat median bar, round whiskers and hollow outlier rings.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'groups', type: 'range', min: 1, max: 6, step: 1, default: 4 },
@@ -5733,7 +5733,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-violin-plot',
     name: 'Flat Violin Plot',
     category: 'Charts',
-    description: 'Flat infographic violin plot: solid density shapes with a striped middle-50% band, a slim dark box, a white median dot and the median value on top.',
+    description: 'Solid density shapes with a striped middle-50% band, median dot and value.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'groups', type: 'range', min: 1, max: 6, step: 1, default: 4 },
@@ -5786,7 +5786,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-ridgeline-plot',
     name: 'Flat Ridgeline Plot',
     category: 'Charts',
-    description: 'Flat infographic ridgeline plot: solid overlapping ridges outlined like cut paper, striped middle-50% bands, white median ticks and median values per row.',
+    description: 'Overlapping cut-paper ridges with middle-50% bands and median values per row.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'groups', type: 'range', min: 1, max: 6, step: 1, default: 6 },
@@ -5837,7 +5837,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-strip-plot',
     name: 'Flat Strip & Swarm Plot',
     category: 'Charts',
-    description: 'Flat infographic strip or beeswarm plot: every point a white-rimmed flat dot, a soft middle-50% band, a fat median bar and the median value on top.',
+    description: 'Strip or beeswarm points as rimmed dots, with a middle-50% band and median bar.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'groups', type: 'range', min: 1, max: 6, step: 1, default: 4 },
@@ -5889,7 +5889,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-scatter-plot',
     name: 'Flat Scatter Plot',
     category: 'Charts',
-    description: 'Flat infographic scatter with white-rimmed sticker dots, thick trend lines with r badges, arrowhead axes and a striped drag-to-select box.',
+    description: 'Sticker-style dots with thick trend lines, r badges and a drag-to-select box.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'count', type: 'range', min: 10, max: 600, step: 10, default: 140 },
@@ -5942,7 +5942,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-bubble-chart',
     name: 'Flat Bubble Chart',
     category: 'Charts',
-    description: 'Flat infographic bubbles with white rims and striped bands, sized by a third number, on axes or packed into a cluster, with inside labels and a size key.',
+    description: 'Rimmed bubbles sized by a third value, on axes or packed, with labels and a size key.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'count', type: 'range', min: 10, max: 600, step: 10, default: 18 },
@@ -5999,7 +5999,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-hexbin-plot',
     name: 'Flat Hexbin Plot',
     category: 'Charts',
-    description: 'Thousands of points binned into soft-cornered flat hexagons, squares or circles on a background-to-colour ramp, with a striped peak bin and badge.',
+    description: 'Thousands of points binned into flat hexagons, squares or circles with a peak badge.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'count', type: 'range', min: 200, max: 8000, step: 100, default: 3200 },
@@ -6047,7 +6047,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-parallel-coordinates',
     name: 'Flat Parallel Coordinates',
     category: 'Charts',
-    description: 'Flat parallel coordinates with chunky rounded tracks, pill axis names and thick lines on a two-colour diverging ramp, with striped drag-to-filter ranges.',
+    description: 'Chunky axes and thick two-colour lines with drag-to-filter ranges.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'dimensions', type: 'text', default: 'Price, Power, Weight, Efficiency, Range, Rating' },
@@ -6086,7 +6086,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-sankey-diagram',
     name: 'Flat Sankey Diagram',
     category: 'Charts',
-    description: 'A flat infographic Sankey with chunky striped node bars, solid tinted flow bands, a left-to-right sweep with popping nodes and hover that traces a path end to end.',
+    description: 'Chunky striped nodes and tinted flow bands, with hover that traces a path end to end.',
     controls: [
       { name: 'data', type: 'text', default: 'Search>Landing:520, Ads>Landing:310, Social>Landing:180, Referral>Landing:90, Landing>Signup:430, Landing>Bounced:670, Signup>Trial:260, Signup>Free plan:170, Trial>Paid:150, Trial>Churned:110, Free plan>Paid:35' },
       { name: 'title', type: 'text', default: 'Where visitors go' },
@@ -6129,7 +6129,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-alluvial-diagram',
     name: 'Flat Alluvial Diagram',
     category: 'Charts',
-    description: 'A flat infographic alluvial diagram with stage pills, chunky striped node bars and solid tinted bands that keep the colour of where each group started or ended.',
+    description: 'Stage pills, striped nodes and tinted bands that keep each group\'s start or end colour.',
     controls: [
       { name: 'data', type: 'text', default: 'Free>Free>Free:420, Free>Pro>Pro:180, Free>Pro>Team:60, Free>Free>Pro:110, Free>Free>Churned:240, Pro>Pro>Pro:260, Pro>Team>Team:90, Pro>Pro>Churned:70, Pro>Free>Free:40, Team>Team>Team:150, Team>Pro>Pro:20' },
       { name: 'stages', type: 'text', default: 'January, April, July' },
@@ -6172,7 +6172,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-chord-diagram',
     name: 'Flat Chord Diagram',
     category: 'Charts',
-    description: 'A flat infographic chord diagram with chunky rounded striped arcs and solid tinted ribbons that pop out from the centre, plus hover that isolates one group.',
+    description: 'Rounded striped arcs and tinted ribbons that pop from the centre; hover isolates a group.',
     controls: [
       { name: 'data', type: 'text', default: 'Design:0|42|18|9|6, Engineering:38|0|55|24|12, Product:22|48|0|30|20, Marketing:8|14|26|0|34, Sales:4|10|18|40|0' },
       { name: 'title', type: 'text', default: 'Who asks whom for help' },
@@ -6215,7 +6215,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-network-graph',
     name: 'Flat Network Graph',
     category: 'Charts',
-    description: 'A flat infographic network with solid white-rimmed nodes that pop in, thick rounded links, a draggable live force layout and automatically coloured communities.',
+    description: 'Rimmed nodes and thick links in a draggable force layout with coloured communities.',
     controls: [
       { name: 'data', type: 'text', default: 'Ada-Grace:3, Ada-Linus:2, Ada-Alan:4, Grace-Alan:2, Grace-Ken:1, Alan-Ken:2, Linus-Ken:1, Ken-Dennis:4, Dennis-Bjarne:2, Dennis-Brian:3, Brian-Bjarne:1, Bjarne-Guido:2, Guido-Larry:1, Guido-Yukihiro:2, Larry-Yukihiro:1, Larry-Rasmus:2, Rasmus-Brendan:2, Brendan-Anders:3, Anders-James:2, James-Bjarne:1, James-Brendan:1, Margaret-Ada:2, Margaret-Grace:3, Margaret-Barbara:2, Barbara-Edsger:3, Edsger-Tony:2, Tony-Barbara:1, Edsger-Alan:1, Yukihiro-Matz:3, Matz-Larry:1' },
       { name: 'title', type: 'text', default: 'Who works with whom' },
@@ -6257,7 +6257,7 @@ const ALL_COMPONENTS = [
     slug: 'flat-tree-chart',
     name: 'Flat Tree Chart',
     category: 'Charts',
-    description: 'A flat infographic tree, top-down, left-to-right or radial, with solid pill cards or chunky dots, thick rounded links and branches that fold on click.',
+    description: 'A top-down, sideways or radial tree of pill cards or dots, with folding branches.',
     controls: [
       { name: 'data', type: 'text', default: 'CEO/CTO/Platform/API, CEO/CTO/Platform/Infra, CEO/CTO/Mobile/iOS, CEO/CTO/Mobile/Android, CEO/CPO/Design, CEO/CPO/Research, CEO/CFO/Finance, CEO/CFO/Legal, CEO/COO/Sales/EMEA, CEO/COO/Sales/Americas, CEO/COO/Support' },
       { name: 'title', type: 'text', default: 'Company structure' },
@@ -6299,7 +6299,7 @@ const ALL_COMPONENTS = [
     name: '3D Pie Chart',
     category: 'Charts',
     isNew: true,
-    description: 'A real 3D pie or donut: glossy extruded wedges on a tilted three-quarter view, an exploded slice, big floating percentages, hover lift and drag to turn.',
+    description: 'A glossy 3D pie or donut with an exploded slice, floating percentages and drag to turn.',
     controls: [
       { name: 'data', type: 'text', default: 'Design:34, Mobile:8, Marketing:32, Sales:26' },
       { name: 'title', type: 'text', default: 'Budget split' },
@@ -6349,7 +6349,7 @@ const ALL_COMPONENTS = [
     name: '3D Bar Chart',
     category: 'Charts',
     isNew: true,
-    description: 'Glossy rounded 3D bars or cylinders on a soft floor with a back-wall scale: grouped, stacked or in depth rows, growing up one after another.',
+    description: 'Glossy 3D bars or cylinders, grouped, stacked or in depth rows, growing one by one.',
     controls: [
       { name: 'data', type: 'text', default: 'Jan:32, Feb:48, Mar:41, Apr:66, May:58, Jun:82' },
       { name: 'series', type: 'text', default: '' },
@@ -6402,7 +6402,7 @@ const ALL_COMPONENTS = [
     name: '3D Pyramid Chart',
     category: 'Charts',
     isNew: true,
-    description: 'A glossy 3D layered pyramid or funnel, cone or square, whose bands drop into place, with numbers on the front and big values on dotted leader lines.',
+    description: 'A glossy 3D pyramid or funnel whose bands drop into place, with leader-line values.',
     controls: [
       { name: 'data', type: 'text', default: 'Vision:10, Strategy:20, Tactics:30, Tasks:40' },
       { name: 'title', type: 'text', default: 'Planning pyramid' },
@@ -6450,7 +6450,7 @@ const ALL_COMPONENTS = [
     name: '3D Scatter Plot',
     category: 'Charts',
     isNew: true,
-    description: 'Glossy balls in a real x / y / z box whose walls swap sides as you orbit, with drop lines, floor shadows, size by a fourth value and guide lines to every wall on hover.',
+    description: 'Glossy balls in an orbitable x / y / z box, with drop lines, floor shadows and hover guides.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'count', type: 'range', min: 3, max: 200, step: 1, default: 28 },
@@ -6504,7 +6504,7 @@ const ALL_COMPONENTS = [
     name: '3D Surface Plot',
     category: 'Charts',
     isNew: true,
-    description: 'A grid of values as a terrain in a real 3D box: sequential, diverging or stepped colour, grid lines, a floor heatmap, rise-in, and hover to read any point.',
+    description: 'A grid of values as a 3D terrain with colour scales, a floor heatmap, rise-in and hover readouts.',
     controls: [
       { name: 'data', type: 'text', default: '' },
       { name: 'preset', type: 'select', options: ['peaks', 'ripple', 'saddle', 'waves', 'hills'], default: 'peaks' },
@@ -6903,7 +6903,7 @@ const ALL_COMPONENTS = [
     name: '3D Radar Chart',
     category: 'Charts',
     isNew: true,
-    description: 'Each series polygon extruded into a glossy slab floating over a flat radar web, the series stacked at different heights like layers.',
+    description: 'Each radar series extruded into a glossy slab, stacked in layers over a flat web.',
     controls: [
       // RADAR CONTROLS START
       { name: 'data', type: 'text', default: 'Speed:80|60, Power:65|85, Range:90|55, Comfort:55|75, Price:70|90, Design:85|65' },
@@ -7085,7 +7085,7 @@ const ALL_COMPONENTS = [
     slug: 'doodle-bar-chart',
     name: 'Doodle Bar Chart',
     category: 'Charts',
-    description: 'The bar chart drawn by hand: wobbly pen bars coloured in with hatching, scribbled values, a star on the biggest bar and a sticky-note tooltip.',
+    description: 'A hand-drawn bar chart with hatched pen bars, scribbled values and a sticky-note tooltip.',
     controls: [
       { name: 'data', type: 'text', default: 'Q1:42|31|18, Q2:58|44|26, Q3:73|52|35, Q4:91|66|47' },
       { name: 'series', type: 'text', default: 'Mobile, Web, API' },
@@ -7183,7 +7183,7 @@ const ALL_COMPONENTS = [
     slug: 'doodle-pie-chart',
     name: 'Doodle Pie Chart',
     category: 'Charts',
-    description: 'A pie or donut drawn by hand: hatched slices, percentages at the end of pen arrows, the total circled in the middle and slices that lift on hover.',
+    description: 'A hand-drawn pie or donut with hatched slices, pen-arrow percentages and a circled total.',
     controls: [
       { name: 'data', type: 'text', default: 'Direct:38, Organic search:27, Social:14, Email:9, Referral:7, Paid:5' },
       { name: 'title', type: 'text', default: 'Where sign-ups come from' },
@@ -9700,7 +9700,7 @@ const ALL_COMPONENTS = [
     name: 'Scroll Gallery',
     category: 'Animation',
     isNew: true,
-    description: 'Scroll down and a row of cards glides sideways, each picture drifting slightly inside its frame, with a counter and progress bar.',
+    description: 'Scroll down and a row of cards glides sideways, with a counter and progress bar.',
     controls: [
       { name: 'count', type: 'range', min: 3, max: 8, step: 1, default: 6 },
       { name: 'cardWidth', type: 'range', min: 180, max: 420, step: 10, default: 280, unit: 'px' },
@@ -9826,7 +9826,7 @@ const ALL_COMPONENTS = [
     name: 'Typewriter Text',
     category: 'Text',
     isNew: true,
-    description: 'Types like a person: uneven key timing, pauses at punctuation, a caret that blinks only while it waits. Separate phrases with |.',
+    description: 'Types like a person, with uneven timing, pauses at punctuation and a blinking caret.',
     controls: [
       { name: 'text', type: 'text', default: 'Design it.|Build it.|Ship it.', maxLength: 80 },
       { name: 'speed', type: 'range', min: 20, max: 200, step: 5, default: 70, unit: 'ms' },
@@ -9965,7 +9965,7 @@ const ALL_COMPONENTS = [
     name: 'Ink Bleed Text',
     category: 'Text',
     isNew: true,
-    description: 'Drops of ink land along the line and wick out through the paper, fast at first and slowing as they soak in, with ragged fibrous edges.',
+    description: 'Drops of ink land along the line and wick out through the paper with ragged, fibrous edges.',
     controls: [
       { name: 'text', type: 'text', default: 'Ink on paper', maxLength: 32 },
       { name: 'color', type: 'color', default: '#1d2b4f' },
@@ -10163,7 +10163,7 @@ const ALL_COMPONENTS = [
     name: 'Parallax Lines',
     category: 'Text',
     isNew: true,
-    description: 'Lines of type at different depths scroll at different rates: near ones big and fast, far ones small and slow. Separate lines with |.',
+    description: 'Lines of type at different depths: near ones big and fast, far ones small and slow.',
     controls: [
       { name: 'text', type: 'text', default: 'Near things rush past|Middle ground drifts|Far away barely moves|The horizon holds still', maxLength: 140 },
       { name: 'depth', type: 'range', min: 0, max: 2, step: 0.05, default: 1 },
@@ -10179,7 +10179,7 @@ const ALL_COMPONENTS = [
     name: 'Sticky Headline',
     category: 'Text',
     isNew: true,
-    description: 'A big headline that shrinks and slides up into the top bar as you scroll the article, becoming its title, and grows back out at the top.',
+    description: 'A big headline that shrinks into the top bar as you scroll, and grows back out at the top.',
     controls: [
       { name: 'headline', type: 'text', default: 'The quiet hour', maxLength: 40 },
       { name: 'kicker', type: 'text', default: 'Essay · 6 min read', maxLength: 40 },
@@ -10197,7 +10197,7 @@ const ALL_COMPONENTS = [
     name: 'Scroll Fill Text',
     category: 'Text',
     isNew: true,
-    description: 'A passage that fills with ink as you read down it: each line fills left to right as it crosses the middle, and drains when you scroll back.',
+    description: 'A passage that fills with ink line by line as you read, and drains when you scroll back.',
     controls: [
       { name: 'ink', type: 'color', default: '#1c1a16' },
       { name: 'muted', type: 'color', default: '#d6d3cc' },
@@ -10214,7 +10214,7 @@ const ALL_COMPONENTS = [
     name: 'Scrub Sentence',
     category: 'Text',
     isNew: true,
-    description: 'One long sentence on a single line that pans sideways as you scroll, lighting the word in the middle and leaning with your speed.',
+    description: 'One long line that pans sideways as you scroll, lighting the middle word and leaning with speed.',
     controls: [
       { name: 'text', type: 'text', default: 'A long sentence that pans past as you scroll, one word at a time, until you reach the end.', maxLength: 160 },
       { name: 'lean', type: 'range', min: 0, max: 3, step: 0.1, default: 1 },
@@ -10230,7 +10230,7 @@ const ALL_COMPONENTS = [
     name: 'Stack Lines',
     category: 'Text',
     isNew: true,
-    description: 'Lines on cards rise from the bottom as you scroll and pile onto a stack, the covered ones sinking back like a deck. Separate lines with |.',
+    description: 'Lines on cards rise as you scroll and pile into a stack like a deck.',
     controls: [
       { name: 'text', type: 'text', default: 'Collect the lines|Stack them like cards|Each one lands on the last|The ones underneath sink back|Scroll up to lift them off', maxLength: 200 },
       { name: 'peek', type: 'range', min: 4, max: 40, step: 1, default: 16, unit: 'px' },
@@ -10247,7 +10247,7 @@ const ALL_COMPONENTS = [
     name: 'Extruded Text',
     category: 'Text',
     isNew: true,
-    description: 'A solid 3D headline with rounded bevels on every edge, lit by a studio of soft boxes so highlights roll along the bevels as it turns.',
+    description: 'A solid 3D headline with rounded bevels that catch studio highlights as it turns.',
     controls: [
       { name: 'text', type: 'text', default: 'DEPTH', maxLength: 14 },
       { name: 'material', type: 'select', options: ['chrome', 'gold', 'plastic', 'glass'], default: 'chrome' },
@@ -10290,7 +10290,7 @@ const ALL_COMPONENTS = [
     name: 'Tumble Text',
     category: 'Text',
     isNew: true,
-    description: 'Letters as solid blocks with real rigid-body physics: they drop in, knock into each other, tip over and pile up. Grab one to throw it.',
+    description: 'Solid letter blocks with real physics that drop, collide and pile up. Grab one to throw it.',
     controls: [
       { name: 'text', type: 'text', default: 'TUMBLE', maxLength: 14 },
       { name: 'stagger', type: 'range', min: 0, max: 600, step: 20, default: 160, unit: 'ms' },
@@ -10368,7 +10368,7 @@ const ALL_COMPONENTS = [
     name: 'Word Cloud 3D',
     category: 'Text',
     isNew: true,
-    description: 'Words spread evenly over a slowly turning sphere. Drag to spin it with inertia; front words are big and sharp, back ones small and soft.',
+    description: 'Words on a slowly turning sphere. Drag to spin it; front words are sharp, back ones soft.',
     controls: [
       { name: 'words', type: 'text', default: 'Motion, Depth, Light, Physics, Spring, Inertia, Orbit, Gravity, Friction, Torque, Mass, Momentum, Bounce, Drift, Shadow, Glass, Metal, Texture, Lens, Focus, Scroll, Hover, Tilt, Rotate', maxLength: 400 },
       { name: 'radius', type: 'range', min: 0.2, max: 0.5, step: 0.01, default: 0.36 },
@@ -10565,7 +10565,7 @@ const ALL_COMPONENTS = [
     name: 'Wave Text',
     category: 'Text',
     isNew: true,
-    description: 'A sine swell travels along the baseline and the letters ride it; run the pointer along and ripples spread from each letter you touch.',
+    description: 'Letters ride a sine swell, and the pointer sends ripples out from each one it touches.',
     controls: [
       { name: 'text', type: 'text', default: 'Ripples on the line', maxLength: 40 },
       { name: 'amplitude', type: 'range', min: 0, max: 0.3, step: 0.01, default: 0.08, unit: 'em' },
@@ -10616,7 +10616,7 @@ const ALL_COMPONENTS = [
     name: 'Static Swap',
     category: 'Text',
     isNew: true,
-    description: 'Words that change channel: each dissolves into a burst of TV static inside its letters, and the next word tunes in. Separate words with |.',
+    description: 'Each word dissolves into TV static inside its letters, and the next one tunes in.',
     controls: [
       { name: 'words', type: 'text', default: 'Signal|Static|Noise|Tuned', maxLength: 80 },
       { name: 'interval', type: 'range', min: 0.8, max: 6, step: 0.1, default: 2.2, unit: 's' },
@@ -10648,7 +10648,7 @@ const ALL_COMPONENTS = [
     name: 'Bilingual Flip',
     category: 'Text',
     isNew: true,
-    description: 'A line that keeps swapping language word by word, each cross-fading into its translation while its slot eases to the new width.',
+    description: 'A line that swaps language word by word, easing each slot to its new width.',
     controls: [
       { name: 'pairs', type: 'text', default: 'Light:Lumière, moves:bouge, through:à travers, the:la, quiet:calme, room:pièce', maxLength: 300 },
       { name: 'interval', type: 'range', min: 1, max: 8, step: 0.2, default: 2.6, unit: 's' },
@@ -10750,7 +10750,7 @@ const ALL_COMPONENTS = [
     name: 'Fridge Magnets',
     category: 'Text',
     isNew: true,
-    description: 'Word magnets on a fridge door. Drag one to lift it and shove others aside; let go and it clacks back on, snapping gently into a row.',
+    description: 'Word magnets on a fridge door. Drag one to shove others aside and let it clack back on.',
     controls: [
       { name: 'words', type: 'text', default: 'the, slow, light, of, morning, falls, across, a, quiet, kitchen, and, you, are, still, here, humming, softly, sweet, dream', maxLength: 300 },
       { name: 'door', type: 'color', default: '#e7eaee' },
@@ -10898,7 +10898,7 @@ const ALL_COMPONENTS = [
     name: 'Sketch Toy',
     category: 'Text',
     isNew: true,
-    description: 'A two-knob drawing toy traces the word as one unbroken line, the knobs turning as it goes. Shake to erase, or use the arrow keys to draw.',
+    description: 'A two-knob drawing toy that traces the word as one line. Shake to erase, or draw with arrows.',
     controls: [
       { name: 'text', type: 'text', default: 'Hello', maxLength: 10 },
       { name: 'speed', type: 'range', min: 60, max: 900, step: 20, default: 260, unit: 'px/s' },
@@ -10986,7 +10986,7 @@ const ALL_COMPONENTS = [
     name: 'Ransom Note',
     category: 'Text',
     isNew: true,
-    description: 'Every letter is a different magazine clipping, roughly cut, that slides in crooked and gets taped down. Click for a new set of cuttings.',
+    description: 'Rough-cut magazine letters that slide in crooked and get taped down. Click for a new set.',
     controls: [
       { name: 'text', type: 'text', default: 'PAY UP BY NOON', maxLength: 30 },
       { name: 'stagger', type: 'range', min: 30, max: 400, step: 10, default: 110, unit: 'ms' },
@@ -11138,7 +11138,7 @@ const ALL_COMPONENTS = [
     name: 'Moiré Text',
     category: 'Text',
     isNew: true,
-    description: 'A word hidden in fine line gratings that only appears in the interference as a second grating slides over it. Drag to slide the top sheet.',
+    description: 'A word hidden in line gratings that appears as you drag a second grating over it.',
     controls: [
       { name: 'text', type: 'text', default: 'MOIRÉ', maxLength: 10 },
       { name: 'pitch', type: 'range', min: 3, max: 14, step: 1, default: 6, unit: 'px' },
@@ -11280,7 +11280,7 @@ const ALL_COMPONENTS = [
     name: 'Water Reflection',
     category: 'Text',
     isNew: true,
-    description: 'The word stands at the edge of a pond and its reflection wobbles on the swell. Touch the water to send rings of ripples bending through it.',
+    description: 'A word at the edge of a pond with a wobbling reflection. Touch the water to send ripples.',
     controls: [
       { name: 'text', type: 'text', default: 'STILL WATER', maxLength: 16 },
       { name: 'ink', type: 'color', default: '#1d2433' },
@@ -11333,7 +11333,7 @@ const ALL_COMPONENTS = [
     name: 'Lyric Sync',
     category: 'Text',
     isNew: true,
-    description: 'Synced lyrics like Apple Music, Spotify and karaoke screens: the line being sung fills word by word and the rest glide up, soft and blurred by distance. Paste your own timed lyrics.',
+    description: 'Synced karaoke-style lyrics that fill word by word. Paste your own timed lines.',
     controls: [
       { name: 'look', type: 'select', options: ['Apple Music', 'Spotify', 'Karaoke'], default: 'Apple Music' },
       {
@@ -11369,7 +11369,7 @@ const ALL_COMPONENTS = [
     name: 'Poster Lyrics',
     category: 'Text',
     isNew: true,
-    description: 'Lyric-video posters: each line becomes a flat three-colour scene with the words stretched to fill the frame, bent into an arch, laid on a road in perspective or split around a little drawing that moves with them.',
+    description: 'Lyric-video posters that turn each line into a flat three-colour scene with moving art.',
     controls: [
       { name: 'layout', type: 'select', options: ['auto', 'stack', 'arch', 'between', 'drive', 'perspective'], default: 'auto' },
       { name: 'drawings', type: 'select', options: ['auto', 'matching', 'off'], default: 'auto' },
@@ -11418,7 +11418,7 @@ const ALL_COMPONENTS = [
     name: 'Jelly Text',
     category: 'Text',
     isNew: true,
-    description: 'Soft-body letters built on a spring-mass grid: they drop in with a squash, and wobble and jiggle when you poke or drag through them.',
+    description: 'Soft-body letters that drop with a squash and jiggle when you poke or drag them.',
     controls: [
       { name: 'text', type: 'text', default: 'JELLY', maxLength: 8 },
       { name: 'color', type: 'color', default: '#ff4d6d' },
@@ -11664,7 +11664,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Music & audio',
     isNew: true,
-    description: 'A recordable CD to the real dimensions: clear polycarbonate, a dye and mirror layer and a printed label. Its spiral track splits light into true rainbows; spin it, flip it and burn 700 MB onto it.',
+    description: 'A true-size CD whose spiral track splits light into rainbows. Spin it, flip it and burn it.',
     controls: [
       { name: 'view', type: 'select', options: ['Top', 'Front', 'Front-L', 'Front-R', 'Back', 'Low', 'Edge', 'A · Hub', 'B · Label', 'C · Edge', 'D · Rainbow'], default: 'Front' },
       { name: 'side', type: 'select', options: ['label', 'data'], default: 'label' },
@@ -11894,7 +11894,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Tech & gadgets',
     isNew: true,
-    description: 'A TV floating in the air, ready to orbit from every side, that you can resize from 32 to 100 inches at true scale. The TV table and a person for scale are optional.',
+    description: 'A floating TV you can orbit and resize from 32 to 100 inches, with optional table and person.',
     controls: [
       {
         name: 'quickSize',
@@ -12116,7 +12116,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Tech & gadgets',
     isNew: true,
-    description: 'Type on your real keyboard and the matching keycap travels down. Sculpted rows, wire-stabilised space bar, switch sounds and RGB.',
+    description: 'Type on your keyboard and the matching keycap moves, with switch sounds and RGB.',
     controls: [
       {
         name: 'palette',
@@ -12154,7 +12154,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Desk & stationery',
     isNew: true,
-    description: 'Type and a typebar swings up to strike the platen, ink lands on the paper and the carriage steps along. Bell, lever and line feed included.',
+    description: 'Type and a typebar strikes the paper as the carriage steps along, with bell and line feed.',
     controls: [
       {
         name: 'palette',
@@ -12187,7 +12187,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Tools & gear',
     isNew: true,
-    description: 'A flip-top lighter: the lid snaps open on its hinge, the flint wheel throws sparks, and the flame flickers and leans in the wind.',
+    description: 'A flip-top lighter with a hinged lid, a sparking flint wheel and a flame that leans in the wind.',
     controls: [
       { name: 'finish', type: 'select', options: ['brushed', 'polished', 'black', 'brass', 'copper'], default: 'brushed' },
       { name: 'open', type: 'toggle', default: false },
@@ -12322,7 +12322,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Sports & fitness',
     isNew: true,
-    description: 'A one-wheel cricket bowling machine fed by a spiral hopper. Balls roll down the spiral, drop through the gate onto the spinning wheel and fly down the pitch with real drag, Magnus swing and bounce. Fires the library tennis and cricket balls.',
+    description: 'A cricket bowling machine that feeds balls down a spiral and fires them with real swing.',
     controls: [
       { name: 'ball', type: 'select', options: ['tennis', 'cricket'], default: 'tennis' },
       { name: 'speed', type: 'range', min: 30, max: 150, step: 5, default: 70, unit: 'km/h' },
@@ -12349,7 +12349,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Sports & fitness',
     isNew: true,
-    description: 'A tenpin to the USBC specification with a glossy Surlyn coat and red neck stripes, as a real rigid body: tap it and it wobbles, press longer and it goes over, pick it up and throw it, or rack all ten on an oiled maple lane and bowl a strike.',
+    description: 'A regulation tenpin with real physics. Wobble it, throw it, or rack ten and bowl a strike.',
     controls: [
       { name: 'pins', type: 'select', options: ['1', '10'], default: '1' },
       { name: 'finish', type: 'select', options: ['classic', 'black', 'gold', 'blue'], default: 'classic' },
@@ -12371,7 +12371,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Sports & fitness',
     isNew: true,
-    description: 'A drilled tenpin ball at real size in a swirled pearl coverstock with metallic flake and real finger and thumb holes. Roll it and it hooks as the floor grips it, or spin it on the spot.',
+    description: 'A drilled pearl tenpin ball with metallic flake that hooks as you roll it.',
     controls: [
       { name: 'ball', type: 'select', options: ['sapphire', 'cosmic', 'ruby', 'onyx', 'emerald', 'amber'], default: 'sapphire' },
       { name: 'flake', type: 'range', min: 0, max: 1, step: 0.05, default: 0.5 },
@@ -12394,7 +12394,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A faceted low-poly pine that springs in and sways in the wind, each tier a beat behind the one below. Tap it to give it a shake.',
+    description: 'A faceted pine that springs in and sways in the wind. Tap it to give it a shake.',
     controls: [
       { name: 'season', type: 'select', options: ['summer', 'autumn', 'winter'], default: 'summer' },
       { name: 'wind', type: 'range', min: 0, max: 1, step: 0.05, default: 0.5 },
@@ -12414,7 +12414,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A faceted low-poly fox, sitting. It breathes, blinks, glances about, twitches its ears and swishes its tail. Tap it and it cocks its head and wags.',
+    description: 'A sitting low-poly fox that blinks and swishes its tail. Tap it and it cocks its head.',
     controls: [
       { name: 'coat', type: 'select', options: ['red', 'arctic', 'silver'], default: 'red' },
       { name: 'float', type: 'toggle', default: true },
@@ -12433,7 +12433,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A gold-bound low-poly treasure chest. The lid springs open on its hinge, gold light spills out and coins burst up and tumble back in.',
+    description: 'A gold-bound chest whose lid springs open, spilling light and a burst of coins.',
     controls: [
       { name: 'color', type: 'select', options: ['purple', 'red', 'blue', 'green'], default: 'purple' },
       { name: 'loop', type: 'toggle', default: true },
@@ -12453,7 +12453,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly ground tile of layered soil and lumpy turf with pebbles and swaying grass. Tap it and it squashes, springs back and the pebbles hop.',
+    description: 'A tile of soil, turf and swaying grass. Tap it and it squashes and the pebbles hop.',
     controls: [
       { name: 'grass', type: 'select', options: ['spring', 'summer', 'autumn'], default: 'spring' },
       { name: 'float', type: 'toggle', default: true },
@@ -12472,7 +12472,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly boulder with glowing crystals at its foot, each pulsing on its own beat, and a shard floating above. Tap it and the crystals flare.',
+    description: 'A boulder with pulsing crystals and a floating shard. Tap it and the crystals flare.',
     controls: [
       { name: 'crystal', type: 'select', options: ['aqua', 'amethyst', 'ruby', 'citrine'], default: 'aqua' },
       { name: 'float', type: 'toggle', default: true },
@@ -12491,7 +12491,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A faceted low-poly cut gem with a deep pavilion and flat table. It turns above the floor with three shards in orbit while its inner glow breathes. Tap it and it flashes, whirls and throws sparkles.',
+    description: 'A turning cut gem with orbiting shards and an inner glow. Tap it for a flash and sparkles.',
     controls: [
       { name: 'stone', type: 'select', options: ['aqua', 'ruby', 'amethyst', 'emerald'], default: 'aqua' },
       { name: 'float', type: 'toggle', default: true },
@@ -12510,7 +12510,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A faceted low-poly moon pressed with craters. It turns through its phases on its own, waxing from a sliver to full and waning again, with stars twinkling round it. Tap it and a meteor streaks in and strikes, throwing up a puff of dust.',
+    description: 'A cratered moon that cycles through its phases. Tap it and a meteor strikes.',
     controls: [
       { name: 'look', type: 'select', options: ['silver', 'harvest', 'blue', 'blood'], default: 'silver' },
       { name: 'float', type: 'toggle', default: true },
@@ -12529,7 +12529,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly rubber duck afloat on a little pond. It rides the ripples, rising, falling and tilting with the water as it slowly turns. Tap it for a squeeze: it squashes and springs back, rings spread across the water and drops fly.',
+    description: 'A rubber duck riding a little pond. Squeeze it and rings spread and drops fly.',
     controls: [
       { name: 'look', type: 'select', options: ['yellow', 'pink', 'blue', 'black'], default: 'yellow' },
       { name: 'float', type: 'toggle', default: true },
@@ -12548,7 +12548,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly light bulb on its screw base, with a coiled filament on two wires inside a faceted glass globe. The filament smoulders on its own; tap it to switch it on with a flash and a spray of light, and again to switch it off.',
+    description: 'A light bulb with a coiled filament. Tap it to switch it on and off with a flash.',
     controls: [
       { name: 'look', type: 'select', options: ['warm', 'daylight', 'amber', 'pink'], default: 'warm' },
       { name: 'float', type: 'toggle', default: true },
@@ -12567,7 +12567,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly roadside mailbox on a wooden post, with an arched top, a door hinged at its foot and a flag on the side that twitches in the breeze. Tap it and the door drops open, a letter pops out and flutters down, and the flag swings up.',
+    description: 'A roadside mailbox with a twitching flag. Tap it and a letter pops out of the door.',
     controls: [
       { name: 'look', type: 'select', options: ['classic', 'blue', 'black', 'red'], default: 'classic' },
       { name: 'float', type: 'toggle', default: true },
@@ -12586,7 +12586,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A clump of low-poly bamboo: segmented stalks with blade leaves, swaying out of step in the breeze. Tap it and the stalks knock together, clacking, and settle.',
+    description: 'Segmented bamboo stalks swaying in the breeze. Tap them and they clack together.',
     controls: [
       { name: 'look', type: 'select', options: ['green', 'golden', 'black', 'jade'], default: 'green' },
       { name: 'float', type: 'toggle', default: true },
@@ -12605,7 +12605,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A banded low-poly planet with a tilted ring of tumbling rocks. The ring rocks orbit on their own; tap it and a small moon swings round the planet.',
+    description: 'A banded planet with a ring of tumbling rocks. Tap it and a small moon swings round.',
     controls: [
       { name: 'look', type: 'select', options: ['saturn', 'ice', 'violet', 'ember'], default: 'saturn' },
       { name: 'float', type: 'toggle', default: true },
@@ -12624,7 +12624,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A twin-bell low-poly alarm clock whose hands tick round. Tap it and it rings: the hammer rattles between the bells and the clock judders across the floor.',
+    description: 'A ticking twin-bell clock. Tap it and it rings and judders across the floor.',
     controls: [
       { name: 'look', type: 'select', options: ['red', 'mint', 'yellow', 'black'], default: 'red' },
       { name: 'float', type: 'toggle', default: true },
@@ -12643,7 +12643,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly cupcake in a fluted case, a swirl of icing and a lit candle whose flame flickers. Tap it and a burst of sprinkles flies out.',
+    description: 'An iced cupcake with a flickering candle. Tap it for a burst of sprinkles.',
     controls: [
       { name: 'look', type: 'select', options: ['strawberry', 'chocolate', 'vanilla', 'mint'], default: 'strawberry' },
       { name: 'float', type: 'toggle', default: true },
@@ -12662,7 +12662,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A waffle cone with stacked low-poly scoops. A drip runs slowly down the side; tap it and the top scoop wobbles and nearly topples.',
+    description: 'Stacked scoops on a waffle cone with a slow drip. Tap it and the top scoop nearly topples.',
     controls: [
       { name: 'look', type: 'select', options: ['strawberry', 'mint', 'chocolate', 'rainbow'], default: 'strawberry' },
       { name: 'float', type: 'toggle', default: true },
@@ -12700,7 +12700,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly pocket compass: the needle seeks and settles on north. Tap it and the needle spins wildly, then swings back to point north.',
+    description: 'A pocket compass that settles on north. Tap it and the needle spins wildly.',
     controls: [
       { name: 'look', type: 'select', options: ['brass', 'silver', 'navy', 'forest'], default: 'brass' },
       { name: 'float', type: 'toggle', default: true },
@@ -12719,7 +12719,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly arcade stick: a ball-top lever and a row of buttons on a box base. The stick wiggles and the buttons light in turn; tap it and every button flashes.',
+    description: 'A ball-top arcade stick with buttons that light in turn. Tap it and they all flash.',
     controls: [
       { name: 'look', type: 'select', options: ['red', 'blue', 'purple', 'black'], default: 'red' },
       { name: 'float', type: 'toggle', default: true },
@@ -12757,7 +12757,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly igloo of snow blocks with a tunnel entrance, snow falling around it. Tap it and a penguin pokes its head out of the tunnel.',
+    description: 'A snow-block igloo in falling snow. Tap it and a penguin peeks out.',
     controls: [
       { name: 'look', type: 'select', options: ['day', 'dawn', 'night', 'blue'], default: 'day' },
       { name: 'float', type: 'toggle', default: true },
@@ -12795,7 +12795,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly cherry tree with a twisted trunk and a cloud of pink blossom. Petals drift down on their own; tap it and a gust sends a swirl of petals off the branches.',
+    description: 'A pink cherry tree with drifting petals. Tap it and a gust swirls them off the branches.',
     controls: [
       { name: 'look', type: 'select', options: ['pink', 'white', 'deep', 'dusk'], default: 'pink' },
       { name: 'float', type: 'toggle', default: true },
@@ -12814,7 +12814,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly maple in full autumn colour, its crown of orange and red blobs over a sturdy trunk and a scatter of fallen leaves. A leaf falls now and then; tap it and it shakes out a flurry of leaves.',
+    description: 'A maple in autumn colour that drops leaves. Tap it to shake out a flurry.',
     controls: [
       { name: 'look', type: 'select', options: ['fire', 'gold', 'crimson', 'rust'], default: 'fire' },
       { name: 'float', type: 'toggle', default: true },
@@ -12833,7 +12833,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A small low-poly pond ringed with stones, lily pads afloat and one lotus bud. The pads bob and ripples spread across the water; tap it and the lotus opens.',
+    description: 'A stone-ringed pond with bobbing lily pads. Tap it and the lotus opens.',
     controls: [
       { name: 'look', type: 'select', options: ['pink', 'white', 'purple', 'yellow'], default: 'pink' },
       { name: 'float', type: 'toggle', default: true },
@@ -12852,7 +12852,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly geyser: a hot pool in a ring of rock, steam curling up off the water. Tap it and it erupts in a tall column of water and spray.',
+    description: 'A steaming hot pool in a ring of rock. Tap it and it erupts in a tall column of spray.',
     controls: [
       { name: 'look', type: 'select', options: ['classic', 'sulphur', 'turquoise', 'ember'], default: 'classic' },
       { name: 'float', type: 'toggle', default: true },
@@ -12871,7 +12871,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly tornado: a funnel of stacked spinning rings that sways and wanders over the ground. Tap it and it picks up debris, whirls it round and flings it out.',
+    description: 'A swaying funnel of spinning rings. Tap it and it whirls up debris and flings it out.',
     controls: [
       { name: 'look', type: 'select', options: ['grey', 'dust', 'storm', 'violet'], default: 'grey' },
       { name: 'float', type: 'toggle', default: true },
@@ -12890,7 +12890,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly patch of reef on sand: branching corals, fan corals and an anemone whose fronds sway. Tap it and tiny fish dart out and back.',
+    description: 'Branching and fan corals with a swaying anemone. Tap it and tiny fish dart out.',
     controls: [
       { name: 'look', type: 'select', options: ['tropical', 'pastel', 'deep', 'sunset'], default: 'tropical' },
       { name: 'float', type: 'toggle', default: true },
@@ -12909,7 +12909,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly butterfly resting on a flower, opening and closing its wings slowly. Tap it and it flies a figure-eight and lands again.',
+    description: 'A butterfly resting on a flower. Tap it and it flies a figure of eight and lands again.',
     controls: [
       { name: 'look', type: 'select', options: ['monarch', 'morpho', 'swallowtail', 'pink'], default: 'monarch' },
       { name: 'float', type: 'toggle', default: true },
@@ -12928,7 +12928,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A boxy low-poly robot with a screen face and an antenna whose light blinks while its head turns to look around. Tap it and it waves.',
+    description: 'A boxy robot with a screen face and blinking antenna. Tap it and it waves.',
     controls: [
       { name: 'look', type: 'select', options: ['silver', 'orange', 'mint', 'navy'], default: 'silver' },
       { name: 'float', type: 'toggle', default: true },
@@ -12947,7 +12947,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly padlock with its key hovering beside it, turning slowly. Tap it and the key slides in, turns, and the shackle pops up open.',
+    description: 'A padlock with a hovering key. Tap it and the key turns and the shackle pops open.',
     controls: [
       { name: 'look', type: 'select', options: ['brass', 'silver', 'gold', 'red'], default: 'brass' },
       { name: 'float', type: 'toggle', default: true },
@@ -12966,7 +12966,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly ship\'s anchor hanging on a chain of links above the sea floor, swaying gently. Tap it and it drops, thuds into the sand and kicks up a puff.',
+    description: 'A chained anchor swaying over the sea floor. Tap it and it drops with a puff of sand.',
     controls: [
       { name: 'look', type: 'select', options: ['iron', 'brass', 'navy', 'rust'], default: 'iron' },
       { name: 'float', type: 'toggle', default: true },
@@ -12985,7 +12985,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly umbrella with a faceted canopy and a curved handle, rain running off its edge. Tap it and it opens wide and spins, flinging the drops off.',
+    description: 'A faceted umbrella in the rain. Tap it and it spins, flinging the drops off.',
     controls: [
       { name: 'look', type: 'select', options: ['red', 'yellow', 'navy', 'stripes'], default: 'red' },
       { name: 'float', type: 'toggle', default: true },
@@ -13004,7 +13004,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly submarine with a capsule hull, a conning tower and a periscope that turns, rising and sinking gently. Tap it and it dives with a trail of bubbles.',
+    description: 'A bobbing submarine with a turning periscope. Tap it and it dives with bubbles.',
     controls: [
       { name: 'look', type: 'select', options: ['yellow', 'grey', 'red', 'teal'], default: 'yellow' },
       { name: 'float', type: 'toggle', default: true },
@@ -13023,7 +13023,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly flying saucer hovering over a patch of grass, rim lights chasing round. Tap it and a beam lifts a cow up and drops it gently back.',
+    description: 'A hovering saucer with chasing lights. Tap it and a beam lifts a cow and sets it down.',
     controls: [
       { name: 'look', type: 'select', options: ['silver', 'green', 'violet', 'gold'], default: 'silver' },
       { name: 'float', type: 'toggle', default: true },
@@ -13042,7 +13042,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly biplane with two wings, struts and a spinning propeller, banking gently as it flies. Tap it and it does a barrel roll.',
+    description: 'A banking biplane with a spinning propeller. Tap it for a barrel roll.',
     controls: [
       { name: 'look', type: 'select', options: ['red', 'yellow', 'blue', 'green'], default: 'red' },
       { name: 'float', type: 'toggle', default: true },
@@ -13061,7 +13061,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly farm tractor with big rear wheels, a cab and an exhaust that puffs as the wheels turn. Tap it and it pops a wheelie.',
+    description: 'A farm tractor with big wheels and a puffing exhaust. Tap it and it pops a wheelie.',
     controls: [
       { name: 'look', type: 'select', options: ['red', 'green', 'blue', 'orange'], default: 'red' },
       { name: 'float', type: 'toggle', default: true },
@@ -13080,7 +13080,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly food truck with a striped awning that flaps in the breeze. Tap it and the serving hatch swings open and a sign pops up.',
+    description: 'A food truck with a flapping awning. Tap it and the serving hatch swings open.',
     controls: [
       { name: 'look', type: 'select', options: ['tacos', 'ice cream', 'coffee', 'burgers'], default: 'tacos' },
       { name: 'float', type: 'toggle', default: true },
@@ -13099,7 +13099,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly barn with a gable roof, a silo beside it and a weathervane that turns in the wind. Tap it and the barn doors swing open.',
+    description: 'A barn with a silo and turning weathervane. Tap it and the doors swing open.',
     controls: [
       { name: 'look', type: 'select', options: ['red', 'white', 'grey', 'blue'], default: 'red' },
       { name: 'float', type: 'toggle', default: true },
@@ -13118,7 +13118,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly wishing well: a ring of stones, a little roof and a bucket bobbing on its rope. Tap it and a coin drops in and splashes.',
+    description: 'A stone wishing well with a bobbing bucket. Tap it and a coin splashes in.',
     controls: [
       { name: 'look', type: 'select', options: ['stone', 'sandstone', 'mossy', 'slate'], default: 'stone' },
       { name: 'float', type: 'toggle', default: true },
@@ -13137,7 +13137,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly pagoda of stacked tiers with upturned eaves, wind chimes swinging from the corners. Tap it and lights glow tier by tier up to the spire.',
+    description: 'A tiered pagoda with swinging wind chimes. Tap it and lights glow up to the spire.',
     controls: [
       { name: 'look', type: 'select', options: ['red', 'jade', 'wood', 'night'], default: 'red' },
       { name: 'float', type: 'toggle', default: true },
@@ -13156,7 +13156,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A chunky faceted heart that beats lub-dub, glowing on each beat. Tap it for one big beat, rings across the floor and a spray of little hearts.',
+    description: 'A faceted heart that beats and glows. Tap it for a big beat and a spray of little hearts.',
     controls: [
       { name: 'color', type: 'select', options: ['red', 'pink', 'gold', 'purple'], default: 'red' },
       { name: 'bpm', type: 'range', min: 40, max: 160, step: 2, default: 66 },
@@ -13176,7 +13176,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A plump five-point star with a ridge down every arm. It spins slowly and shimmers. Tap it and it whirls and bursts into a spray of little stars.',
+    description: 'A plump spinning star that shimmers. Tap it and it bursts into little stars.',
     controls: [
       { name: 'color', type: 'select', options: ['gold', 'silver', 'rose', 'mint'], default: 'gold' },
       { name: 'spin', type: 'range', min: 0, max: 2, step: 0.05, default: 0.6 },
@@ -13196,7 +13196,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A faceted flower in a clay pot. Its eight petals open and close a beat apart and the stem sways. Tap it and the bloom spins and sheds a few petals.',
+    description: 'A potted flower whose petals open and close. Tap it and the bloom spins and sheds petals.',
     controls: [
       { name: 'color', type: 'select', options: ['pink', 'yellow', 'blue', 'red'], default: 'pink' },
       { name: 'float', type: 'toggle', default: true },
@@ -13215,7 +13215,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'Six faceted bands arching between two puffy clouds, with a ripple running across them so the arc seems to breathe. Tap it and the bands flare one after another.',
+    description: 'Six rippling bands between two clouds. Tap it and they flare one after another.',
     controls: [
       { name: 'palette', type: 'select', options: ['classic', 'pastel', 'sunset', 'neon'], default: 'classic' },
       { name: 'float', type: 'toggle', default: true },
@@ -13234,7 +13234,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'An iron lantern hanging from a wooden post, its flame flickering behind glowing panes and lighting the post. Tap it and it swings on its hook and settles.',
+    description: 'A flickering lantern on a wooden post. Tap it and it swings on its hook.',
     controls: [
       { name: 'flame', type: 'select', options: ['warm', 'cool', 'green', 'pink'], default: 'warm' },
       { name: 'float', type: 'toggle', default: true },
@@ -13253,7 +13253,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A faceted map pin bouncing on the spot, squashing as it lands, with rings spreading from its point. Tap it and it leaps, spins once and lands with a splash.',
+    description: 'A bouncing map pin with spreading rings. Tap it and it leaps and spins.',
     controls: [
       { name: 'color', type: 'select', options: ['red', 'blue', 'green', 'purple'], default: 'red' },
       { name: 'float', type: 'toggle', default: false },
@@ -13272,7 +13272,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A faceted trophy cup with looped handles and a star, on a two-step plinth. It turns slowly as a gleam sweeps the metal. Tap it and it whirls, flashes and throws sparkles.',
+    description: 'A turning trophy with a sweeping gleam. Tap it and it whirls and throws sparkles.',
     controls: [
       { name: 'metal', type: 'select', options: ['gold', 'silver', 'bronze', 'jade'], default: 'gold' },
       { name: 'float', type: 'toggle', default: true },
@@ -13291,7 +13291,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A faceted tree stump on splayed roots with moss and a sapling. A glow runs out through its growth rings, ring by ring. Tap it and leaves pop off the top and flutter down.',
+    description: 'A mossy stump with glowing growth rings. Tap it and leaves flutter off the top.',
     controls: [
       { name: 'wood', type: 'select', options: ['oak', 'birch', 'redwood', 'autumn'], default: 'oak' },
       { name: 'float', type: 'toggle', default: true },
@@ -13310,7 +13310,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'Three spotted toadstools on a mossy mound, each cap breathing and glowing on its own beat. Tap them and the caps puff out clouds of spores that drift up and fade.',
+    description: 'Three glowing toadstools on a mossy mound. Tap them and they puff out spores.',
     controls: [
       { name: 'kind', type: 'select', options: ['toadstool', 'blue', 'amber', 'violet'], default: 'toadstool' },
       { name: 'float', type: 'toggle', default: true },
@@ -13329,7 +13329,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A palm on a sandy islet: a curving trunk of ringed segments that sways as a lag chain, drooping two-part fronds and a bunch of coconuts. Tap it and a shake runs up the trunk and a coconut drops, bounces, rolls and grows back.',
+    description: 'A swaying palm on a sandy islet. Tap it and a coconut drops, bounces and rolls.',
     controls: [
       { name: 'leaves', type: 'select', options: ['tropical', 'lime', 'olive', 'autumn'], default: 'tropical' },
       { name: 'wind', type: 'range', min: 0, max: 1, step: 0.05, default: 0.5 },
@@ -13349,7 +13349,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A ribbed saguaro in a terracotta pot with two elbowed arms, white spines, a sleepy blinking face and a flower on top that slowly blooms and closes. Tap it and it wobbles like jelly on its base.',
+    description: 'A potted saguaro with a sleepy face and a blooming flower. Tap it and it wobbles.',
     controls: [
       { name: 'flower', type: 'select', options: ['pink', 'yellow', 'red', 'white'], default: 'pink' },
       { name: 'face', type: 'toggle', default: true },
@@ -13369,7 +13369,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A tall sunflower with two rings of petals round a golden-angle seed spiral. Its head turns to follow your cursor and the stem sways. Tap it and the petals shake.',
+    description: 'A tall sunflower whose head follows your cursor. Tap it and the petals shake.',
     controls: [
       { name: 'kind', type: 'select', options: ['classic', 'lemon', 'copper', 'cream'], default: 'classic' },
       { name: 'float', type: 'toggle', default: true },
@@ -13388,7 +13388,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A bonsai in a shallow glazed tray: an S-curved trunk, two side branches and cloud-pruned canopy pads that sway a beat apart. Tap it and the canopy shivers and drops petals or leaves.',
+    description: 'A bonsai with cloud-pruned pads that sway. Tap it and it shivers and drops petals.',
     controls: [
       { name: 'kind', type: 'select', options: ['pine', 'maple', 'blossom', 'autumn'], default: 'pine' },
       { name: 'float', type: 'toggle', default: true },
@@ -13407,7 +13407,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A tower windmill on a round of grass with a conical cap and four lattice sails. The sails turn with the wind and the cap creaks round to face it. Tap it and a gust whirls the sails and blows leaves past.',
+    description: 'A windmill that turns with the wind. Tap it and a gust whirls the sails and blows leaves.',
     controls: [
       { name: 'look', type: 'select', options: ['classic', 'timber', 'stone', 'pastel'], default: 'classic' },
       { name: 'wind', type: 'range', min: 0, max: 1, step: 0.05, default: 0.6 },
@@ -13427,7 +13427,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A striped lighthouse on a rocky islet in a pool of sea, with a railed gallery and a glowing lantern room. Twin beams sweep round and rings spread over the water. Tap it and the lamp flashes and a wave rolls out.',
+    description: 'A striped lighthouse with sweeping beams. Tap it for a flash and a rolling wave.',
     controls: [
       { name: 'look', type: 'select', options: ['classic', 'blue', 'black', 'mint'], default: 'classic' },
       { name: 'speed', type: 'range', min: 0, max: 1.5, step: 0.05, default: 0.35 },
@@ -13447,7 +13447,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A Victorian street lamp on a patch of cobbles. Its light pours down in a soft cone, flickers now and then, and two moths circle it. Tap it to switch it off, and again to switch it back on with a stutter.',
+    description: 'A flickering Victorian lamp with circling moths. Tap it to switch it off and on.',
     controls: [
       { name: 'light', type: 'select', options: ['warm', 'cool', 'sodium', 'mint'], default: 'warm' },
       { name: 'float', type: 'toggle', default: true },
@@ -13466,7 +13466,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A snowman on a drift with coal eyes, a carrot nose, stick arms, a top hat and a knitted scarf whose tails flutter. Snow falls round him. Tap him and he wobbles on his base, head last.',
+    description: 'A snowman with a fluttering scarf in falling snow. Tap him and he wobbles.',
     controls: [
       { name: 'scarf', type: 'select', options: ['red', 'blue', 'green', 'purple'], default: 'red' },
       { name: 'snow', type: 'toggle', default: true },
@@ -13486,7 +13486,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: "A jack-o'-lantern of eight faceted lobes with a twisted stem and a carved face that glows and flickers like a candle. Tap it and it hops and pulls a new face: happy, spooky, then surprised.",
+    description: 'A glowing jack-o\'-lantern. Tap it and it hops and pulls a new face.',
     controls: [
       { name: 'skin', type: 'select', options: ['orange', 'ghost', 'green', 'heirloom'], default: 'orange' },
       { name: 'float', type: 'toggle', default: true },
@@ -13505,7 +13505,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A gift box tied with crossing ribbons and a big bow, with its lid on a hinge. The bow bounces and the box hops now and then. Tap it and the lid springs open, confetti bursts out and a glowing star rises.',
+    description: 'A ribboned gift box. Tap it and the lid springs open with confetti and a rising star.',
     controls: [
       { name: 'wrap', type: 'select', options: ['red', 'blue', 'green', 'purple'], default: 'red' },
       { name: 'float', type: 'toggle', default: true },
@@ -13524,7 +13524,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A ring of stones and a teepee of logs round a flickering flame that lights the ground, with embers rising and smoke curling away. Tap it and it flares and throws a shower of sparks.',
+    description: 'A flickering campfire with embers and smoke. Tap it and it flares with sparks.',
     controls: [
       { name: 'fire', type: 'select', options: ['fire', 'blue', 'green', 'purple'], default: 'fire' },
       { name: 'smoke', type: 'toggle', default: true },
@@ -13544,7 +13544,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A plump cloud of faceted puffs that drifts and breathes. Tap it and it rains for a few seconds, with splashes rippling across the floor; a storm cloud also flashes and throws a bolt of lightning.',
+    description: 'A drifting cloud that rains when tapped; the storm version throws lightning too.',
     controls: [
       { name: 'weather', type: 'select', options: ['rain', 'storm', 'snow', 'candy'], default: 'rain' },
       { name: 'float', type: 'toggle', default: true },
@@ -13563,7 +13563,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A rugged faceted peak and shoulder banded from forest to rock to snow, ringed by pines. Glints twinkle on the snow and two little clouds circle the summit. Tap it and an avalanche slides off.',
+    description: 'A snow-capped peak ringed by pines. Tap it and an avalanche slides off.',
     controls: [
       { name: 'season', type: 'select', options: ['alpine', 'autumn', 'desert', 'winter'], default: 'alpine' },
       { name: 'float', type: 'toggle', default: true },
@@ -13582,7 +13582,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A sand-and-grass islet with a leaning palm and a little sailboat, afloat on a round of rolling sea. It bobs and tilts on the swell. Tap it and it dips, splashes and sends rings across the water.',
+    description: 'A palm and sailboat islet bobbing on the swell. Tap it and it dips and splashes.',
     controls: [
       { name: 'look', type: 'select', options: ['tropical', 'temperate', 'snowy', 'volcanic'], default: 'tropical' },
       { name: 'float', type: 'toggle', default: false },
@@ -13601,7 +13601,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A jagged iceberg in a clear pool of sea, its bigger mass visible below the surface, with a penguin on a ledge. It floats and tilts. Tap it and it rocks hard, the penguin hops and the sea splashes.',
+    description: 'A floating iceberg with a penguin on a ledge. Tap it and it rocks hard.',
     controls: [
       { name: 'look', type: 'select', options: ['arctic', 'glacier', 'mint', 'dusk'], default: 'arctic' },
       { name: 'float', type: 'toggle', default: true },
@@ -13620,7 +13620,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A round keep on a grassy knoll with arrow slits, battlements, a stub of curtain wall and a flag rippling on its pole. Tap it and the cannon fires: it kicks back, flashes, smokes and lobs a ball.',
+    description: 'A battlemented keep with a rippling flag. Tap it and the cannon fires.',
     controls: [
       { name: 'stone', type: 'select', options: ['grey', 'sand', 'brick', 'ice'], default: 'grey' },
       { name: 'float', type: 'toggle', default: true },
@@ -13639,7 +13639,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A ridge tent with guy ropes and a stirring door flap, a small fire with rising embers, a log seat and pines. Tap it to light the lantern on its stake, and again to put it out.',
+    description: 'A tent, fire and pines at camp. Tap it to light the lantern, and again to put it out.',
     controls: [
       { name: 'tent', type: 'select', options: ['orange', 'green', 'blue', 'red'], default: 'orange' },
       { name: 'float', type: 'toggle', default: true },
@@ -13658,7 +13658,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A cottage with a steep roof, a brick chimney, glowing windows with flower boxes, a picket fence and a stepping-stone path. Smoke curls from the chimney. Tap it and the door swings open, spilling light.',
+    description: 'A cosy cottage with a smoking chimney. Tap it and the door swings open, spilling light.',
     controls: [
       { name: 'look', type: 'select', options: ['storybook', 'timber', 'snowy', 'blue'], default: 'storybook' },
       { name: 'float', type: 'toggle', default: true },
@@ -13677,7 +13677,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A rocket on its launch pad beside a lattice gantry, idling with a fluttering flame. Tap it and it rumbles, roars off with a smoke trail, flies out of sight, then drops back and lands on the pad.',
+    description: 'A rocket on its pad. Tap it and it blasts off, then drops back and lands.',
     controls: [
       { name: 'livery', type: 'select', options: ['classic', 'retro', 'space', 'toy'], default: 'classic' },
       { name: 'float', type: 'toggle', default: true },
@@ -13696,7 +13696,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A folded paper dart gliding a figure of eight among three small clouds, banking into every turn, with a dotted trail. Tap it and it pulls up into a full loop and carries on.',
+    description: 'A paper dart gliding a figure of eight. Tap it and it flies a full loop.',
     controls: [
       { name: 'paper', type: 'select', options: ['white', 'blue', 'pink', 'note'], default: 'white' },
       { name: 'trail', type: 'toggle', default: true },
@@ -13716,7 +13716,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A 20 m fairground wheel with a working mechanism: A-frames, a wide hub, spoked twin rims and tyre drives pressing on the rim. It runs on real rotor physics: the governed drive soft-starts and holds speed under load, the brake stops and holds it, and a loaded wheel left to coast rocks until its heavy side settles. Every gondola is a damped pendulum that swings when the wheel speeds up or brakes. Tap a gondola to add riders and watch the load torque change.',
+    description: 'A working fairground wheel with real drive physics and swinging gondolas. Tap one to add riders.',
     controls: [
       { name: 'drive', type: 'select', options: ['run', 'brake', 'coast'], default: 'run' },
       { name: 'speed', type: 'range', min: 0.5, max: 4, step: 0.1, default: 2.5, unit: 'rpm' },
@@ -13740,7 +13740,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A faceted volcano with a glowing lava pool in its crater, lava creeping down two channels and a plume of smoke. Tap it to erupt: the ground shudders, lava fountains and glowing bombs fly on ballistic arcs, land on the slope where they hit it and cool from orange to black.',
+    description: 'A volcano with creeping lava and smoke. Tap it to erupt with fountains and flying bombs.',
     controls: [
       { name: 'look', type: 'select', options: ['classic', 'ash', 'jungle', 'ice'], default: 'classic' },
       { name: 'float', type: 'toggle', default: true },
@@ -13759,7 +13759,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A stream runs across a flat-topped cliff and pours down the face into a pool of rolling water ringed by boulders, its sheet threaded with streaks that flow on a loop, mist rising where it lands. Tap it for a big splash.',
+    description: 'A stream pouring off a cliff into a misty, boulder-ringed pool. Tap it for a big splash.',
     controls: [
       { name: 'look', type: 'select', options: ['forest', 'tropical', 'canyon', 'glacier'], default: 'forest' },
       { name: 'flow', type: 'range', min: 0, max: 1, step: 0.05, default: 0.6 },
@@ -13779,7 +13779,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A floating slab of meadow on a block of earth: a river wells up under a white crag, winds past a bear and a campsite and spills off the edge as a waterfall. A goat watches from the crag, birds circle it, the fire flickers and a fish leaps every few seconds. Tap it to make the fish jump and the fire flare.',
+    description: 'A floating meadow with a river, bear, goat and campsite. Tap it and a fish jumps and the fire flares.',
     controls: [
       { name: 'look', type: 'select', options: ['summer', 'autumn', 'winter', 'spring'], default: 'summer' },
       { name: 'flow', type: 'range', min: 0, max: 1, step: 0.05, default: 0.6 },
@@ -13799,7 +13799,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A floating low-poly diorama: a cottage with a red gable roof, a smoking chimney and a porch under a striped awning, on an L-shaped plot of grass with a split-rail fence, a log pile, chopping blocks, rocks and pines, and a stream crossed by a plank bridge to a little islet. Clouds drift over. Tap it and the axe splits the log on the chopping block while the chimney puffs.',
+    description: 'A floating cottage plot with a stream and bridge. Tap it and the axe splits a log.',
     controls: [
       { name: 'look', type: 'select', options: ['summer', 'autumn', 'winter', 'evening'], default: 'summer' },
       { name: 'float', type: 'toggle', default: true },
@@ -13818,7 +13818,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'The bear from the Low Poly Diorama on its own: a faceted bear on a patch of meadow that breathes, sniffs the grass, looks about, blinks and flicks its ears. Tap it and it rears up on its hind legs and roars, then drops back down with a thud and a puff of dust.',
+    description: 'A meadow bear that sniffs and flicks its ears. Tap it and it rears up and roars.',
     controls: [
       { name: 'look', type: 'select', options: ['brown', 'black', 'grizzly', 'polar'], default: 'brown' },
       { name: 'float', type: 'toggle', default: true },
@@ -13837,7 +13837,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly lion built the same way as the Low Poly Bear: a tawny body on stubby legs, a shaggy mane and a tufted tail on a patch of savanna. It breathes, sniffs, looks about and swings its tail; tap it and it throws its head back and roars.',
+    description: 'A shaggy-maned lion on the savanna. Tap it and it throws its head back and roars.',
     controls: [
       { name: 'look', type: 'select', options: ['classic', 'golden', 'white', 'dark'], default: 'classic' },
       { name: 'float', type: 'toggle', default: true },
@@ -13856,7 +13856,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly tiger built the same way as the Low Poly Bear: an orange body wrapped in black stripes, a white muzzle with whiskers and a striped tail. It breathes, sniffs and swings its tail; tap it and it crouches, pounces, lands with a thud and pads back.',
+    description: 'A striped tiger that sniffs and swings its tail. Tap it and it crouches and pounces.',
     controls: [
       { name: 'look', type: 'select', options: ['orange', 'white', 'golden', 'siberian'], default: 'orange' },
       { name: 'float', type: 'toggle', default: true },
@@ -13875,7 +13875,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A lean low-poly leopard built the same way as the Low Poly Bear: a spotted golden coat, amber eyes, whiskers and a long curling tail. It breathes, sniffs and swings its tail; tap it and it crouches, pounces, lands and pads back. Also as a snow leopard, jaguar and black panther.',
+    description: 'A spotted leopard that pounces when tapped. Also as a snow leopard, jaguar or panther.',
     controls: [
       { name: 'look', type: 'select', options: ['leopard', 'snow', 'jaguar', 'black'], default: 'leopard' },
       { name: 'float', type: 'toggle', default: true },
@@ -13894,7 +13894,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly dog built the same way as the Low Poly Bear: floppy ears, a longer snout and a waggy tail on a meadow. It breathes, sniffs, looks about and wags; tap it and it bounces up in two happy hops, spinning and barking.',
+    description: 'A floppy-eared dog that sniffs and wags. Tap it for two happy, barking hops.',
     controls: [
       { name: 'look', type: 'select', options: ['golden', 'chocolate', 'dalmatian', 'husky'], default: 'golden' },
       { name: 'float', type: 'toggle', default: true },
@@ -13913,7 +13913,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A slender low-poly cat built the same way as the Low Poly Bear: pointed ears, slit-pupil eyes, whiskers and a tail curving up. It breathes, sniffs and swishes its tail; tap it and it arches its back, fur up and tail in the air, and hisses.',
+    description: 'A slender cat that swishes its tail. Tap it and it arches its back and hisses.',
     controls: [
       { name: 'look', type: 'select', options: ['ginger', 'black', 'tabby', 'calico'], default: 'ginger' },
       { name: 'float', type: 'toggle', default: true },
@@ -13932,7 +13932,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'Faceted low-poly hills under a night sky, with ribbons of aurora rippling across it and stars twinkling. Tap it and the ribbons flare bright and surge.',
+    description: 'Faceted hills under rippling aurora and twinkling stars. Tap it and the ribbons surge.',
     controls: [
       { name: 'look', type: 'select', options: ['green', 'violet', 'pink', 'arctic'], default: 'green' },
       { name: 'float', type: 'toggle', default: true },
@@ -13951,7 +13951,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A translucent low-poly jellyfish: a glowing bell trailing ribbon tentacles, pulsing as it drifts up and sinks back. Tap it and it glows bright and pulses fast.',
+    description: 'A glowing jellyfish that pulses as it drifts. Tap it and it brightens and pulses fast.',
     controls: [
       { name: 'look', type: 'select', options: ['moon', 'pink', 'violet', 'gold'], default: 'moon' },
       { name: 'float', type: 'toggle', default: true },
@@ -13970,7 +13970,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly snail with a spiral shell, gliding over a leaf with its eye stalks wobbling and a glistening trail behind. Tap it and it pulls into its shell, then peeks back out.',
+    description: 'A snail gliding over a leaf. Tap it and it pulls into its shell, then peeks out.',
     controls: [
       { name: 'look', type: 'select', options: ['garden', 'sea', 'autumn', 'candy'], default: 'garden' },
       { name: 'float', type: 'toggle', default: true },
@@ -13989,7 +13989,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly hummingbird hovering on a blur of buzzing wings beside a flower. Tap it and it zips to the flower, sips, and darts back.',
+    description: 'A hummingbird hovering by a flower. Tap it and it zips in, sips and darts back.',
     controls: [
       { name: 'look', type: 'select', options: ['ruby', 'emerald', 'violet', 'gold'], default: 'ruby' },
       { name: 'float', type: 'toggle', default: true },
@@ -14008,7 +14008,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly steam locomotive and tender chugging round a ring of track, wheels and rods turning and smoke puffing from the stack. Tap it and it whistles a burst of steam.',
+    description: 'A steam locomotive chugging round a ring of track. Tap it for a whistle of steam.',
     controls: [
       { name: 'look', type: 'select', options: ['red', 'green', 'blue', 'black'], default: 'red' },
       { name: 'float', type: 'toggle', default: true },
@@ -14027,7 +14027,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly space station: a core module with a turning ring and solar panels that track the light, over a starfield. Tap it and a capsule flies in and docks.',
+    description: 'A station with a turning ring and tracking solar panels. Tap it and a capsule docks.',
     controls: [
       { name: 'look', type: 'select', options: ['white', 'gold', 'grey', 'orange'], default: 'white' },
       { name: 'float', type: 'toggle', default: true },
@@ -14046,7 +14046,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly treehouse: a hut on a platform in a leafy tree, with a rope swing that sways and leaves that rustle. Tap it and the windows light up and a rope ladder drops.',
+    description: 'A treehouse with a rope swing. Tap it and the windows light and a ladder drops.',
     controls: [
       { name: 'look', type: 'select', options: ['summer', 'autumn', 'spring', 'night'], default: 'summer' },
       { name: 'float', type: 'toggle', default: true },
@@ -14065,7 +14065,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A tiered low-poly fountain: stone basins one above another, water arcing from the top and falling from tier to tier. Tap it and the jets surge higher.',
+    description: 'A tiered stone fountain with falling water. Tap it and the jets surge higher.',
     controls: [
       { name: 'look', type: 'select', options: ['stone', 'marble', 'terracotta', 'jade'], default: 'stone' },
       { name: 'float', type: 'toggle', default: true },
@@ -14084,7 +14084,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A crooked low-poly haunted house with a bare tree and a broken fence, its windows glowing. A ghost peeks from a window now and then; tap it and bats burst from the roof.',
+    description: 'A crooked house with glowing windows and a peeking ghost. Tap it and bats burst out.',
     controls: [
       { name: 'look', type: 'select', options: ['classic', 'green', 'purple', 'fog'], default: 'classic' },
       { name: 'float', type: 'toggle', default: true },
@@ -14103,7 +14103,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A tiny low-poly planet with a little house and trees on top, turning slowly under them as clouds circle. Tap it and day flips to night: the sky darkens, the windows light and the stars come out.',
+    description: 'A tiny turning planet with a house and trees. Tap it to flip from day to night.',
     controls: [
       { name: 'look', type: 'select', options: ['meadow', 'desert', 'snow', 'autumn'], default: 'meadow' },
       { name: 'float', type: 'toggle', default: true },
@@ -14122,7 +14122,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly crab on a patch of beach: a broad shell, eyes on stalks, eight jointed legs and two big claws. It scuttles sideways and back, claws raised; tap it and it snaps both claws with a clack.',
+    description: 'A beach crab that scuttles sideways with raised claws. Tap it and both claws snap.',
     controls: [
       { name: 'look', type: 'select', options: ['red', 'blue', 'orange', 'sand'], default: 'red' },
       { name: 'float', type: 'toggle', default: true },
@@ -14141,7 +14141,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly octopus over a sandy sea floor: a round head and eight tapering tentacles that wave in a rolling pattern. Tap it and it squirts a puff of ink and jets upward, tentacles trailing.',
+    description: 'An octopus with rolling tentacles. Tap it and it squirts ink and jets upward.',
     controls: [
       { name: 'look', type: 'select', options: ['coral', 'purple', 'teal', 'gold'], default: 'coral' },
       { name: 'float', type: 'toggle', default: true },
@@ -14160,7 +14160,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly flamingo standing on one leg in a shallow pool, S-curved neck and bent beak, swaying to keep its balance. Tap it and it swaps legs and flaps its wings.',
+    description: 'A flamingo balancing on one leg in a pool. Tap it and it swaps legs and flaps.',
     controls: [
       { name: 'look', type: 'select', options: ['pink', 'coral', 'white', 'neon'], default: 'pink' },
       { name: 'float', type: 'toggle', default: true },
@@ -14179,7 +14179,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly hedgehog on a mossy patch: a round body covered in cone spines, a pointed snout and a twitching nose. It snuffles about; tap it and it curls into a spiky ball and rolls, then uncurls.',
+    description: 'A snuffling hedgehog. Tap it and it curls into a spiky ball and rolls.',
     controls: [
       { name: 'look', type: 'select', options: ['brown', 'grey', 'sandy', 'dark'], default: 'brown' },
       { name: 'float', type: 'toggle', default: true },
@@ -14198,7 +14198,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A bright low-poly parrot on a perch, with a hooked beak, folded wings and a long tail. It bobs its head and shuffles; tap it and it squawks, ruffling its feathers and spreading its wings.',
+    description: 'A bright parrot bobbing on its perch. Tap it and it squawks and spreads its wings.',
     controls: [
       { name: 'look', type: 'select', options: ['scarlet', 'blue', 'green', 'cockatoo'], default: 'scarlet' },
       { name: 'float', type: 'toggle', default: true },
@@ -14217,7 +14217,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly deer in a meadow, with slim long legs, antlers and a white tail. It grazes, lifts its head and flicks its ears; tap it and it lifts its head, bounds away across the meadow and trots back.',
+    description: 'A grazing deer with antlers. Tap it and it bounds across the meadow and trots back.',
     controls: [
       { name: 'look', type: 'select', options: ['red', 'fallow', 'white', 'reindeer'], default: 'red' },
       { name: 'float', type: 'toggle', default: true },
@@ -14236,7 +14236,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A twelve-gore balloon over a patchwork of fields, flying on real buoyancy: lift comes from how much warmer the air inside is, the envelope cools, and an autopilot burns in short blasts to hold height, with a live readout. Tap it for a long burn: it climbs, then cools and sinks back.',
+    description: 'A hot-air balloon flying on real buoyancy over fields. Tap it for a long burn and climb.',
     controls: [
       { name: 'envelope', type: 'select', options: ['rainbow', 'sunset', 'classic', 'mint'], default: 'rainbow' },
       { name: 'target', type: 'range', min: 5, max: 40, step: 1, default: 22, unit: 'm' },
@@ -14256,7 +14256,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A sloop at anchor in a round of rolling sea, with bellied sails and a pennant. It rides the very waves the sea draws: height, pitch and roll come from the surface sampled at bow, stern and beam, smoothed by the hull\'s inertia, and the wind heels it. Tap it and a gust fills the sails.',
+    description: 'A sloop that pitches and rolls with the real waves. Tap it and a gust fills the sails.',
     controls: [
       { name: 'look', type: 'select', options: ['classic', 'racing', 'pirate', 'sunset'], default: 'classic' },
       { name: 'wind', type: 'range', min: 0, max: 1, step: 0.05, default: 0.5 },
@@ -14276,7 +14276,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'An hourglass in a turned wooden frame whose sand is a volume, not a picture: each bulb\'s share becomes a level through the bulb\'s own shape, the sand always lies at the low end, and it runs at a steady rate as real sand does. Tap it to flip it over on a spring.',
+    description: 'An hourglass with true flowing sand that runs at a steady rate. Tap it to flip it.',
     controls: [
       { name: 'sand', type: 'select', options: ['gold', 'ocean', 'rose', 'onyx'], default: 'gold' },
       { name: 'duration', type: 'range', min: 6, max: 40, step: 1, default: 18, unit: 's' },
@@ -14296,7 +14296,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A round flask half full of a glowing brew with bubbles rising through it. The brew stays level in the world and sloshes: its surface is a damped pendulum driven by how the bottle moves. Tap it to shake it: the brew sloshes hard, fizzes and the cork pops.',
+    description: 'A glowing brew that stays level and sloshes. Tap to shake it until the cork pops.',
     controls: [
       { name: 'brew', type: 'select', options: ['health', 'mana', 'poison', 'love'], default: 'health' },
       { name: 'fill', type: 'range', min: 0.1, max: 0.95, step: 0.05, default: 0.55 },
@@ -14316,7 +14316,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A chunky instant camera with a striped face, a stepped lens and a six-blade iris that breathes as if metering. Tap it to take a picture: the iris snaps, the flash fires and lights the floor, the body kicks and a print slides out, drops and develops.',
+    description: 'A chunky instant camera. Tap it for a flash and a print that slides out and develops.',
     controls: [
       { name: 'body', type: 'select', options: ['classic', 'retro', 'mint', 'coral'], default: 'classic' },
       { name: 'float', type: 'toggle', default: true },
@@ -14335,7 +14335,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'Over-ear headphones on a cable to a jack, all driven by one beat clock: the cups pump, the band bounces, equaliser bars jump to a made-up spectrum and notes drift up. Tap it and the beat doubles for a few bars.',
+    description: 'Headphones pumping to a beat with equaliser bars and notes. Tap it to double the beat.',
     controls: [
       { name: 'look', type: 'select', options: ['black', 'white', 'mint', 'red'], default: 'black' },
       { name: 'bpm', type: 'range', min: 60, max: 180, step: 2, default: 104 },
@@ -14355,7 +14355,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'Three stacks of reeded coins with stars struck on both faces. The top coins take turns to hop and flip, and a gleam runs over the metal. Tap it and every coin hops out in turn into a fan, each leaning on the one before, then back home in reverse order.',
+    description: 'Three stacks of struck coins that hop and gleam. Tap it and they fan out and return.',
     controls: [
       { name: 'metal', type: 'select', options: ['gold', 'silver', 'copper', 'mixed'], default: 'gold' },
       { name: 'float', type: 'toggle', default: true },
@@ -14374,7 +14374,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A cube character with stubby arms and cartoon eyes that follow your cursor. It hops with squash and stretch: it squashes in anticipation, stretches on take-off and fall, and lands in a wobbling squash, pivoting at its feet so the face never breaks. Tap it for a big spinning jump.',
+    description: 'A hopping cube with eyes that follow your cursor. Tap it for a big spinning jump.',
     controls: [
       { name: 'color', type: 'select', options: ['coral', 'mint', 'lemon', 'grape'], default: 'coral' },
       { name: 'bounce', type: 'range', min: 0.1, max: 0.7, step: 0.05, default: 0.35 },
@@ -14394,7 +14394,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A plump penguin on an ice floe that waddles on the spot: its body rocks from foot to foot, each foot lifting as the weight comes off it, its flippers swing for balance and it glances about. Tap it and it flaps excitedly and hops.',
+    description: 'A plump penguin waddling on an ice floe. Tap it and it flaps and hops.',
     controls: [
       { name: 'kind', type: 'select', options: ['emperor', 'adelie', 'rockhopper', 'little-blue'], default: 'emperor' },
       { name: 'float', type: 'toggle', default: true },
@@ -14413,7 +14413,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'An owl on a mossy branch with a chevroned breast, folded wings, ear tufts and huge eyes with slow, heavy blinks. Its head swivels about and now and then turns right round over its shoulder. Tap it and it puffs up, spreads its wings and hoots.',
+    description: 'A wide-eyed owl whose head swivels right round. Tap it and it puffs up and hoots.',
     controls: [
       { name: 'kind', type: 'select', options: ['horned', 'barn', 'snowy', 'spectacled'], default: 'horned' },
       { name: 'float', type: 'toggle', default: true },
@@ -14432,7 +14432,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A rabbit in the grass beside a carrot. It breathes, blinks, wiggles its nose in bursts and flicks each long ear on its own beat. Tap it and it hops: a crouch, a stretch into the air with its ears streaming back, and a squashy landing.',
+    description: 'A rabbit with a twitching nose and flicking ears. Tap it and it hops.',
     controls: [
       { name: 'coat', type: 'select', options: ['white', 'brown', 'grey', 'dutch'], default: 'white' },
       { name: 'float', type: 'toggle', default: true },
@@ -14451,7 +14451,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A fish in a round glass bowl with level water, coloured pebbles, swaying weed and rising bubbles. It swims a figure of eight round the bowl, banking into its turns, body and tail swinging as it goes. Tap it and it darts.',
+    description: 'A fish swimming figure eights in a glass bowl with bubbles. Tap it and it darts.',
     controls: [
       { name: 'fish', type: 'select', options: ['goldfish', 'betta', 'clown', 'neon'], default: 'goldfish' },
       { name: 'float', type: 'toggle', default: true },
@@ -14470,7 +14470,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A tortoise with a domed shell of raised hexagonal scutes that plods on the spot in a real four-legged walk: feet lift in the order left hind, left fore, right hind, right fore, the shell rocks and the head bobs. Tap it and it pulls into its shell, peeks out and carries on.',
+    description: 'A tortoise plodding with a true four-legged gait. Tap it and it hides, then peeks out.',
     controls: [
       { name: 'kind', type: 'select', options: ['green', 'desert', 'sea', 'star'], default: 'green' },
       { name: 'pace', type: 'range', min: 0.2, max: 2, step: 0.1, default: 1 },
@@ -14490,7 +14490,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A striped, fuzzy bee with buzzing glassy wings hovering round a big flower on a looping path, bobbing and banking into its turns, leaving a faint trail. Tap it and it pulls a loop and pollen bursts from the flower.',
+    description: 'A fuzzy bee looping round a big flower. Tap it and it loops as pollen bursts out.',
     controls: [
       { name: 'kind', type: 'select', options: ['honey', 'bumble', 'carpenter', 'orchid'], default: 'honey' },
       { name: 'float', type: 'toggle', default: true },
@@ -14509,7 +14509,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A whale basking in a round of rolling sea. Like a real whale it swims by beating its tail up and down, its body a lag chain ending in wide flukes, and it takes a small breath now and then. Tap it and it blows a tall spout.',
+    description: 'A whale basking in rolling sea. Tap it and it blows a tall spout.',
     controls: [
       { name: 'kind', type: 'select', options: ['blue', 'humpback', 'orca', 'beluga'], default: 'blue' },
       { name: 'float', type: 'toggle', default: false },
@@ -14528,7 +14528,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A frog on a lily pad in a pond whose pads ride the ripples. Its throat pulses as it breathes and swells right out every few seconds as it croaks. Tap it and it leaps to the other pad with its legs kicked out straight and lands with a squash.',
+    description: 'A croaking frog on a lily pad. Tap it and it leaps to the other pad.',
     controls: [
       { name: 'kind', type: 'select', options: ['tree', 'dart', 'golden', 'bull'], default: 'tree' },
       { name: 'float', type: 'toggle', default: false },
@@ -14547,7 +14547,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'An elephant at a waterhole with big flapping ears, curved tusks, a tufted tail and a trunk built as a lag chain. It shifts its weight, fans its ears, swings its trunk and swishes its tail. Tap it and it raises its trunk and sprays a fountain of water.',
+    description: 'An elephant at a waterhole with flapping ears. Tap it and it sprays a fountain.',
     controls: [
       { name: 'kind', type: 'select', options: ['savanna', 'asian', 'pink', 'mammoth'], default: 'savanna' },
       { name: 'float', type: 'toggle', default: false },
@@ -14566,7 +14566,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A tyrannosaur among ferns with back plates, tiny arms, a hinged jaw full of teeth and a long balancing tail that sways as a lag chain. It breathes, shifts its weight and looks about. Tap it and it roars: head dips, throws back with the jaw wide and shakes.',
+    description: 'A tyrannosaur among ferns with a swaying tail. Tap it and it roars.',
     controls: [
       { name: 'kind', type: 'select', options: ['green', 'purple', 'orange', 'blue'], default: 'green' },
       { name: 'float', type: 'toggle', default: false },
@@ -14585,7 +14585,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A faceted low-poly man at full sprint in a red, orange and yellow top, blue and violet legs and bright trainers. He runs on a procedural cycle: legs drive, arms pump, hips bob and shoulders twist. Tap him and he leaps; turn Run off and he freezes in a hero lunge.',
+    description: 'A man at full sprint on a procedural run cycle. Tap him and he leaps.',
     controls: [
       { name: 'outfit', type: 'select', options: ['classic', 'cool', 'mono'], default: 'classic' },
       { name: 'speed', type: 'range', min: 0.4, max: 3, step: 0.1, default: 1.4 },
@@ -14606,7 +14606,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A faceted, striped tiger at real size that you drive with the keys or a pad. It walks on a real mechanism: a gait clock, feet planted on the ground, IK legs and a body that bobs, leans and turns. Skeleton shows the joints and footfalls.',
+    description: 'A true-size tiger you drive with keys or a pad, walking on IK legs. Skeleton view included.',
     controls: [
       { name: 'gait', type: 'select', options: ['walk', 'trot'], default: 'walk' },
       { name: 'speed', type: 'range', min: 0.4, max: 3.5, step: 0.1, default: 1.4, unit: 'm/s' },
@@ -14630,7 +14630,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly chameleon gripping a branch, its turret eyes rolling about each on its own and its curled tail breathing as it rocks and takes the odd slow step; tap it and both eyes lock on a fly, the tongue shoots out to snatch it and its skin flushes another colour before easing back.',
+    description: 'A chameleon with rolling eyes. Tap it and its tongue snatches a fly and its skin flushes.',
     controls: [
       { name: 'look', type: 'select', options: ['jade', 'panther', 'veiled', 'sunset'], default: 'jade' },
       { name: 'float', type: 'toggle', default: true },
@@ -14649,7 +14649,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly sloth hanging under a leafy branch by its hooked claws, swaying, blinking and turning its head very slowly to look at you; tap it and it lets go with one arm to wave, then grips back on as a few leaves drift down.',
+    description: 'A slow, blinking sloth under a branch. Tap it and it lets go with one arm to wave.',
     controls: [
       { name: 'look', type: 'select', options: ['three-toed', 'two-toed', 'pale'], default: 'three-toed' },
       { name: 'float', type: 'toggle', default: false },
@@ -14668,7 +14668,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly peacock on a grass patch that walks, pecks at seed and bobs its crested head, its long train trailing; tap it and it turns to you as the train lifts and fans into a full semicircle of eyed feathers that rattle and shimmer before folding away.',
+    description: 'A strutting, pecking peacock. Tap it and its train fans into a shimmering semicircle.',
     controls: [
       { name: 'look', type: 'select', options: ['indian', 'green', 'white'], default: 'indian' },
       { name: 'float', type: 'toggle', default: true },
@@ -14687,7 +14687,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly red panda on a mossy log that shuffles about, sniffs the moss, flicks its ears and curls its ringed tail; tap it and it rears up on its hind legs with its arms flung wide, then drops back down with a bounce.',
+    description: 'A red panda on a mossy log. Tap it and it rears up with arms flung wide.',
     controls: [
       { name: 'look', type: 'select', options: ['ginger', 'russet', 'pale'], default: 'ginger' },
       { name: 'float', type: 'toggle', default: true },
@@ -14706,7 +14706,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly two-legged mech walker on a rocky patch that shifts its weight from leg to leg while its cockpit swivels to scan; tap it and it stomps three heavy steps out and three back, each footfall kicking up dust and thumping the ground.',
+    description: 'A two-legged mech scanning from its cockpit. Tap it and it stomps out and back.',
     controls: [
       { name: 'look', type: 'select', options: ['scout', 'heavy', 'desert', 'arctic'], default: 'scout' },
       { name: 'float', type: 'toggle', default: false },
@@ -14725,7 +14725,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly tall sea stack in the surf where waves break at its base and gulls circle overhead; tap it and the gulls scatter, then settle back on the ledges.',
+    description: 'A tall sea stack in the surf with circling gulls. Tap it and the gulls scatter.',
     controls: [
       { name: 'look', type: 'select', options: ['granite', 'sandstone', 'chalk'], default: 'granite' },
       { name: 'float', type: 'toggle', default: true },
@@ -14744,7 +14744,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'Low-poly rice paddies curving and stepping down a hillside, ripples drifting across each one; tap it and water spills down the steps one terrace at a time.',
+    description: 'Rippling paddies stepping down a hillside. Tap it and water spills terrace by terrace.',
     controls: [
       { name: 'look', type: 'select', options: ['spring', 'summer', 'harvest'], default: 'spring' },
       { name: 'float', type: 'toggle', default: false },
@@ -14763,7 +14763,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly manta ray gliding over a patch of reef, slow waves rolling out along its wide wings; tap it and it does a barrel roll.',
+    description: 'A manta ray gliding over a reef. Tap it and it does a barrel roll.',
     controls: [
       { name: 'look', type: 'select', options: ['reef', 'midnight', 'sand'], default: 'reef' },
       { name: 'float', type: 'toggle', default: true },
@@ -14782,7 +14782,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly axolotl in a little pebble tank, its frilly gills waving as its tail sways; tap it and it grins and swims a little loop.',
+    description: 'A frilly-gilled axolotl in a pebble tank. Tap it and it grins and swims a loop.',
     controls: [
       { name: 'look', type: 'select', options: ['pink', 'wild', 'gold', 'melanoid'], default: 'pink' },
       { name: 'float', type: 'toggle', default: true },
@@ -14801,7 +14801,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly steaming bowl of ramen on a tray, with egg, chashu, nori and noodles; tap it and the chopsticks lift a stretching pull of noodles and drop it back with a splash.',
+    description: 'A steaming bowl of ramen. Tap it and the chopsticks lift a stretchy pull of noodles.',
     controls: [
       { name: 'look', type: 'select', options: ['shoyu', 'miso', 'tonkotsu'], default: 'shoyu' },
       { name: 'float', type: 'toggle', default: true },
@@ -14820,7 +14820,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly glass popcorn cart where kernels pop now and then; tap it and the kettle tips, popcorn overflows onto the heap and spills out of the door.',
+    description: 'A glass popcorn cart. Tap it and the kettle tips and popcorn spills out.',
     controls: [
       { name: 'look', type: 'select', options: ['red', 'retro', 'mint'], default: 'red' },
       { name: 'float', type: 'toggle', default: true },
@@ -14839,7 +14839,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly monster truck on huge treaded tyres and coil-over shocks in a dirt arena; it revs and bounces on its springs, and a tap sends it up the ramp to jump, land with a squash and a cloud of dust, then reverse home.',
+    description: 'A bouncing monster truck. Tap it to jump the ramp and land in a cloud of dust.',
     controls: [
       { name: 'look', type: 'select', options: ['flame', 'toxic', 'sky'], default: 'flame' },
       { name: 'float', type: 'toggle', default: false },
@@ -14858,7 +14858,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A full-size low-poly GT race car: faceted paint, dark glass, splitter, swan-neck wing, diffuser and door numbers. Drag to orbit, double-tap to bounce it, or switch on driving and take it round the cones with the Pickup drive rig.',
+    description: 'A GT race car with wing and diffuser. Orbit it, bounce it or drive it round the cones.',
     controls: [
       { name: 'drivable', type: 'toggle', default: false },
       { name: 'lightsOn', type: 'toggle', default: true },
@@ -14878,7 +14878,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly paddle steamer with twin chimneys and churning side wheels, bobbing on the swell; tap it to sound the horn with a steam jet and a big smoke ring from each chimney.',
+    description: 'A paddle steamer with churning wheels. Tap it for a horn blast and smoke rings.',
     controls: [
       { name: 'look', type: 'select', options: ['classic', 'river', 'royal'], default: 'classic' },
       { name: 'float', type: 'toggle', default: false },
@@ -14897,7 +14897,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly lunar rover creeping over a cratered patch, each mesh wheel riding the bumps on its own strut; tap it and the dish swings round to the Earth and beams a pulsing signal home.',
+    description: 'A rover creeping over craters. Tap it and the dish beams a signal home to Earth.',
     controls: [
       { name: 'look', type: 'select', options: ['apollo', 'modern', 'mars'], default: 'apollo' },
       { name: 'float', type: 'toggle', default: false },
@@ -14916,7 +14916,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly hilltop observatory whose dome slowly turns under twinkling stars; tap it and the shutter slides back, the telescope tilts out and a shooting star streaks past.',
+    description: 'A turning dome under the stars. Tap it and the telescope tilts out as a star shoots past.',
     controls: [
       { name: 'look', type: 'select', options: ['night', 'dusk', 'snow'], default: 'night' },
       { name: 'float', type: 'toggle', default: true },
@@ -14935,7 +14935,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly hump-backed stone bridge over a flowing stream between grassy banks, with petals, leaves or snow drifting down; tap it and a little boat floats in, slips under the arch and drifts away downstream.',
+    description: 'A hump-backed bridge over a stream. Tap it and a little boat drifts under the arch.',
     controls: [
       { name: 'look', type: 'select', options: ['spring', 'autumn', 'winter'], default: 'spring' },
       { name: 'float', type: 'toggle', default: false },
@@ -14954,7 +14954,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly drive-in with a flickering cartoon on the big screen, a shimmering projector beam and a few parked cars; tap it and headlights flash, the cars hop as they honk and the film changes.',
+    description: 'A drive-in with a flickering cartoon. Tap it and the cars honk and the film changes.',
     controls: [
       { name: 'look', type: 'select', options: ['retro', 'neon', 'dusk'], default: 'retro' },
       { name: 'float', type: 'toggle', default: true },
@@ -14973,7 +14973,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly sewing machine with its needle bobbing, wheel turning and thread wiggling; tap it and the fabric feeds through, leaving a stitched seam.',
+    description: 'A bobbing, whirring sewing machine. Tap it and the fabric feeds through with a seam.',
     controls: [
       { name: 'look', type: 'select', options: ['vintage', 'cream', 'mint'], default: 'vintage' },
       { name: 'float', type: 'toggle', default: true },
@@ -14992,7 +14992,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly crooked wizard tower on a floating island, its windows pulsing and a crystal turning beside it; tap it and sparks spiral up into fireworks.',
+    description: 'A crooked tower on a floating island. Tap it and sparks spiral into fireworks.',
     controls: [
       { name: 'look', type: 'select', options: ['arcane', 'emerald', 'ember'], default: 'arcane' },
       { name: 'float', type: 'toggle', default: true },
@@ -15011,7 +15011,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly black hole whose swirling accretion disk bends up over it, the inner edge racing fastest; tap it and a passing asteroid spirals in, stretches and vanishes in a flare.',
+    description: 'A swirling accretion disk. Tap it and an asteroid spirals in and vanishes in a flare.',
     controls: [
       { name: 'look', type: 'select', options: ['amber', 'blue', 'violet'], default: 'amber' },
       { name: 'float', type: 'toggle', default: true },
@@ -15030,7 +15030,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly Venus flytrap in a pot, three toothed traps slowly breathing open and closed; tap it and a fly buzzes into the nearest trap, which snaps shut on it and reopens after a moment.',
+    description: 'A potted flytrap with breathing jaws. Tap it and a trap snaps shut on a fly.',
     controls: [
       { name: 'look', type: 'select', options: ['classic', 'red', 'night'], default: 'classic' },
       { name: 'float', type: 'toggle', default: true },
@@ -15049,7 +15049,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly patch of three snow-capped pines under light snowfall; tap a tree and snow slides off a branch in a puff, the branch springs up and the snow slowly settles back.',
+    description: 'Three pines in light snowfall. Tap one and snow slides off its branch in a puff.',
     controls: [
       { name: 'look', type: 'select', options: ['day', 'dusk', 'blizzard'], default: 'day' },
       { name: 'float', type: 'toggle', default: true },
@@ -15068,7 +15068,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly mangrove on arched prop roots, water lapping in rings around them and the canopy swaying; tap it and a fish leaps between the roots with a splash.',
+    description: 'A mangrove on arched roots in lapping water. Tap it and a fish leaps between the roots.',
     controls: [
       { name: 'look', type: 'select', options: ['tropic', 'dawn', 'murky'], default: 'tropic' },
       { name: 'float', type: 'toggle', default: true },
@@ -15087,7 +15087,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly pufferfish hovering over a sandy patch with fluttering fins; tap it and it gulps water and puffs into a spiky ball, then slowly deflates.',
+    description: 'A hovering pufferfish. Tap it and it puffs into a spiky ball, then deflates.',
     controls: [
       { name: 'look', type: 'select', options: ['yellow', 'spotted', 'blue'], default: 'yellow' },
       { name: 'float', type: 'toggle', default: true },
@@ -15106,7 +15106,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly seahorse bobbing beside its seagrass, tail curling and uncurling and dorsal fin fluttering; tap it and it spirals round the strand, then settles.',
+    description: 'A bobbing seahorse by its seagrass. Tap it and it spirals round the strand.',
     controls: [
       { name: 'look', type: 'select', options: ['orange', 'yellow', 'purple'], default: 'orange' },
       { name: 'float', type: 'toggle', default: true },
@@ -15125,7 +15125,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly stag beetle on a mossy log, antennae twitching, mandibles opening slowly and a step now and then; tap it and it rears up and clacks its mandibles twice.',
+    description: 'A stag beetle on a mossy log. Tap it and it rears up and clacks its mandibles.',
     controls: [
       { name: 'look', type: 'select', options: ['bronze', 'black', 'rainbow'], default: 'bronze' },
       { name: 'float', type: 'toggle', default: true },
@@ -15144,7 +15144,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly toaster on a cutting board, its slots glowing and heat shimmering up; tap it and the lever snaps up, the toast pops high, tumbles and drops back in.',
+    description: 'A glowing toaster. Tap it and the toast pops high, tumbles and drops back in.',
     controls: [
       { name: 'look', type: 'select', options: ['chrome', 'mint', 'red'], default: 'chrome' },
       { name: 'float', type: 'toggle', default: true },
@@ -15163,7 +15163,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly teapot on a tray with a cup and saucer, steam curling from its spout; tap it and it lifts, tilts and pours a stream of tea into the cup, then sets back down with a rattle of its lid.',
+    description: 'A steaming teapot and cup on a tray. Tap it and it lifts and pours.',
     controls: [
       { name: 'look', type: 'select', options: ['porcelain', 'cast-iron', 'floral'], default: 'porcelain' },
       { name: 'float', type: 'toggle', default: true },
@@ -15182,7 +15182,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly gramophone with its record spinning and music notes floating out of the flared horn; tap it and the needle lifts and drops back onto the record with a sparkle and a burst of notes.',
+    description: 'A spinning gramophone with floating notes. Tap it to drop the needle again.',
     controls: [
       { name: 'look', type: 'select', options: ['brass', 'mahogany', 'mint'], default: 'brass' },
       { name: 'float', type: 'toggle', default: true },
@@ -15201,7 +15201,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly retro scooter idling on a cobbled street with a little shake and exhaust puffs; tap it and it pulls a wheelie, rolls forward and rolls back to its spot.',
+    description: 'A retro scooter idling on cobbles. Tap it and it pulls a wheelie and rolls back.',
     controls: [
       { name: 'look', type: 'select', options: ['mint', 'red', 'cream'], default: 'mint' },
       { name: 'float', type: 'toggle', default: false },
@@ -15239,7 +15239,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly bullet train humming at a platform between two tunnels, its lights pulsing and pantograph sparking; tap it and it shoots off in a blur into the far tunnel and glides back out of the near one.',
+    description: 'A bullet train at a platform. Tap it and it blurs into one tunnel and out the other.',
     controls: [
       { name: 'look', type: 'select', options: ['white', 'red', 'midnight'], default: 'white' },
       { name: 'float', type: 'toggle', default: false },
@@ -15258,7 +15258,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly cable car gliding between two lattice towers over a little alpine valley, its cabin swinging gently on the hanger arm; tap it and it brakes mid-span, the cabin swings like a pendulum, then carries on.',
+    description: 'A cable car over an alpine valley. Tap it and it brakes mid-span and swings.',
     controls: [
       { name: 'look', type: 'select', options: ['red', 'alpine', 'gold'], default: 'red' },
       { name: 'float', type: 'toggle', default: true },
@@ -15277,7 +15277,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly Venetian canal: a gondolier in a striped shirt rows a long black gondola as it rocks on the swell; tap it and the gondola straightens up and glides under the little stone bridge (he ducks) and back. The night look reads best on a dark background.',
+    description: 'A gondolier on a Venetian canal. Tap it and the gondola glides under the stone bridge.',
     controls: [
       { name: 'look', type: 'select', options: ['classic', 'sunset', 'night'], default: 'classic' },
       { name: 'float', type: 'toggle', default: false },
@@ -15296,7 +15296,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly music box with its lid open a crack and a tiny ballerina turning on her spring; tap it and the lid swings back, she springs up and spins in a flurry of notes, then the tune winds down.',
+    description: 'A music box with a tiny ballerina. Tap it and she springs up and spins to the tune.',
     controls: [
       { name: 'look', type: 'select', options: ['rose', 'walnut', 'mint'], default: 'rose' },
       { name: 'float', type: 'toggle', default: true },
@@ -15315,7 +15315,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly clock tower on a little town square, with four clock faces whose hands tick round, an open belfry, a weather vane and pigeons on the ledges; tap it and the bell swings and rings out in rings of sound while the pigeons flutter up and circle.',
+    description: 'A town clock tower with pigeons. Tap it and the bell rings and the pigeons fly up.',
     controls: [
       { name: 'look', type: 'select', options: ['stone', 'brick', 'snow'], default: 'stone' },
       { name: 'float', type: 'toggle', default: true },
@@ -15334,7 +15334,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly bakery shopfront with a striped awning, a window of bread and cakes, warm smoke from the chimney and glowing windows; tap it and the door opens and a fresh loaf slides out on a peel and hops in a puff of flour.',
+    description: 'A bakery shopfront with a smoking chimney. Tap it and a fresh loaf slides out.',
     controls: [
       { name: 'look', type: 'select', options: ['classic', 'pastel', 'evening'], default: 'classic' },
       { name: 'float', type: 'toggle', default: true },
@@ -15353,7 +15353,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly spotted dragon egg in a twig nest on a crystal ledge that rocks and glows from within; tap it and it cracks open, the shell lifts away and a tiny dragon pops out, blinks and puffs sparks, then tucks back in.',
+    description: 'A glowing egg in a nest. Tap it and a tiny dragon hatches and puffs sparks.',
     controls: [
       { name: 'look', type: 'select', options: ['ember', 'frost', 'jade'], default: 'ember' },
       { name: 'float', type: 'toggle', default: true },
@@ -15372,7 +15372,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly fern on a mossy mound, its young frond slowly unrolling from a fiddlehead while the others sway; tap it and every frond curls into a spiral, then opens again.',
+    description: 'A swaying fern with an unrolling frond. Tap it and every frond curls, then opens.',
     controls: [
       { name: 'look', type: 'select', options: ['forest', 'spring', 'autumn'], default: 'forest' },
       { name: 'float', type: 'toggle', default: true },
@@ -15391,7 +15391,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly desert rock arch of stacked boulders and a bowed slab, its shadow sweeping across the sand as the sun swings overhead; tap it and a tumbleweed bounces through the gap, kicking up dust.',
+    description: 'A desert rock arch with a sweeping shadow. Tap it and a tumbleweed bounces through.',
     controls: [
       { name: 'look', type: 'select', options: ['sandstone', 'red', 'dusk'], default: 'sandstone' },
       { name: 'float', type: 'toggle', default: true },
@@ -15410,7 +15410,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly ladybug crawling in a slow circle on a big leaf; tap it and its spotted shell opens, its wings buzz, and it flies a loop before landing back.',
+    description: 'A ladybug crawling on a leaf. Tap it and it flies a loop and lands again.',
     controls: [
       { name: 'look', type: 'select', options: ['red', 'orange', 'yellow'], default: 'red' },
       { name: 'float', type: 'toggle', default: true },
@@ -15429,7 +15429,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly pancake stack on a plate with butter melting on top and syrup dripping down the side; tap it and the top pancake flips high with a spin and lands back with a squash.',
+    description: 'Pancakes with melting butter and syrup. Tap it and the top one flips and lands.',
     controls: [
       { name: 'look', type: 'select', options: ['maple', 'berry', 'chocolate'], default: 'maple' },
       { name: 'float', type: 'toggle', default: true },
@@ -15448,7 +15448,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly sushi plate of nigiri, maki rolls, wasabi, ginger and a soy dish that turns slowly; tap it and the chopsticks pick up a piece, dip it in the soy and put it back.',
+    description: 'A turning sushi plate. Tap it and the chopsticks dip a piece in soy and put it back.',
     controls: [
       { name: 'look', type: 'select', options: ['classic', 'salmon', 'veggie'], default: 'classic' },
       { name: 'float', type: 'toggle', default: true },
@@ -15467,7 +15467,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly desk fan with spinning blades and a sweeping head beside a stack of papers that ruffle in its breeze; tap it and it kicks up to full speed and the top sheet flies off and flutters back down.',
+    description: 'A sweeping desk fan beside papers. Tap it to go full speed and send a sheet flying.',
     controls: [
       { name: 'look', type: 'select', options: ['mint', 'chrome', 'cream'], default: 'mint' },
       { name: 'float', type: 'toggle', default: true },
@@ -15486,7 +15486,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly water tower on four braced legs with a ladder and a slow drip into a puddle; tap it and the tank sloshes while a leak sprays out in an arc.',
+    description: 'A dripping water tower on braced legs. Tap it and the tank sloshes and sprays a leak.',
     controls: [
       { name: 'look', type: 'select', options: ['classic', 'rust', 'painted'], default: 'classic' },
       { name: 'float', type: 'toggle', default: true },
@@ -15505,7 +15505,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly row of three striped beach huts on the sand by a lapping sea edge, pennants fluttering on their roofs; tap a hut and its door swings open on its hinges, then closes.',
+    description: 'Three striped beach huts by the sea. Tap one and its door swings open.',
     controls: [
       { name: 'look', type: 'select', options: ['pastel', 'bright', 'stripes'], default: 'pastel' },
       { name: 'float', type: 'toggle', default: true },
@@ -15524,7 +15524,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly comet with a faceted icy head and glowing coma, looping slowly through the stars with curving dust and ion tails; tap it and the tails flare bright and long with a burst of sparkles.',
+    description: 'An icy comet with dust and ion tails. Tap it and the tails flare with sparkles.',
     controls: [
       { name: 'look', type: 'select', options: ['ice', 'fire', 'aurora'], default: 'ice' },
       { name: 'float', type: 'toggle', default: true },
@@ -15543,7 +15543,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly dandelion clock swaying in a light breeze; tap it and its seeds blow off and drift away on the wind, then a new seed head grows back. The night look glows best on a dark background.',
+    description: 'A swaying dandelion clock. Tap it and the seeds blow away, then a new head grows.',
     controls: [
       { name: 'look', type: 'select', options: ['meadow', 'golden', 'night'], default: 'meadow' },
       { name: 'float', type: 'toggle', default: true },
@@ -15562,7 +15562,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly watermelon slice gently rocking on its rind on a plate; tap it and a scalloped bite vanishes with a squash and a few drops of juice, then it fills back in.',
+    description: 'A rocking watermelon slice. Tap it and a juicy bite vanishes, then fills back in.',
     controls: [
       { name: 'look', type: 'select', options: ['classic', 'yellow', 'mini'], default: 'classic' },
       { name: 'float', type: 'toggle', default: true },
@@ -15581,7 +15581,7 @@ const ALL_COMPONENTS = [
     category: 'Low Poly 3D',
     style: 'Low poly',
     isNew: true,
-    description: 'A low-poly metronome whose arm ticks side to side with a little flash at each end; tap it and the weight slides down to quicken the beat, then slides back and settles.',
+    description: 'A ticking metronome. Tap it and the weight slides to quicken the beat.',
     controls: [
       { name: 'look', type: 'select', options: ['walnut', 'black', 'mint'], default: 'walnut' },
       { name: 'float', type: 'toggle', default: true },
@@ -15600,7 +15600,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Physics & play',
     isNew: true,
-    description: 'A face-guessing board of hinged flip frames, empty until you fill them with your own photos: add them, or drop image files onto the board or onto one frame. Each frame tips forward on a real hinge, lands face down on the tray and can be flicked back up.',
+    description: 'A face-guessing board of hinged flip frames that you fill with your own photos.',
     controls: [
       { name: 'rows', type: 'range', min: 1, max: 5, step: 1, default: 3 },
       { name: 'cols', type: 'range', min: 2, max: 10, step: 1, default: 8 },
@@ -15621,7 +15621,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Physics & play',
     isNew: true,
-    description: 'A three-spoke wheel in Nappa leather and walnut with the React Dimensions R on the airbag cover. Drag the rim to steer two and a half turns lock to lock; let go and the tyres pull it back to centre, harder the faster you go. Press the cover for the horn; the scroll wheels set volume and speed.',
+    description: 'A leather and walnut wheel you can drag to steer, with self-centring, horn and scroll wheels.',
     controls: [
       { name: 'speed', type: 'range', min: 0, max: 200, step: 5, default: 40, unit: 'km/h' },
       { name: 'volume', type: 'range', min: 0, max: 11, step: 1, default: 6 },
@@ -15643,7 +15643,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Physics & play',
     isNew: true,
-    description: 'A 1.15 m longsword: a forged blade with a fuller, bright ground edges and etched knotwork and runes, under an aged-bronze guard with down-swept quillons. Take hold and swing it with its real weight and balance; tap the blade and it rings.',
+    description: 'A forged longsword with etched runes. Swing it with real weight, or tap the blade to ring it.',
     controls: [
       { name: 'steel', type: 'select', options: ['dark', 'polished', 'damascus'], default: 'dark' },
       { name: 'fittings', type: 'select', options: ['bronze', 'gold', 'blackened'], default: 'bronze' },
@@ -15662,7 +15662,7 @@ const ALL_COMPONENTS = [
     category: 'Scenes & Assets',
     style: 'Scenes',
     isNew: true,
-    description: 'A full-size 22-yard pitch with real grass blades, painted creases, footmarks and cracks that grow with wear. Switch between drawing views or orbit down to the turf.',
+    description: 'A full-size pitch with real grass, painted creases and wear. Switch views or orbit the turf.',
     controls: [
       { name: 'view', type: 'select', options: ['3D', 'Top', 'Side', 'End', 'Stumps', 'Surface'], default: '3D' },
       { name: 'wear', type: 'range', min: 0, max: 1, step: 0.05, default: 0.45 },
@@ -15685,7 +15685,7 @@ const ALL_COMPONENTS = [
     category: 'Scenes & Assets',
     style: 'Scenes',
     isNew: true,
-    description: 'A full-size hard court with sand-grit acrylic, razor-sharp lines and a real mesh net you can tighten with its crank. Switch between drawing views or zoom down to the paint.',
+    description: 'A full-size hard court with crisp lines and a crank-tightened mesh net.',
     controls: [
       { name: 'view', type: 'select', options: ['Plan', 'Front', 'Rear', 'Left', 'Right', 'NW', 'NE', 'SW', 'SE', 'Net', 'Post', 'Line', 'Corner'], default: 'NW' },
       {
@@ -15720,7 +15720,7 @@ const ALL_COMPONENTS = [
     category: 'Scenes & Assets',
     style: 'Scenes',
     isNew: true,
-    description: 'A full-size BWF court: a PVC mat with exact lines on a glossy maple floor, the net on weighted posts, shuttles on court. Switch between drawing views or zoom down to the mat.',
+    description: 'A full-size BWF court on a maple floor, with net, posts and shuttles.',
     controls: [
       { name: 'view', type: 'select', options: ['Plan', 'Front', 'Rear', 'Left', 'Right', 'Front-L', 'Front-R', 'Rear-L', 'Rear-R', 'Net', 'Junction', 'Corner', 'Surface'], default: 'Front-L' },
       {
@@ -15758,7 +15758,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Everyday objects',
     isNew: true,
-    description: 'A 1-100 race board, printed and laminated in a mitred, lacquered wood frame. Roll the die and the pawns hop square by square; land on 100 to win.',
+    description: 'A 1-100 race board in a wood frame. Roll the die and the pawns hop to the finish.',
     controls: [
       { name: 'view', type: 'select', options: ['Top', 'Front', 'Rear', 'A', 'B', 'C', 'D', 'Start', 'Finish', 'Frame'], default: 'A' },
       { name: 'theme', type: 'select', options: ['classic', 'pastel', 'retro'], default: 'classic' },
@@ -15781,7 +15781,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Everyday objects',
     isNew: true,
-    description: 'An inlaid wooden chessboard: walnut and maple veneer squares, each with its own grain, a stringing line and a moulded, mitred frame under high-gloss lacquer.',
+    description: 'An inlaid walnut and maple chessboard in a lacquered, mitred frame.',
     controls: [
       { name: 'view', type: 'select', options: ['Top', 'Front', 'Rear', 'Side', 'Front-L', 'Front-R', 'Rear-L', 'Rear-R', 'Corner', 'Grain', 'Joinery', 'Underside'], default: 'Front-L' },
       {
@@ -15814,7 +15814,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Everyday objects',
     isNew: true,
-    description: 'A full suit, ace to king, and a joker, dealt onto green baize. Pick up any card, move it and turn it over: traditional pips, an ornamented ace and double-headed court cards.',
+    description: 'A full suit plus joker on green baize. Pick up any card, move it and turn it over.',
     controls: [
       { name: 'view', type: 'select', options: ['Top', 'Table', 'Low', 'Ace', 'Court', 'Joker'], default: 'Top' },
       { name: 'suit', type: 'select', options: ['clubs', 'spades', 'hearts', 'diamonds'], default: 'clubs' },
@@ -15835,7 +15835,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Everyday objects',
     isNew: true,
-    description: 'A tournament carrom board: a lacquered birch surface with the standard markings, net-bag pockets it stands on, and a deep rounded walnut frame.',
+    description: 'A tournament carrom board with lacquered birch, net pockets and a walnut frame.',
     controls: [
       { name: 'view', type: 'select', options: ['Top', '3/4', 'Front', 'Rear', 'Left', 'Right', 'Pocket', 'Centre', 'Baseline', 'Frame'], default: '3/4' },
       { name: 'frameWood', type: 'color', default: '#6b3820' },
@@ -15856,7 +15856,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Sports & fitness',
     isNew: true,
-    description: 'A carbon target arrow at real size: twill-weave shaft, grooved steel field point, three vanes with a helical offset and a translucent nock.',
+    description: 'A true-size carbon target arrow with a steel point, helical vanes and a translucent nock.',
     controls: [
       { name: 'view', type: 'select', options: ['Side', '3/4', 'Point', 'Fletching'], default: 'Side' },
       { name: 'vaneColor', type: 'color', default: '#f2641c' },
@@ -15877,7 +15877,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Sports & fitness',
     isNew: true,
-    description: 'A ten-ring face on a straw boss, leaning on a wooden tripod. Shoot carbon arrows into it: they stick, quiver and score by ring.',
+    description: 'A ten-ring target on a wooden tripod. Shoot arrows that stick, quiver and score.',
     controls: [
       { name: 'view', type: 'select', options: ['Front', '3/4', 'Side', 'Face', 'Arrows', 'Stand'], default: '3/4' },
       { name: 'spread', type: 'range', min: 0.02, max: 0.2, step: 0.01, default: 0.07, unit: 'm' },
@@ -15898,7 +15898,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Sports & fitness',
     isNew: true,
-    description: 'Casino clay chips at real size in the standard colours, $1 white to $1,000 yellow: edge spots, engraved squares and a printed inlay. Click a stack to flick a chip.',
+    description: 'True-size casino clay chips in standard colours. Click a stack to flick a chip.',
     controls: [
       { name: 'view', type: 'select', options: ['3/4', 'Top', 'Low', 'Chip', 'Edge'], default: '3/4' },
       { name: 'stacks', type: 'toggle', default: true },
@@ -15918,7 +15918,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Physics & play',
     isNew: true,
-    description: 'A three-arm spinner at real size with its mechanism: 608 bearings, an open centre bearing whose balls orbit in their cage, turned caps and real spin-down. Drag to flick it.',
+    description: 'A three-arm spinner with working bearings and real spin-down. Drag to flick it.',
     controls: [
       { name: 'view', type: 'select', options: ['Front', 'Back', 'Top', 'Left', 'Right', 'A', 'B', 'C', 'D', 'Bearing', 'Weight', 'Cap'], default: 'B' },
       { name: 'bodyColor', type: 'color', default: '#1f2c4b' },
@@ -15938,7 +15938,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Music & audio',
     isNew: true,
-    description: 'A classic solid-body electric of our own design, playable: real string physics, a floating vibrato, three single coils, a five-way switch, volume and tone, and sound shaped by the pickups.',
+    description: 'A playable solid-body electric with string physics, vibrato, pickups and tone controls.',
     controls: [
       { name: 'view', type: 'select', options: ['Front', 'Back', 'Left', 'Right', 'Top', 'Front-L', 'Front-R', 'Back-L', 'Back-R', 'A · Head', 'B · Neck', 'C · Pickups', 'D · Bridge', 'E · Controls', 'F · Jack'], default: 'Front-L' },
       { name: 'finish', type: 'select', options: ['sunburst', 'black', 'white', 'red', 'blue'], default: 'sunburst' },
@@ -15961,7 +15961,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Everyday objects',
     isNew: true,
-    description: 'A classic stemmed wine glass in real refracting glass, with a thin rolled rim and a drawn stem. Slide or swirl it and the wine sloshes round the bowl; strike it and it rings lower the fuller it is.',
+    description: 'A refracting wine glass. Swirl it to slosh the wine, or strike it to hear it ring.',
     controls: [
       { name: 'view', type: 'select', options: ['Front', 'Back', 'Left', 'Right', 'Top', 'Bottom', 'Front-L', 'Front-R', 'Back-L', 'Back-R', 'A · Rim', 'B · Bowl', 'C · Stem joint', 'D · Stem', 'E · Foot'], default: 'Front-L' },
       { name: 'wine', type: 'select', options: ['red', 'rosé', 'white', 'water', 'empty'], default: 'red' },
@@ -15983,7 +15983,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Physics & play',
     isNew: true,
-    description: 'A full-size roulette table with a working single-zero wheel. Bet chips on the cloth and spin: the ball is simulated round the track, off the deflectors and into a pocket.',
+    description: 'A full-size single-zero roulette table. Place chips and spin a fully simulated ball.',
     controls: [
       { name: 'view', type: 'select', options: ['Top', 'Front-L', 'Front-R', 'Front', 'Rear', 'Left', 'Right', 'Wheel', 'Pockets', 'Layout'], default: 'Front-L' },
       {
@@ -16018,7 +16018,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Physics & play',
     isNew: true,
-    description: 'A full-size ten-seat poker table: a padded leather rail with steel cup holders, a polished racetrack, a chip tray and drop slot for the dealer, octagonal pedestals and a brass foot rail.',
+    description: 'A full-size ten-seat poker table with leather rail, cup holders and dealer tray.',
     controls: [
       { name: 'view', type: 'select', options: ['Top', 'Front-L', 'Front-R', 'Front', 'Rear', 'Left', 'Right', 'Rail', 'Dealer', 'Base'], default: 'Front-L' },
       {
@@ -16052,7 +16052,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Physics & play',
     isNew: true,
-    description: 'A full-size 12 ft snooker table built from the roulette and poker tables’ parts: baize with the rule-book markings, cushions cut into the pocket jaws, leather pockets on brass irons, a mitred mahogany rail and eight fluted legs.',
+    description: 'A full-size 12 ft snooker table with marked baize, leather pockets and a mahogany rail.',
     controls: [
       { name: 'view', type: 'select', options: ['Top', 'Front-L', 'Front-R', 'Front', 'Rear', 'Left', 'Right', 'Pocket', 'Leg'], default: 'Front-L' },
       {
@@ -16150,7 +16150,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Physics & play',
     isNew: true,
-    description: 'A deck of game cards in four suits you colour yourself, with 0–9, skip, reverse, +2 and black wild and +4 cards. Deal a hand and flip cards over.',
+    description: 'A four-suit game deck you colour yourself. Deal a hand and flip the cards.',
     controls: [
       {
         name: 'palette',
@@ -16220,7 +16220,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Vehicles',
     isNew: true,
-    description: 'An articulated lorry whose trailer pivots on its kingpin as it steers. Drive it round the yard, open the rear doors, switch on the lights.',
+    description: 'A drivable articulated lorry with a pivoting trailer, opening doors and working lights.',
     controls: [
       {
         name: 'palette',
@@ -16258,7 +16258,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Vehicles',
     isNew: true,
-    description: 'A twin-jet airliner at real size, built from its own dimensions. Set the flaps, raise the gear, start the engines, open the door, and fly the camera round it.',
+    description: 'A true-size twin-jet. Set flaps, raise gear, start engines and open the door.',
     controls: [
       {
         name: 'palette',
@@ -16297,7 +16297,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Music & audio',
     isNew: true,
-    description: 'A fabric-wrapped smart speaker at real size: woven cloth with its own normal map, a rubber plinth, working buttons and a ring of light. Click + and - for volume, the dot to listen, the mic to mute, and pull it apart.',
+    description: 'A fabric smart speaker with working buttons, a light ring and an exploded view.',
     controls: [
       {
         name: 'fabric',
@@ -16331,7 +16331,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Music & audio',
     isNew: true,
-    description: 'A studio condenser microphone at real size: anodised metal under a woven-wire grille, in a flat-strap yoke on a weighted base. Drag the knobs for gain and volume, click to mute, change the polar pattern, flip it to see the ports underneath, and pull it apart.',
+    description: 'A condenser mic with a woven grille, working knobs, mute and an exploded view.',
     controls: [
       {
         name: 'finish',
@@ -16368,7 +16368,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Everyday objects',
     isNew: true,
-    description: 'A banknote of a made-up country at real size: cotton paper with security fibres, raised intaglio engraving, guilloche borders, serial numbers and a numeral that shifts colour as it tilts. Hold it to the light for the watermark and thread, fold and crumple it, or fan out a stack.',
+    description: 'A fictional banknote with watermark, thread and engraving. Tilt, fold or fan a stack.',
     controls: [
       {
         name: 'inks',
@@ -16409,7 +16409,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Sports & fitness',
     isNew: true,
-    description: 'A complete skateboard at real size: a seven-ply maple deck with concave and kicktails, grip tape, a printed graphic under a clear coat, cast trucks and urethane wheels. Lean it and the trucks steer, click the deck to ollie, and pull the hardware apart.',
+    description: 'A true-size skateboard that steers as you lean it. Click to ollie, or take it apart.',
     controls: [
       {
         name: 'graphic',
@@ -16443,7 +16443,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Vehicles',
     isNew: true,
-    description: 'A compact electric SUV at real size, of our own design. Its glass, lamps, grille and shut lines are drawn on one skin by the material, so they stay sharp up close. Repaint it, steer it, switch the lights.',
+    description: 'An original compact electric SUV. Repaint it, steer it and switch on the lights.',
     controls: [
       {
         name: 'palette',
@@ -16479,7 +16479,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Vehicles',
     isNew: true,
-    description: 'A twin-engine helicopter at real size, built from its own dimensions. Start the engines and the drooping blades spin up into a blur; lift it into the hover and fly the camera round it.',
+    description: 'A twin-engine helicopter. Start the engines, lift into a hover and orbit it.',
     controls: [
       {
         name: 'palette',
@@ -16515,7 +16515,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Vehicles',
     isNew: true,
-    description: 'A twin-engine stealth fighter at real size, built from its own dimensions on the airliner and helicopter parts. Open the canopy and the weapon bays, raise the gear, light the afterburners and fly the camera round the views of a reference sheet.',
+    description: 'A twin-engine stealth fighter with opening canopy and bays, gear and afterburners.',
     controls: [
       {
         name: 'palette',
@@ -16553,7 +16553,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Vehicles',
     isNew: true,
-    description: 'An electric auto rickshaw at real size, of our own design: a rounded cowl over one front wheel, a canvas soft top, an open cab with pleated seats. Fly round the views of its reference sheet, steer and drive it, lift the bench off the battery, plug in to charge.',
+    description: 'An original electric auto rickshaw you can drive, charge and view from every side.',
     controls: [
       {
         name: 'palette',
@@ -16592,7 +16592,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Sports & fitness',
     isNew: true,
-    description: 'A one-piece moulded stadium seat on steel brackets, built from its real dimensions down to the ribs underneath. Line up a row, or click a seat to lift the shell off its brackets.',
+    description: 'A moulded stadium seat on steel brackets. Line up a row or lift off a shell.',
     controls: [
       {
         name: 'palette',
@@ -16628,7 +16628,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Tech & gadgets',
     isNew: true,
-    description: 'A folding camera drone at real size: a lofted body with a lift-off battery cover, carbon-weave arms, motors showing their copper windings, hinged props and a camera in a three-axis gimbal. Click it to start the motors, take off into the hover, tilt the camera and pull it apart.',
+    description: 'A folding camera drone. Start the motors, hover, tilt the gimbal or pull it apart.',
     controls: [
       {
         name: 'finish',
@@ -16665,7 +16665,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Everyday objects',
     isNew: true,
-    description: 'A steel-frame folding chair at real size: crossed powder-coated tubes, a moulded seat and a curved, perforated backrest. Click it to fold it flat, or pull it apart in the exploded view.',
+    description: 'A true-size steel folding chair. Click to fold it flat, or explode the parts.',
     controls: [
       {
         name: 'palette',
@@ -16700,7 +16700,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Everyday objects',
     isNew: true,
-    description: 'A 330 ml aluminium can built from its real dimensions: domed base, double seam, scored opening panel and a stay-on pull tab that opens when you click it. Brushed, polished or painted.',
+    description: 'A true-size 330 ml aluminium can with a pull tab that opens. Brushed, polished or painted.',
     controls: [
       { name: 'view', type: 'select', options: ['front', 'back', 'left', 'right', 'top', 'bottom', 'front-left', 'front-right', 'rear-left', 'rear-right', 'pull-tab', 'opening-panel', 'top-rim', 'body', 'base'], default: 'front-left' },
       { name: 'open', type: 'toggle', default: false },
@@ -16787,7 +16787,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Tech & gadgets',
     isNew: true,
-    description: 'A tabletop companion robot: a fabric speaker base, a glossy bell-shaped body and a tablet head on a pan-and-tilt neck. The head turns to follow the pointer and eases into place like a geared motor; drag it to pose it, and tap the screen to change the face (weather, clock, eyes, heart, music), each drawn live. The screen’s size and shape are adjustable.',
+    description: 'A desk robot whose tablet head follows the pointer. Drag to pose it, tap to change faces.',
     controls: [
       {
         name: 'palette',
@@ -16821,7 +16821,7 @@ const ALL_COMPONENTS = [
     category: '3D & Materials',
     style: 'Tools & gear',
     isNew: true,
-    description: 'Drag the hook to draw the cupped steel blade straight out. Let go and it reels back in until the hook thunks home, unless the lock is on.',
+    description: 'Drag the hook to draw out the steel blade, then let go and watch it reel back.',
     controls: [
       {
         name: 'palette',
@@ -16991,7 +16991,7 @@ const ALL_COMPONENTS = [
     category: 'Scenes & Assets',
     style: 'Scenes',
     isNew: true,
-    description: 'A low-poly valley under a physical sky: a river winding between forested banks, mountains climbing on both sides to snow, rocks on the shore, clouds drifting over and shadowing the ground, a flock circling overhead and haze thickening to the far ridges. The river flows and mirrors the sky; the trees sway in the wind. Seasons change the woods, the water and the snowline; presets set the time of day.',
+    description: 'A low-poly river valley with snowy peaks, swaying woods, seasons and time of day.',
     controls: [
       {
         name: 'palette',
@@ -17027,7 +17027,7 @@ const ALL_COMPONENTS = [
     category: 'Scenes & Assets',
     style: 'Scenes',
     isNew: true,
-    description: 'A photoreal river valley seen from the water’s edge: a clear river running upstream between grassy banks and boulders, broadleaf woods and firs climbing the hills, and snowy peaks closing the valley under fair-weather cumulus. The river mirrors the world and shows its pebbled bed in the shallows, breaking white round the rocks; the grass and trees move in the wind; a physical sky lights everything and hazes the far range blue. Presets set the time of day.',
+    description: 'A photoreal river valley with clear water, woods and snowy peaks, at any time of day.',
     controls: [
       {
         name: 'palette',
@@ -17063,7 +17063,7 @@ const ALL_COMPONENTS = [
     category: 'Scenes & Assets',
     style: 'Scenes',
     isNew: true,
-    description: 'A photoreal city on a Manhattan-style grid: avenues and cross streets between brick walk-ups with fire escapes, limestone prewar blocks crowned with water tanks, stepped deco towers with spires and glass towers that mirror the sky, with a room behind every window. Signals cycle on every corner and the traffic obeys them, cabs, buses and trucks queueing at the reds and rolling up the avenues on a green wave, with people on the sidewalks. As the sun sets, the windows, shopfronts, street lamps and headlights come on.',
+    description: 'A photoreal city grid with towers, live traffic and signals, lighting up at dusk.',
     controls: [
       {
         name: 'palette',
@@ -17096,7 +17096,7 @@ const ALL_COMPONENTS = [
     category: 'Scenes & Assets',
     style: 'Scenes',
     isNew: true,
-    description: 'Photoreal rolling farmland seen from a hay meadow full of wild flowers: a patchwork of hedged fields (ripe wheat with tramlines, barley, oilseed rape, furrowed plough, mown hay with round bales, young crops, pasture with grazing sheep and woods) falls away to a vale and climbs to wooded hills and far downs. A gravel lane runs past a stone farmhouse and a tarred barn with smoke rising from the chimney. The wind runs through the wheat and grass; a physical sky lights it all and hazes the distance blue. Presets set the time of day.',
+    description: 'Photoreal rolling farmland with hedged fields, a farmhouse and wind through the wheat.',
     controls: [
       {
         name: 'palette',
@@ -17131,7 +17131,7 @@ const ALL_COMPONENTS = [
     category: 'Scenes & Assets',
     style: 'Scenes',
     isNew: true,
-    description: 'A low-poly racing circuit as a whole venue: 1.3 km of asphalt with a rubbered-in racing line, red and white kerbs, gravel traps, armco, tyre walls and sponsor boards; a pit lane with twelve garages and their crews, a start gantry whose lights count down, grandstands full of people, a paddock, car park, helipad and pond, set in woods and hills under a physical sky. A field of GT cars laps it on the racing line, braking for the corners and accelerating out. Ride behind the leader or cut between trackside cameras; presets set the time of day.',
+    description: 'A low-poly race venue with GT cars lapping, pits, grandstands and trackside cameras.',
     controls: [
       {
         name: 'palette',
@@ -17167,7 +17167,7 @@ const ALL_COMPONENTS = [
     category: 'Scenes & Assets',
     style: 'Scenes',
     isNew: true,
-    description: 'A racing circuit marked out on a frozen lake: clear blue ice with a polished racing line, deep-snow runoff on the outside of the corners, lumpy snowbanks along both edges, a timber chalet holding the pit garages, grandstands in winter coats, floodlight masts, snowy pines on the slopes and mountains all round. A field of GT cars laps it on the racing line; ride behind the leader, cut between trackside cameras, or switch on Drive to put the Low Poly Race Car on the grid and slide it round yourself: the ice is slippery, and the snowbanks push you back. Presets set the time of day and the snowfall.',
+    description: 'A frozen-lake race circuit ringed by mountains. Watch GT cars lap, or drive it yourself.',
     controls: [
       {
         name: 'palette',
@@ -17204,7 +17204,7 @@ const ALL_COMPONENTS = [
     category: 'Scenes & Assets',
     style: 'Scenes',
     isNew: true,
-    description: 'A sand sea of transverse dunes to the horizon under a physical sky: wind ripples, glittering grains, long shadows in the lee of every dune and sand streaming off the crests.',
+    description: 'Dunes to the horizon under a physical sky, with wind ripples and sand off the crests.',
     controls: [
       {
         name: 'palette',
@@ -18068,7 +18068,7 @@ const ALL_COMPONENTS = [
     category: 'UI and Backgrounds',
     style: 'Flat',
     isNew: true,
-    description: "A colourful flat studio workspace: today's tasks, tasks per month, hours by project, team counters, shared files and a deadline calendar.",
+    description: 'A colourful studio workspace with tasks, project hours, team counters and deadlines.',
     controls: [
       { name: 'coral', type: 'color', default: '#ff8068' },
       { name: 'teal', type: 'color', default: '#0fcfa0' },
@@ -18087,7 +18087,7 @@ const ALL_COMPONENTS = [
     category: 'UI and Backgrounds',
     style: 'Flat',
     isNew: true,
-    description: 'A flat shop admin for a small coffee roaster: revenue and order tiles, fulfilment and stock gauges, monthly revenue, daily orders, top products and a promotions calendar.',
+    description: 'A coffee roaster\'s shop admin with revenue, orders, stock gauges and promotions.',
     controls: [
       { name: 'orange', type: 'color', default: '#f5a04a' },
       { name: 'blue', type: 'color', default: '#5aa9d6' },
@@ -18106,7 +18106,7 @@ const ALL_COMPONENTS = [
     category: 'UI and Backgrounds',
     style: 'Flat',
     isNew: true,
-    description: 'A flat marketing analytics dashboard for an online store: daily visitors, device split, campaign revenue by channel, a clickable checkout funnel, traffic sources and an ad-spend tracker.',
+    description: 'A store marketing dashboard with visitors, campaigns, a checkout funnel and ad spend.',
     controls: [
       { name: 'teal', type: 'color', default: '#1fb5a5' },
       { name: 'purple', type: 'color', default: '#922b7e' },
@@ -18125,7 +18125,7 @@ const ALL_COMPONENTS = [
     category: 'UI and Backgrounds',
     style: 'Flat',
     isNew: true,
-    description: 'A flat sales team dashboard: quota attainment by rep, closed revenue per rep, bookings vs last year, win rates, call activity, top open deals and a leaderboard of rep cards.',
+    description: 'A sales team dashboard with quotas, revenue per rep, win rates and a leaderboard.',
     controls: [
       { name: 'blue', type: 'color', default: '#1aa3e0' },
       { name: 'lime', type: 'color', default: '#9ccc3a' },
@@ -18438,7 +18438,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'An AI calorie-tracker phone app: a welcome screen with calorie tags, a dashboard ring that fills as meals add up, filterable recipes and a plate scanner that logs what it finds.',
+    description: 'An AI calorie tracker with a meal ring, recipe filters and a plate scanner.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['welcome', 'home', 'recipes', 'scan', 'saved', 'settings'], default: 'welcome' },
       { name: 'accent', type: 'color', default: '#f2763a' },
@@ -18457,7 +18457,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A banking phone app you can click through: home, cards with freeze and limits, filterable activity with transaction details, and a send-money flow (pick, amount, review, done) that updates the balance.',
+    description: 'A clickable banking app with card controls, activity and a full send-money flow.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['home', 'cards', 'activity', 'send', 'profile'], default: 'home' },
       { name: 'name', type: 'text', default: 'Northwind', maxLength: 20 },
@@ -18476,7 +18476,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A phone onboarding flow you can click through: three swipeable intro pages with a parallax illustration and progress pill, a validated sign-up form with a password-strength meter, and a home screen with a setup checklist.',
+    description: 'Swipeable intro pages, a validated sign-up with strength meter and a setup checklist.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['intro1', 'intro2', 'intro3', 'signup', 'home'], default: 'intro1' },
       { name: 'name', type: 'text', default: 'Flowly', maxLength: 20 },
@@ -18494,7 +18494,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A messaging phone app you can click through: a chat list with unread badges, live conversations with typing dots, replies, double-tap hearts, contacts search, profiles with mute and block, and settings that restyle the bubbles.',
+    description: 'A clickable messenger with live chats, typing dots, reactions, contacts and settings.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['chats', 'conversation', 'contacts', 'profile', 'settings'], default: 'chats' },
       { name: 'name', type: 'text', default: 'Chatter', maxLength: 20 },
@@ -18512,7 +18512,7 @@ const ALL_COMPONENTS = [
     category: 'Animation',
     style: 'Interactive 3D',
     isNew: true,
-    description: 'Drag a crate across a gridded floor; hold Shift (or tap the Lock axis toggle on touch) to lock movement to X or Z, with a guide line and a badge. Lifts and settles with a small bounce, optional grid snap.',
+    description: 'Drag a crate on a grid; hold Shift to lock it to one axis, with optional snapping.',
     controls: [
       { name: 'bodyColor', type: 'color', default: '#e8e4da' },
       { name: 'accentColor', type: 'color', default: '#ff4d1a' },
@@ -18530,7 +18530,7 @@ const ALL_COMPONENTS = [
     name: 'Compare Slider',
     category: 'Animation',
     isNew: true,
-    description: 'One sneaker drawn twice with two different presets (colourway, finish, high or low top) split by a draggable divider. Drag, click either side, or use the arrow keys, Home/End and Shift on the handle.',
+    description: 'One sneaker in two presets, split by a divider you can drag, click or key.',
     controls: [
       { name: 'presetA', type: 'select', options: ['Classic', 'Volt', 'Sunset', 'High Top', 'Noir'], default: 'Classic' },
       { name: 'presetB', type: 'select', options: ['Classic', 'Volt', 'Sunset', 'High Top', 'Noir'], default: 'Volt' },
@@ -18549,7 +18549,7 @@ const ALL_COMPONENTS = [
     name: 'Hotkey Hints',
     category: 'Animation',
     isNew: true,
-    description: 'A mini canvas app whose buttons really work from hotkeys (B, C, G, R, D, Cmd/Ctrl+Z). Hover or focus a button to see its hotkey chip; press ? for a grouped overlay with a focus trap, Esc to close.',
+    description: 'A mini canvas app with working hotkeys, hover hints and a "?" shortcut overlay.',
     controls: [
       { name: 'accent', type: 'color', default: '#ff4d1a' },
       { name: 'alwaysChips', type: 'toggle', default: false },
@@ -18565,7 +18565,7 @@ const ALL_COMPONENTS = [
     name: 'Key Carousel',
     category: 'Animation',
     isNew: true,
-    description: 'A carousel you drive from the keyboard: Left/Right, Home/End and 1-9 glide the track with a clear focus ring on the active slide. Also has buttons, dots, touch swipe and screen-reader slide announcements.',
+    description: 'A keyboard-driven carousel with focus rings, swipe, dots and screen-reader support.',
     controls: [
       { name: 'wrap', type: 'toggle', default: true },
       { name: 'gap', type: 'range', min: 0, max: 60, step: 2, default: 20, unit: 'px' },
@@ -18582,7 +18582,7 @@ const ALL_COMPONENTS = [
     name: 'Halo Carousel',
     category: 'Animation',
     isNew: true,
-    description: 'A ring of cards turning in 3D with plain CSS: cards bend round the ring, fade as they turn away and catch a sweep of light at the front, over a glossy floor that mirrors them. It drifts or steps on its own; drag or flick it and it glides with momentum, then settles on a card. Cylinder, orbit, wheel and panorama shapes, four entrances, prev/next buttons, dots, keyboard control and screen-reader announcements.',
+    description: 'A 3D CSS ring of cards on a glossy floor that drifts, flicks and snaps into place.',
     controls: [
       { name: 'preset', type: 'select', options: ['cylinder', 'orbit', 'wheel', 'panorama'], default: 'cylinder' },
       { name: 'intro', type: 'select', options: ['rise', 'assemble', 'spin', 'none'], default: 'rise' },
@@ -18631,7 +18631,7 @@ const ALL_COMPONENTS = [
     name: 'Melting Glow',
     category: 'Animation',
     isNew: true,
-    description: 'Soft blobs of colour drift on slow loops and melt into one another, like light through frosted glass, leaning toward the pointer as it moves. Drawn small on a canvas and smeared by a CSS blur, so it stays cheap at any size, with a fine grain on top. Put anything inside it as a hero background.',
+    description: 'Soft blobs of colour that drift and melt together behind your hero, leaning to the pointer.',
     controls: [
       { name: 'palette', type: 'select', options: ['dusk', 'ocean', 'ember', 'aurora', 'mono'], default: 'dusk' },
       { name: 'speed', type: 'range', min: 0, max: 3, step: 0.1, default: 1 },
@@ -18654,7 +18654,7 @@ const ALL_COMPONENTS = [
     name: 'Focus Headline',
     category: 'Animation',
     isNew: true,
-    description: 'A headline that comes into focus word by word. In intro mode each word rises and sharpens out of a blur as it arrives; in scroll mode the words wait pale and light up one by one as you scroll the line through the view. Wrap a word in *asterisks* to set it in the accent colour.',
+    description: 'A headline that sharpens into focus word by word, on load or as you scroll.',
     controls: [
       { name: 'text', type: 'text', default: 'Shape ideas in light — the *next* dimension of design', maxLength: 140 },
       { name: 'label', type: 'text', default: 'The approach', maxLength: 30 },
@@ -18677,7 +18677,7 @@ const ALL_COMPONENTS = [
     name: 'Depth Gallery',
     category: 'Animation',
     isNew: true,
-    description: 'A wall of pictures with depth: as you scroll, the columns drift past each other at different speeds, and each card is sharp only near the middle of the view, softening, dimming and shrinking as it moves away, like passing out of the focus of a lens.',
+    description: 'A picture wall with parallax columns and a lens-like focus at the centre of the view.',
     controls: [
       { name: 'columns', type: 'range', min: 2, max: 4, step: 1, default: 3 },
       { name: 'drift', type: 'range', min: 0, max: 2, step: 0.1, default: 1, description: 'How far the columns slide against each other.' },
@@ -18709,7 +18709,7 @@ const ALL_COMPONENTS = [
     name: 'Drag Cards',
     category: 'Animation',
     isNew: true,
-    description: 'A row of cards you grab and throw sideways: let go mid-swipe and it glides on with friction, then settles with a card lined up; pull past either end and it stretches and springs back. With arrow buttons, arrow keys, a progress bar and icons that lift under the pointer.',
+    description: 'A row of cards you throw sideways, with friction, snapping and springy ends.',
     controls: [
       { name: 'cardWidth', type: 'range', min: 220, max: 420, step: 10, default: 320, unit: 'px' },
       { name: 'gap', type: 'range', min: 8, max: 40, step: 2, default: 16, unit: 'px' },
@@ -18728,7 +18728,7 @@ const ALL_COMPONENTS = [
     name: 'Benchmark Bars',
     category: 'Animation',
     isNew: true,
-    description: 'Benchmark bars that race to their values the first time they scroll into view, one after another, while the numbers count up; the leader is drawn in the accent gradient and hovering a row dims the rest. A card per group, or a compact list.',
+    description: 'Bars that race to their values with counting numbers when they scroll into view.',
     controls: [
       { name: 'layout', type: 'select', options: ['cards', 'compact'], default: 'cards' },
       { name: 'duration', type: 'range', min: 400, max: 3000, step: 100, default: 1400, unit: 'ms' },
@@ -18748,7 +18748,7 @@ const ALL_COMPONENTS = [
     name: 'Testimonial Slider',
     category: 'Animation',
     isNew: true,
-    description: 'Large testimonial cards (company, quote, person, an initials portrait and results) that change with a soft blur cross-fade. Advances on its own with a progress line, pauses on hover or focus, and can be swiped, clicked through or driven with the arrow keys.',
+    description: 'Large testimonial cards with soft cross-fades, autoplay, swipe and arrow keys.',
     controls: [
       { name: 'interval', type: 'range', min: 3, max: 15, step: 1, default: 7, unit: 's' },
       { name: 'autoplay', type: 'toggle', default: true },
@@ -18765,7 +18765,7 @@ const ALL_COMPONENTS = [
     name: 'Presence Cursors',
     category: 'Animation',
     isNew: true,
-    description: 'Named, colour-coded cursors of other viewers on a shared lamp. Open the page in a second tab for real cross-tab presence, or leave the simulated visitors on to watch them wander, click and send emoji.',
+    description: 'Named live cursors on a shared lamp, across tabs or from simulated visitors.',
     controls: [
       { name: 'simulate', type: 'toggle', default: true },
       { name: 'botCount', type: 'range', min: 0, max: 8, step: 1, default: 3 },
@@ -18782,7 +18782,7 @@ const ALL_COMPONENTS = [
     name: 'Space Pause',
     category: 'Animation',
     isNew: true,
-    description: 'Hold Space to freeze a busy scene (CSS, canvas particles, an rAF orbit and an SVG loop) behind a Paused ribbon and vignette; release to resume exactly where it stopped. Has a hold button for touch.',
+    description: 'Hold Space to freeze a busy scene, then release to resume exactly where it stopped.',
     controls: [
       { name: 'particles', type: 'range', min: 0, max: 400, step: 10, default: 120 },
       { name: 'speed', type: 'range', min: 0.2, max: 3, step: 0.1, default: 1 },
@@ -18799,7 +18799,7 @@ const ALL_COMPONENTS = [
     name: 'Swipe Throw',
     category: 'Animation',
     isNew: true,
-    description: 'A stack of illustrated cards: flick the top one upward to throw it off with your release momentum and spin, or drag it softly and watch it spring back. Arrow Up, Throw, Undo and Reset are built in.',
+    description: 'A card stack where you flick the top one away with real momentum, or undo it.',
     controls: [
       { name: 'threshold', type: 'range', min: 40, max: 300, step: 10, default: 120, unit: 'px' },
       { name: 'stiffness', type: 'range', min: 60, max: 400, step: 10, default: 180 },
@@ -18817,7 +18817,7 @@ const ALL_COMPONENTS = [
     category: 'Animation',
     style: 'Interactive 3D',
     isNew: true,
-    description: 'Tilt your phone to orbit the camera around a small model; on iPhone an Enable motion button asks for permission. On desktop the pointer drives the same orbit, and a little phone glyph shows the current tilt.',
+    description: 'Tilt your phone, or move the pointer, to orbit the camera round a small model.',
     controls: [
       { name: 'sensitivity', type: 'range', min: 0.3, max: 2, step: 0.1, default: 1 },
       { name: 'smoothing', type: 'range', min: 0, max: 0.97, step: 0.01, default: 0.85 },
@@ -18836,7 +18836,7 @@ const ALL_COMPONENTS = [
     name: 'Trackpad Scrub',
     category: 'Animation',
     isNew: true,
-    description: 'Scroll with two fingers (or a mouse wheel) over a ruler timeline to scrub a sun-crossing-the-sky scene, with inertia that decays. Also drag the playhead, click the ruler, or use arrow keys.',
+    description: 'Scroll with two fingers to scrub a sun across the sky, with decaying inertia.',
     controls: [
       { name: 'friction', type: 'range', min: 1, max: 12, step: 0.5, default: 4 },
       { name: 'sensitivity', type: 'range', min: 0.2, max: 3, step: 0.1, default: 1 },
@@ -18854,7 +18854,7 @@ const ALL_COMPONENTS = [
     name: 'Type Search',
     category: 'Animation',
     isNew: true,
-    description: 'Click the grid and just start typing: no input box, a floating query pill appears, cards filter live with a smooth reflow and matched text is highlighted. Arrows move the selection, Enter opens a detail panel, Esc clears.',
+    description: 'Just start typing and the card grid filters live with highlighted matches.',
     controls: [
       { name: 'accent', type: 'color', default: '#ff4d1a' },
       { name: 'items', type: 'range', min: 8, max: 48, step: 4, default: 24 },
@@ -18870,7 +18870,7 @@ const ALL_COMPONENTS = [
     name: 'Undo History',
     category: 'Animation',
     isNew: true,
-    description: 'A mini shape customiser where every change becomes a chip in a history strip. Undo and redo with Ctrl/Cmd+Z, Shift+Ctrl/Cmd+Z or Ctrl+Y, click any chip to jump, and edit after undoing to watch the future get cut.',
+    description: 'A shape customiser where every change becomes a history chip you can undo or jump to.',
     controls: [
       { name: 'maxHistory', type: 'range', min: 3, max: 30, step: 1, default: 12 },
       { name: 'showLabels', type: 'toggle', default: true },
@@ -18886,7 +18886,7 @@ const ALL_COMPONENTS = [
     name: 'URL State',
     category: 'Animation',
     isNew: true,
-    description: 'A mini customiser that autosaves its state into one query parameter of the page URL (replaceState, no history entries) and restores it on load. Copy the live link to share a state; the parameter is removed when you leave.',
+    description: 'A customiser that saves its state into the page URL, ready to copy and share.',
     controls: [
       { name: 'param', type: 'text', default: 'rd' },
       { name: 'debounce', type: 'range', min: 0, max: 1500, step: 50, default: 300, unit: 'ms' },
@@ -18904,7 +18904,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A photo library of 105 generated SVG photos. Pinch, ctrl+scroll or +/- to zoom between Years, Months and Days layouts, open a full-screen viewer that swipes and double-tap zooms, favourite, add to albums, create albums, and search by tag, month or colour.',
+    description: 'A photo library with pinch-zoom layouts, a swipe viewer, albums and search.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['photos','albums','album','viewer','search'], default: 'photos' },
       { name: 'accent', type: 'color', default: '#e4572e' },
@@ -18921,7 +18921,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A calendar with a day hour-grid: drag events to move them, drag the bottom handle to resize (15 min snapping), overlaps share columns, a live red now-line, tap a slot to create. Plus Week view, event editing and 12/24h and first-day settings.',
+    description: 'A day and week calendar where you drag, resize and create events.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['day','week','event','new','settings'], default: 'day' },
       { name: 'accent', type: 'color', default: '#4f46e5' },
@@ -18938,7 +18938,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Glassmorphism',
     isNew: true,
-    description: 'A connected-car app: a top-down SVG car with doors, trunk and windows that really open, a range ring with charging, a draggable climate dial with seat heat, fan, defrost and a pre-condition timer, lock/honk/flash/start with feedback, and trips with route maps.',
+    description: 'A connected-car app with opening doors, charging, climate controls and trip maps.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['car', 'climate', 'lock', 'trips', 'settings'], default: 'car' },
       { name: 'accent', type: 'color', default: '#22d3ee' },
@@ -18956,7 +18956,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Dark',
     isNew: true,
-    description: 'A movie-ticket phone prototype: swipe a generated poster carousel, pick a showtime, choose seats on a curved-screen map, add snacks under a seat-hold countdown, and get a QR ticket with a tear-off stub.',
+    description: 'Browse films, pick seats and snacks against a countdown, and get a QR ticket.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['now','movie','seats','checkout','ticket'], default: 'now' },
       { name: 'accent', type: 'color', default: '#f5b942' },
@@ -18973,7 +18973,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Glassmorphism',
     isNew: true,
-    description: 'A crypto portfolio with a price chart you can pinch-zoom, wheel-zoom or zoom with +/- buttons, plus a scrub crosshair. Buy or sell through a keypad, review and success flow that updates holdings and Activity.',
+    description: 'A crypto portfolio with a zoomable price chart and a buy and sell flow.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['portfolio','detail','buy','activity','settings'], default: 'portfolio' },
       { name: 'accent', type: 'color', default: '#8b5cf6' },
@@ -18990,7 +18990,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A period and cycle tracker: a phase-coloured month grid that recomputes live from Settings, a Today ring, a Log day form with symptoms, mood and temperature, Insights charts, Predictions with reminders and a working PIN lock.',
+    description: 'A cycle tracker with a phase calendar, daily logging, insights and a PIN lock.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['calendar','log','insights','predictions','settings'], default: 'calendar' },
       { name: 'accent', type: 'color', default: '#d9467a' },
@@ -19007,7 +19007,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Dark',
     isNew: true,
-    description: 'A neon karaoke stage: lyrics highlight word by word along a simulated track timer, tap any line to seek, tweak pitch and volume sliders, and hit record to save a scored take to Recordings.',
+    description: 'A neon karaoke stage with word-by-word lyrics, pitch controls and scored takes.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['songs', 'player', 'queue', 'recordings', 'settings'], default: 'songs' },
       { name: 'accent', type: 'color', default: '#ff3d8b' },
@@ -19024,7 +19024,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A medication reminder: a time-of-day timeline where you swipe doses right to take or left to skip/snooze, an adherence ring and next-dose countdown on a ticking demo clock, a weekly schedule grid, medication detail with stock and refill, an add form, and a heatmap history.',
+    description: 'Medication reminders with swipe-to-take doses, a weekly schedule, stock and history.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['today','schedule','medication','history','settings'], default: 'today' },
       { name: 'accent', type: 'color', default: '#6c5ce7' },
@@ -19041,7 +19041,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Dark',
     isNew: true,
-    description: 'A dark music player you can click through: drag the waveform to scrub, watch the cover spin, swipe the queue sheet up, and use play, next, previous, shuffle and repeat with a simulated clock. Library, album and search pages all lead somewhere.',
+    description: 'A dark music player with a scrubbable waveform, queue sheet, library and search.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['now', 'library', 'queue', 'album', 'search'], default: 'now' },
       { name: 'accent', type: 'color', default: '#b36bff' },
@@ -19058,7 +19058,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'Parking finder with an SVG map of price pins whose free-space counts tick live, working EV, covered, under-$X and saved filters, a lot detail with a tappable bay layout, payment, a running countdown timer with extend buttons and expiry warning, and history.',
+    description: 'Find parking on a live price map, pick a bay, pay and run a countdown timer.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['map','lot','timer','payment','history'], default: 'map' },
       { name: 'accent', type: 'color', default: '#4f46e5' },
@@ -19075,7 +19075,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A warm podcast app: browse shows and episodes, start downloads with live progress, and use a mini player that expands to full screen with speed chips, skip 15/30 seconds and a sleep timer, persisting across every tab.',
+    description: 'A warm podcast app with downloads, a mini and full player, speed and sleep timer.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['home', 'show', 'episode', 'downloads', 'settings'], default: 'home' },
       { name: 'accent', type: 'color', default: '#e8590c' },
@@ -19092,7 +19092,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'An ebook reader that really paginates its text: turn pages with a 3D flip by tapping an edge or dragging, change font size, family, spacing and paper/sepia/night theme live, press and hold to highlight and add notes, bookmark pages, and jump via Contents.',
+    description: 'An ebook reader with 3D page turns, themes, highlights, notes and bookmarks.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['library','reader','contents','notes','settings'], default: 'library' },
       { name: 'accent', type: 'color', default: '#b4532a' },
@@ -19109,7 +19109,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Dark',
     isNew: true,
-    description: 'An expense-scanner phone prototype: a scan line sweeps an SVG receipt and line items are detected one by one, then edit names, amounts and categories, see a donut chart, search history by month, and export CSV or PDF text with a copy button.',
+    description: 'Scan a receipt into line items, chart your spending and export it.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['scan','review','categories','history','export'], default: 'scan' },
       { name: 'accent', type: 'color', default: '#6ee7a8' },
@@ -19126,7 +19126,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Dark',
     isNew: true,
-    description: 'Dark ride-hailing prototype with an SVG city map: search a destination, compare Economy, Comfort and XL fares computed from the route, then watch a car drive it with a live ETA and a draggable driver sheet (contact, share, cancel). Finish with a receipt, star rating and tip chips.',
+    description: 'Compare ride fares, watch your car drive the route with live ETA, then rate and tip.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['home','destination','options','trip','receipt'], default: 'home' },
       { name: 'accent', type: 'color', default: '#2dd4a0' },
@@ -19143,7 +19143,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A running app with a simulated GPS run: pick a goal or saved route, 3-2-1 countdown, a route drawn live on an SVG map with pace and distance ticking, pause, lap and hold-to-finish, then a summary with splits chart, history and routes.',
+    description: 'A simulated GPS run with a live route map, pace, laps, splits and history.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['start','live','summary','history','routes'], default: 'start' },
       { name: 'accent', type: 'color', default: '#ff5a1f' },
@@ -19160,7 +19160,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A bill-splitting phone prototype: drag receipt items onto friends (or share between several), tune tip and tax chips and sliders, add or remove people, see a bar chart of totals, then pay or request with a success state.',
+    description: 'Drag receipt items onto friends, set tip and tax, then pay or request.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['receipt','assign','people','summary','pay'], default: 'receipt' },
       { name: 'accent', type: 'color', default: '#0f9d6b' },
@@ -19177,7 +19177,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Dark',
     isNew: true,
-    description: 'A stock watchlist with simulated live prices that pulse green and red, sparklines, and rows you drag left to set an alert. Open a stock for range chips and a scrub crosshair, buy or sell from a sheet that updates your portfolio.',
+    description: 'A live-ticking watchlist with sparklines, alerts, charts and buy or sell sheets.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['watchlist','detail','alerts','portfolio','search'], default: 'watchlist' },
       { name: 'accent', type: 'color', default: '#34d399' },
@@ -19194,7 +19194,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'Schematic SVG metro map with four lines and animated trains: tap a line to highlight it and see ticking arrivals, tap a station for departures, plan a trip with a real shortest-path search with transfers, follow the route steps and save routes and stations.',
+    description: 'An animated metro map with live arrivals, trip planning and saved routes.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['map','route','station','planner','saved'], default: 'map' },
       { name: 'accent', type: 'color', default: '#0f172a' },
@@ -19211,7 +19211,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A trip planner where you drag stops to reorder them or move them between days with a live placeholder and recomputed travel times, add stops from a place list, edit place notes and cost, see an SVG map with numbered pins and route, and tick a packing list with a progress ring.',
+    description: 'Drag stops between days, add places, view the route map and tick off packing.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['trips','itinerary','place','map','packing'], default: 'trips' },
       { name: 'accent', type: 'color', default: '#0d9488' },
@@ -19228,7 +19228,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Dark',
     isNew: true,
-    description: 'A password manager prototype: unlock with a PIN pad (1234) or fake Face ID, browse and search the vault, hold to reveal a password, copy it, generate a new one with a live strength meter and save it, and try a real idle auto-lock timer.',
+    description: 'A password manager with PIN unlock, hold-to-reveal, a generator and auto-lock.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['lock', 'vault', 'item', 'generator', 'settings'], default: 'lock' },
       { name: 'accent', type: 'color', default: '#34d399' },
@@ -19246,7 +19246,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A voice-recorder prototype: record with a live scrolling waveform, timer and pause/resume, save it with its own waveform, then play it back with a draggable scrub cursor, speed chips and trim handles. Rename, favourite, move and delete recordings, and organise or filter them with folders.',
+    description: 'Record with a live waveform, then scrub, trim, rename and file your recordings.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['recordings','record','playback','folders','settings'], default: 'recordings' },
       { name: 'accent', type: 'color', default: '#e8452c' },
@@ -19263,7 +19263,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A card wallet: tap the stack to fan the cards out, tap one to bring it to front, open it and flip it in 3D for the CVV and magnetic strip. Add a card with live number formatting and brand detection, freeze it, set limits and try Tap to pay.',
+    description: 'Fan out your cards, flip one in 3D, add or freeze cards and try Tap to pay.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['wallet','detail','add','transactions','settings'], default: 'wallet' },
       { name: 'accent', type: 'color', default: '#f0643a' },
@@ -19280,7 +19280,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A smartwatch companion: a live SVG watch with ticking hands, a carousel of watch faces, tap-a-slot widget editing, a draggable crown, animated Move/Exercise/Stand rings you can log into, an app grid with edit and remove, and display settings.',
+    description: 'A watch companion with swappable faces and widgets, activity rings and an app grid.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['face', 'complications', 'activity', 'apps', 'settings'], default: 'face' },
       { name: 'accent', type: 'color', default: '#ff5a36' },
@@ -19298,7 +19298,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Dark',
     isNew: true,
-    description: 'A dark workout tracker: start the planned session and log sets with reps/weight steppers, a rest ring that really counts down (skip or +15s), auto-advance, a session timer and finish summary, plus exercise form diagrams, weekly volume chart and a kg/lb toggle.',
+    description: 'Log sets with a real rest timer, form diagrams and a weekly volume chart.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['today','workout','exercise','history','settings'], default: 'today' },
       { name: 'accent', type: 'color', default: '#c8f542' },
@@ -19315,7 +19315,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A boarding pass wallet: flip a pass to its barcode, watch a live boarding countdown with a terminal map on Gate, and add a flight with a form that creates a new pass.',
+    description: 'A pass wallet with flip-to-barcode, a boarding countdown and a terminal map.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['passes','detail','gate','add','settings'], default: 'passes' },
       { name: 'accent', type: 'color', default: '#38bdf8' },
@@ -19332,7 +19332,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A budget planner on a phone: log expenses on a keypad and watch the category rings, list and report charts update live. Over-budget categories turn red with a warning, and Settings edits limits and the currency symbol.',
+    description: 'Log expenses and watch category rings and reports update, with over-budget warnings.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['overview','categories','add','reports','settings'], default: 'overview' },
       { name: 'accent', type: 'color', default: '#2f7d4f' },
@@ -19349,7 +19349,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'An event-invite app. Browse and filter events, open a detail page, RSVP Going, Maybe or No (confetti on Going) and watch guest counts update, manage guests, and tap days on a month calendar.',
+    description: 'Browse event invites, RSVP with confetti, manage guests and check the calendar.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['events','detail','guests','rsvp','calendar'], default: 'events' },
       { name: 'accent', type: 'color', default: '#e8467c' },
@@ -19366,7 +19366,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A habit-streak tracker. Check habits off with a burst and watch flame streaks grow, toggle days on a month heat-grid, add your own habit and see the stats chart update.',
+    description: 'Tick off habits, grow flame streaks and see your month as a heat grid.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['today','all','detail','stats','add'], default: 'today' },
       { name: 'accent', type: 'color', default: '#f97316' },
@@ -19383,7 +19383,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'Search a city with dates and guests, get results filtered by availability and party size, open a hotel, pick a room, book it and manage it in Trips.',
+    description: 'Search hotels by dates and guests, book a room and manage it in Trips.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['search','results','detail','dates','trips'], default: 'search' },
       { name: 'accent', type: 'color', default: '#0f766e' },
@@ -19400,7 +19400,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Glassmorphism',
     isNew: true,
-    description: 'A meditation timer. Pick a length, run a real countdown with an animated breathing circle (pause, resume, end), browse a session library, and watch completed minutes land in Stats.',
+    description: 'A meditation timer with a breathing circle, session library and minute stats.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['home','session','library','stats','settings'], default: 'home' },
       { name: 'accent', type: 'color', default: '#8b7cf6' },
@@ -19417,7 +19417,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A paper-toned notes app. Create, edit, pin and delete notes with live editing, tick checklist items, filter by folder and search with highlighted matches.',
+    description: 'A paper-toned notes app with pins, checklists, folders and highlighted search.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['notes','editor','checklist','folders','search'], default: 'notes' },
       { name: 'accent', type: 'color', default: '#d97706' },
@@ -19434,7 +19434,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Glassmorphism',
     isNew: true,
-    description: 'A dark notification centre. Swipe rows to dismiss or mark read, group by app with expand and collapse, open a detail page, filter for real, and switch categories on or off in settings.',
+    description: 'A dark notification centre with swipe actions, app grouping, filters and settings.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['all','grouped','detail','filters','settings'], default: 'all' },
       { name: 'accent', type: 'color', default: '#8b7bff' },
@@ -19451,7 +19451,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'Browse restaurants, pick a party size, day and free time slot, confirm with a note, then modify or cancel the table in My bookings.',
+    description: 'Pick a restaurant and time slot, book a table, then change or cancel it.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['discover','restaurant','time','confirm','bookings'], default: 'discover' },
       { name: 'accent', type: 'color', default: '#b42343' },
@@ -19468,7 +19468,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A savings-goals app. Jars fill as you add money by keypad or quick-add chips, goal detail shows a progress ring and projected date, Activity lists deposits, and hitting a target triggers confetti.',
+    description: 'Fill savings jars, see progress and projected dates, and get confetti at your target.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['goals','detail','add','activity','settings'], default: 'goals' },
       { name: 'accent', type: 'color', default: '#0d9488' },
@@ -19485,7 +19485,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A dark sleep tracker you can click through: tap the stage chart, open nights from the trends bars, edit the alarm time and repeat days, and pick a sound that plays with a live clock, sleep timer and mini player.',
+    description: 'A dark sleep tracker with stage charts, trends, alarms and sleep sounds.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['last', 'trends', 'alarm', 'sounds', 'settings'], default: 'last' },
       { name: 'accent', type: 'color', default: '#8b7bff' },
@@ -19503,7 +19503,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A social profile you can click through: like, save and comment on posts, follow and unfollow from the People lists, publish from the composer, and edit your name and bio to see Profile update.',
+    description: 'A social profile where you like, comment, follow, post and edit your bio.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['feed','profile','post','followers','edit'], default: 'feed' },
       { name: 'accent', type: 'color', default: '#7c3aed' },
@@ -19520,7 +19520,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Flat',
     isNew: true,
-    description: 'A hydration tracker you can click through: tap a glass size and the wave bubble rises, the log and history update. Edit or delete entries, set a goal with a weight-based suggestion, unlock badges, schedule reminders and switch ml/oz.',
+    description: 'Tap a glass size to fill the wave bubble, set goals, earn badges and get reminders.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['today', 'history', 'goals', 'reminders', 'settings'], default: 'today' },
       { name: 'accent', type: 'color', default: '#1fa8e0' },
@@ -19538,7 +19538,7 @@ const ALL_COMPONENTS = [
     category: 'Phone UI',
     style: 'Glassmorphism',
     isNew: true,
-    description: 'A weather app you can click through: switch cities and the sky, current conditions, hourly chart and week all change. Expand 7-day rows, open metric tiles, add or remove cities and flip units in Settings.',
+    description: 'Switch cities and the sky, forecast and charts change, with metric tiles and units.',
     controls: [
       { name: 'startScreen', type: 'select', options: ['today', 'hourly', 'week', 'cities', 'settings'], default: 'today' },
       { name: 'accent', type: 'color', default: '#ffd34d' },
