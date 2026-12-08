@@ -7,8 +7,8 @@ import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeom
 import * as THREE from 'three'
 
 // A little medic robot in glossy plastic: a capsule of a body on two domed
-// feet, a black glass visor with an LED matrix behind it, flipper arms, a
-// springy antenna and a printed cross on its chest. The LEDs draw its face and
+// feet, a black glass visor with an LED matrix behind it, flipper arms
+// and a printed cross on its chest. The LEDs draw its face and
 // fade between expressions; it blinks, breathes, sways, turns to follow the
 // pointer and glances with its eyes. Tap it for a hop, a wave and heart eyes.
 // The shell takes a flat colour or one of the Agent Figure gradients, laid
@@ -21,7 +21,7 @@ const RB = 0.37 // how far up the rounded bottom goes
 const RT = 0.45 // how far down the domed top goes
 const SQ = 2.2 // squareness of the two ends (2 = a true ellipse)
 const FOOT_H = 0.17 // the body sits this high, on its feet
-const TOP = 1.92 // the antenna tip, where a gradient starts
+const TOP = 1.67 // the crown of the head, where a gradient starts
 const CROSS_Y = 0.506 // the chest cross, in body space
 
 // the body's radius at height y: a capsule with soft, slightly squared ends
@@ -239,21 +239,12 @@ function useParts() {
     }
     footPts.unshift(new THREE.Vector2(0.168, 0), new THREE.Vector2(0.177, 0.004))
     footPts.unshift(new THREE.Vector2(0, 0))
-    const antenna = new THREE.CatmullRomCurve3([
-      new THREE.Vector3(0, -0.05, 0),
-      new THREE.Vector3(0.004, 0.05, 0),
-      new THREE.Vector3(0.03, 0.13, 0),
-      new THREE.Vector3(0.075, 0.19, 0),
-      new THREE.Vector3(0.125, 0.228, 0),
-    ])
     return {
       body: bodyGeometry(),
       lens: lensGeometry(VIS),
       bezel: lensGeometry({ ...VIS, hw: VIS.hw * 1.035, hh: VIS.hh * 1.065, lift: 0.0015, dome: 0.004 }),
       foot: new THREE.LatheGeometry(footPts, 72),
       arm: new THREE.CapsuleGeometry(0.074, 0.31, 16, 32).translate(0, -0.19, 0),
-      antenna: new THREE.TubeGeometry(antenna, 64, 0.025, 24, false),
-      tipAt: antenna.getPoint(1),
       ball: new THREE.SphereGeometry(1, 40, 24),
       led: new RoundedBoxGeometry(0.029, 0.029, 0.004, 2, 0.008),
       cells: ledCells(),
@@ -323,9 +314,8 @@ export function MedicBot({
   const squash = useRef()
   const breath = useRef()
   const arms = useRef([])
-  const antenna = useRef()
   const leds = useRef()
-  const st = useRef({ t: 0, tapAt: -99, yaw: 0, pitch: 0, tilt: 0, gx: 0, gy: 0, level: null, ant: { z: 0, vz: 0, x: 0, vx: 0 }, prevYaw: 0, prevY: 0, prevVy: 0 })
+  const st = useRef({ t: 0, tapAt: -99, yaw: 0, pitch: 0, tilt: 0, gx: 0, gy: 0, level: null })
   const tmp = useMemo(() => new THREE.Color(), [])
 
   // place the LEDs once
@@ -342,7 +332,7 @@ export function MedicBot({
 
   useFrame(({ pointer }, delta) => {
     const S = st.current
-    const dt = Math.min(Math.max(delta, 1e-3), 1 / 20) // never zero: the antenna spring divides by it
+    const dt = Math.min(Math.max(delta, 1e-3), 1 / 20)
     S.t += dt * speed
     const t = S.t
     const s = (t - S.tapAt) / speed // seconds since the tap, in real time
@@ -395,20 +385,6 @@ export function MedicBot({
       if (name === 'sleepy') open -= 0.18
       a.rotation.set(0.06 * Math.sin(t * 1.3 + i * 2), 0, side * open)
     })
-
-    // the antenna is a spring: it lags behind turns and bounces on landings
-    const A = S.ant
-    const vy = (y - S.prevY) / dt
-    const ay = (vy - S.prevVy) / dt
-    const yawV = (S.yaw - S.prevYaw) / dt
-    S.prevY = y
-    S.prevVy = vy
-    S.prevYaw = S.yaw
-    A.vz += (-90 * A.z - 5 * A.vz - ay * 0.035 + Math.sin(t * 2.1) * 0.6) * dt
-    A.vx += (-90 * A.x - 5 * A.vx + yawV * 1.6) * dt
-    A.z = THREE.MathUtils.clamp(A.z + A.vz * dt, -0.5, 0.5)
-    A.x = THREE.MathUtils.clamp(A.x + A.vx * dt, -0.5, 0.5)
-    antenna.current.rotation.set(A.x, 0, A.z)
 
     // the eyes glance towards the pointer in whole LED steps
     const gaze = M.gaze || (follow ? [Math.round(pointer.x * 2.2), Math.round(pointer.y * 1.6)] : [Math.round(Math.sin(t * 0.37) * 1.4), 0])
@@ -480,13 +456,6 @@ export function MedicBot({
                 <mesh geometry={geo.arm} material={shell} scale={[1, 1, 0.68]} castShadow receiveShadow />
               </group>
             ))}
-
-            {/* the antenna: a curved stalk on a little collar, with a rounded tip */}
-            <mesh geometry={geo.ball} material={shell} position={[0.02, H - 0.012, 0]} scale={[0.045, 0.02, 0.045]} />
-            <group ref={antenna} position={[0.02, H - 0.012, 0]}>
-              <mesh geometry={geo.antenna} material={shell} castShadow />
-              <mesh geometry={geo.ball} material={shell} position={geo.tipAt} scale={0.025} castShadow />
-            </group>
           </group>
         </group>
       </group>
