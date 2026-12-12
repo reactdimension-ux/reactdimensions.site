@@ -669,6 +669,7 @@ import BadmintonCourtModel from '../lib/BadmintonCourtModel.jsx'
 import GameBoardModel from '../lib/GameBoardModel.jsx'
 import ChessboardModel from '../lib/ChessboardModel.jsx'
 import PlayingCardsModel from '../lib/PlayingCardsModel.jsx'
+import LowPolyCardDeckModel from '../lib/LowPolyCardDeckModel.jsx'
 import CarromModel from '../lib/CarromModel.jsx'
 import ArrowModel from '../lib/ArrowModel.jsx'
 import ArcheryTargetModel from '../lib/ArcheryTargetModel.jsx'
@@ -713,7 +714,7 @@ import PleadingEmoji from '../lib/PleadingEmoji.jsx'
 // a page needs it (the eager version put 3.5 MB of source text in the
 // main bundle that every visit downloaded). Every component folder is
 // covered, so a new one needs no entry here.
-const SOURCES = import.meta.glob(['../*.jsx', '../*/*.{js,jsx}', '!../library/**', '!../main.jsx', '!../scene-test.jsx'], {
+const SOURCES = import.meta.glob(['../*.jsx', '../*/*.{js,jsx,ts,tsx}', '!../library/**', '!../main.jsx', '!../scene-test.jsx'], {
   query: '?raw',
   import: 'default',
 })
@@ -15807,6 +15808,26 @@ const ALL_COMPONENTS = [
     fill: true,
     files: ['ChessboardModel.jsx', 'chessboard/ChessboardScene.jsx', 'chessboard/Chessboard.jsx', 'gameboard/stage.jsx', 'gameboard/textures.js'],
     deps: ['three', '@react-three/fiber', '@react-three/drei', '@react-three/postprocessing', 'postprocessing'],
+  },
+  {
+    slug: 'low-poly-card-deck',
+    name: 'Low Poly Card Deck',
+    category: 'Low Poly 3D',
+    style: 'Low poly',
+    isNew: true,
+    description: 'All 52 cards, and two jokers if you like, as a stack, a fan or a grid by suit. Click a card to bring it up close and turn it over.',
+    controls: [
+      { name: 'layout', type: 'select', options: ['grid', 'fan', 'stack'], default: 'grid' },
+      { name: 'faceUp', type: 'toggle', default: true },
+      { name: 'includeJokers', type: 'toggle', default: false },
+      { name: 'background', type: 'color', default: '#10231f' },
+      { name: 'tableColor', type: 'color', default: '#1f6150' },
+      { name: 'autoRotate', type: 'toggle', default: false },
+    ],
+    preview: (p) => <LowPolyCardDeckModel {...p} height="100%" />,
+    fill: true,
+    files: ['LowPolyCardDeckModel.jsx', 'lowpolydeck/PlayingCardDeck.tsx', 'lowpolydeck/PlayingCard.tsx', 'lowpolydeck/assets.ts', 'lowpolydeck/art.ts', 'lowpolydeck/cards.ts', 'lowpolydeck/layouts.ts', 'lowpolydeck/motion.ts', 'lowpolydeck/index.ts'],
+    deps: ['three', '@react-three/fiber', '@react-three/drei'],
   },
   {
     slug: 'playing-cards',
